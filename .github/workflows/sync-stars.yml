@@ -2,7 +2,7 @@ name: Sync starred repositories
 
 on:
   schedule:
-    - cron: '17 * * * *'
+    - cron: '*/15 * * * *'
   workflow_dispatch:
 
 permissions:
@@ -22,6 +22,7 @@ jobs:
           import os
           import urllib.error
           import urllib.request
+          from datetime import datetime
 
           username = os.environ["GITHUB_USERNAME"]
           repos = []
@@ -31,7 +32,7 @@ jobs:
               request = urllib.request.Request(
                   url,
                   headers={
-                      "Accept": "application/vnd.github+json",
+                      "Accept": "application/vnd.github.star+json",
                       "User-Agent": "starred-repos-sync",
                   },
               )
@@ -45,20 +46,57 @@ jobs:
               repos.extend(batch)
               page += 1
 
+          def category(repo):
+              metadata = " ".join([
+                  repo.get("full_name", ""),
+                  repo.get("description") or "",
+                  " ".join(repo.get("topics") or []),
+                  repo.get("language") or "",
+              ]).lower()
+              groups = [
+                  ("Skill AI", ("agent skill", "agent skills", "claude skill", "muse skill", "skills collection")),
+                  ("Bacaan / referensi", ("awesome list", "awesome-", "catalog", "curated list", "reference", "guides", "guide to")),
+                  ("Mod / ekstensi", ("magisk", "zygisk", "xposed", "module", "mod", "patch", "extension", "plugin")),
+                  ("OS / sistem", ("operating system", "kernel", "hackintosh", "bootloader", "linux distribution", "linux distro", "desktop environment", "os (")),
+                  ("Library / framework", ("library", "framework", "sdk", "reusable components", "ui components")),
+                  ("Developer tool", ("developer tool", "dev tool", "command-line", " cli", "toolkit", "mcp server", "code analysis", "build system")),
+                  ("Server / jaringan", ("server", "vpn", "proxy", "network", "cloudflare", "hosting", "remote desktop")),
+                  ("Eksperimen / riset", ("benchmark", "simulator", "simulation", "reverse engineering", "research project", "experimental")),
+                  ("Aplikasi", ("application", " app", "client", "player", "editor", "reader", "browser", "desktop app", "android app", "manager")),
+              ]
+              for label, keywords in groups:
+                  if any(keyword in metadata for keyword in keywords):
+                      return label
+              return "Lainnya"
+
+          for item in repos:
+              if not item.get("starred_at") or not item.get("repo"):
+                  raise SystemExit("GitHub returned a star without its timestamp or repository metadata")
+              item["starred_at_parsed"] = datetime.fromisoformat(item["starred_at"].replace("Z", "+00:00"))
+          repos.sort(key=lambda item: (item["starred_at_parsed"], item["repo"]["full_name"].lower()))
+
+          def cell(value):
+              return str(value or "").replace("|", "\\|").replace("\r", " ").replace("\n", " ").strip()
+
           lines = [
               "# Starred repositories",
               "",
               f"Automatically synced from [@{username}'s public GitHub stars](https://github.com/{username}?tab=stars).",
+              "Star timestamps are shown in UTC; categories are inferred from each repository's public metadata.",
               "",
-              f"Total: **{len(repos)}** repositories.",
+              f"Total: **{len(repos)}** repositories. Ordered from oldest star to newest.",
               "",
-              "| Repository | Description |",
-              "| --- | --- |",
+              "| No. | Repository | Description | Starred (UTC) | Category |",
+              "| ---: | --- | --- | --- | --- |",
           ]
-          for repo in repos:
+          for number, item in enumerate(repos, start=1):
+              repo = item["repo"]
               name = repo["full_name"]
-              description = (repo.get("description") or "").replace("|", "\\|").replace("\n", " ").strip()
-              lines.append(f"| [{name}](https://github.com/{name}) | {description} |")
+              description = cell(repo.get("description"))
+              starred = item["starred_at_parsed"].strftime("%Y-%m-%d")
+              lines.append(
+                  f"| {number} | [{cell(name)}](https://github.com/{name}) | {description} | {starred} | {category(repo)} |"
+              )
 
           with open("starred-repositories.md", "w", encoding="utf-8") as file:
               file.write("\n".join(lines) + "\n")
