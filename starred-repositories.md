@@ -3,7 +3,7 @@
 Automatically synced from [@Dovefee's public GitHub stars](https://github.com/Dovefee?tab=stars).
 Star timestamps are shown in UTC; categories are inferred from each repository's public metadata.
 
-Total: **208** repositories. Ordered from oldest star to newest.
+Total: **211** repositories. Ordered from oldest star to newest.
 
 | No. | Repository | Description | Starred (UTC) | Category |
 | ---: | --- | --- | --- | --- |
@@ -215,3 +215,6 @@ Total: **208** repositories. Ordered from oldest star to newest.
 | 206 | [alpersamur3/asoft-ios](https://github.com/alpersamur3/asoft-ios) | ASoftware iOS: Apple's iOS 16 in a window on a Windows PC (QEMU, XNU) | 2026-12-25 | Aplikasi |
 | 207 | [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) | Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store. | 2026-12-25 | Developer tool |
 | 208 | [rizonesoft/Notepad3](https://github.com/rizonesoft/Notepad3) | Notepad like text editor based on the Scintilla source code. Notepad3 based on code from Notepad2 and MiniPath on code from metapath. Download Notepad3: | 2026-12-26 | Aplikasi |
+| 209 | [fxrnands/kisalora-animation](https://github.com/fxrnands/kisalora-animation) | Skill Claude untuk membuat short animasi kartun 2.5D berbahasa Indonesia: dari ide, naskah, dan storyboard sampai video siap render, lengkap dengan subtitle dan thumbnail. | 2026-12-26 | Lainnya |
+| 210 | [Alnyz/dynamic-island](https://github.com/Alnyz/dynamic-island) | A Dynamic Island for KDE Plasma 6 on Wayland: now playing, volume and notification alerts, and a small panel with calendar, weather, timer and tools. | 2026-12-26 | Lainnya |
+| 211 | [PabloSoage/Rustify](https://github.com/PabloSoage/Rustify) | Music player for Android, Windows, Linux, macOS, iOS and the web (self-hosted): your Spotify library with audio backends of your choice, over a native Rust core and one Compose Multiplatform interface | 2026-12-26 | Library / framework |
