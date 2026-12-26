@@ -3,7 +3,7 @@
 Automatically synced from [@Dovefee's public GitHub stars](https://github.com/Dovefee?tab=stars).
 Star timestamps are shown in UTC; categories are inferred from each repository's public metadata.
 
-Total: **207** repositories. Ordered from oldest star to newest.
+Total: **208** repositories. Ordered from oldest star to newest.
 
 | No. | Repository | Description | Starred (UTC) | Category |
 | ---: | --- | --- | --- | --- |
@@ -175,7 +175,7 @@ Total: **207** repositories. Ordered from oldest star to newest.
 | 166 | [daijro/camoucat](https://github.com/daijro/camoucat) | 🐱 Anti-detect browser based on Mozilla's Firefox | 2026-12-19 | Server / jaringan |
 | 167 | [mzyui/proxy-list](https://github.com/mzyui/proxy-list) | Free HTTP, SOCKS4 & SOCKS5 proxy lists — 560k+ proxies aggregated from 11 sources, refreshed every 3 hours. Download as txt, JSON or CSV. | 2026-12-19 | Server / jaringan |
 | 168 | [fandiplay/Makalah-Builder](https://github.com/fandiplay/Makalah-Builder) |  | 2026-12-19 | Lainnya |
-| 169 | [Bndrwe/bob](https://github.com/Bndrwe/bob) | A 3D modeling, lighting and rendering engine for AI agents. One 1.25 MB file, no dependencies. | 2026-12-20 | Mod / ekstensi |
+| 169 | [Bndrwe/bob](https://github.com/Bndrwe/bob) | A 3D modeling, lighting and rendering engine for AI agents. One small file, no dependencies. | 2026-12-20 | Mod / ekstensi |
 | 170 | [wangzan101/Mika](https://github.com/wangzan101/Mika) | An on-device AI agent for Android that operates apps and the web to get things done for you. | 2026-12-20 | Aplikasi |
 | 171 | [Synergy-Tweaks/SynergyOS](https://github.com/Synergy-Tweaks/SynergyOS) | Simple Lightweight Playbook designed to enhance your Windows experience with performance optimizations and privacy improvements. | 2026-12-20 | Mod / ekstensi |
 | 172 | [Vendicated/DiscordPhoenixPatcher](https://github.com/Vendicated/DiscordPhoenixPatcher) | Downloads and unlocks official Discord Phoenix builds on Desktop and Android | 2026-12-20 | Mod / ekstensi |
@@ -214,3 +214,4 @@ Total: **207** repositories. Ordered from oldest star to newest.
 | 205 | [triwifarma-commits/sitaka-academic-research-suite](https://github.com/triwifarma-commits/sitaka-academic-research-suite) | Zero-hallucination academic research suite for researchers & AI agents. Query 25 scholarly databases, verify DOIs, audit citations, draft papers, and export publication-ready DOCX via MCP & CLI. | 2026-12-25 | Developer tool |
 | 206 | [alpersamur3/asoft-ios](https://github.com/alpersamur3/asoft-ios) | ASoftware iOS: Apple's iOS 16 in a window on a Windows PC (QEMU, XNU) | 2026-12-25 | Aplikasi |
 | 207 | [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) | Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store. | 2026-12-25 | Developer tool |
+| 208 | [rizonesoft/Notepad3](https://github.com/rizonesoft/Notepad3) | Notepad like text editor based on the Scintilla source code. Notepad3 based on code from Notepad2 and MiniPath on code from metapath. Download Notepad3: | 2026-12-26 | Aplikasi |
