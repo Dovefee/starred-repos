@@ -3,7 +3,7 @@
 Automatically synced from [@Dovefee's public GitHub stars](https://github.com/Dovefee?tab=stars).
 Star timestamps are shown in UTC; categories are inferred from each repository's public metadata.
 
-Total: **215** repositories. Ordered from oldest star to newest.
+Total: **216** repositories. Ordered from oldest star to newest.
 
 | No. | Repository | Description | Starred (UTC) | Category |
 | ---: | --- | --- | --- | --- |
@@ -139,7 +139,7 @@ Total: **215** repositories. Ordered from oldest star to newest.
 | 130 | [amnweb/yasb](https://github.com/amnweb/yasb) | A highly configurable Windows status bar written in Python. | 2026-12-12 | Lainnya |
 | 131 | [glzr-io/glazewm](https://github.com/glzr-io/glazewm) | GlazeWM is a tiling window manager for macOS and Windows inspired by i3wm. | 2026-12-12 | Aplikasi |
 | 132 | [Mahmud0808/TeleDrive](https://github.com/Mahmud0808/TeleDrive) | Turn a private Telegram channel into your personal cloud drive. Android, Windows, Linux and macOS, auto backup, optional E2E encryption, built-in file manager and player. | 2026-12-12 | Aplikasi |
-| 133 | [southstar21dev/southstar21-patches](https://github.com/southstar21dev/southstar21-patches) | Customizable Liquid Glass navigation bars, Doomscroll and ad blocking, and many more patches for Instagram & YouTube Music. | 2026-12-12 | Mod / ekstensi |
+| 133 | [southstar21dev/southstar21-patches](https://github.com/southstar21dev/southstar21-patches) | The most customizable patches on Morphe: Material3E, Liquid Glass, ad blocking, doomscroll blocking and more for Instagram, YouTube (+Music), Reddit, Pinterest, X. | 2026-12-12 | Mod / ekstensi |
 | 134 | [omacom/omarchy](https://github.com/omacom/omarchy) | Beautiful, Modern & Opinionated Linux | 2026-12-12 | Mod / ekstensi |
 | 135 | [andrew-babo/muse4ai](https://github.com/andrew-babo/muse4ai) | Muse4AI — open-source desktop app that gives your Muse accounts lasting AI employees (identity, memory, skills) and lets Claude, ChatGPT, Cursor and other agents brief them over MCP, REST or CLI. Local-first. Windows + experimental Linux. Not affiliated with Meta. | 2026-12-13 | Mod / ekstensi |
 | 136 | [ArtefactApp/Artefact](https://github.com/ArtefactApp/Artefact) | Free, open-source PDF reader and document editor for Android. Edit PDF, Word and Excel files offline, with notes, lists, photos and voice memos. Rust engine, Kotlin and Jetpack Compose. | 2026-12-13 | Aplikasi |
@@ -158,7 +158,7 @@ Total: **215** repositories. Ordered from oldest star to newest.
 | 149 | [tiann/iDroid](https://github.com/tiann/iDroid) | Run unmodified iOS natively on Android, in an ordinary app. Also iPadOS, macOS, watchOS and tvOS. No root, no emulation. | 2026-12-16 | Mod / ekstensi |
 | 150 | [dreamhunter2333/cloudflare_temp_email](https://github.com/dreamhunter2333/cloudflare_temp_email) | Self-host temporary email on your own domain with Cloudflare Workers. Send and receive mail with attachments and use SMTP, IMAP, or Telegram. \| 基于 Cloudflare Workers 自建域名临时邮箱，支持收发邮件、附件、SMTP、IMAP 和 Telegram。 | 2026-12-16 | Server / jaringan |
 | 151 | [vercel-labs/skills](https://github.com/vercel-labs/skills) | The open agent skills tool - npx skills | 2026-12-16 | Skill AI |
-| 152 | [aicodedecode/awesome-muse-skills](https://github.com/aicodedecode/awesome-muse-skills) | A community catalog of 2,384 agent skills for Meta's Muse personal assistant by Abhit Tomar— curated, safety-reviewed, and free to use. You can use for any agents. | 2026-12-16 | Skill AI |
+| 152 | [aicodedecode/awesome-muse-skills](https://github.com/aicodedecode/awesome-muse-skills) | 3,485 agent skills for Muse & other AI agents — 950 originals + 2,535 curated in SKILL.md. Works with Muse, Claude, ChatGPT, Grok, Antigravity. Safety-reviewed & free, by Abhit Tomar · museaicodes.com | 2026-12-16 | Skill AI |
 | 153 | [shuo4476-ship-it/muse-active-learning](https://github.com/shuo4476-ship-it/muse-active-learning) | Muse 主动学习 skill：让 Muse 遇到不会的事主动去 GitHub 学习、经用户确认后使用，并沉淀为记忆和技能 | 2026-12-16 | Lainnya |
 | 154 | [linx-systems/clamui](https://github.com/linx-systems/clamui) | ClamAV Desktop application ( GUI ) | 2026-12-16 | Aplikasi |
 | 155 | [PopostAI/popost](https://github.com/PopostAI/popost) | Remake viral videos and image posts with AI agents. Turn links from 10+ platforms, including TikTok, Instagram, and YouTube, into editable projects. 200+ templates and support for 20+ agents including Codex and Claude Code. Free to run locally. | 2026-12-16 | Lainnya |
@@ -222,3 +222,4 @@ Total: **215** repositories. Ordered from oldest star to newest.
 | 213 | [Lernoff/loff-tablet](https://github.com/Lernoff/loff-tablet) | LOFF: Dynamic Island and taskbar replacement for Windows 10/11. Windows, music, volume mixer, clipboard history and notifications in one island | 2026-12-27 | Developer tool |
 | 214 | [donibaso99-cpu/gpu-nongki-rust-kpm-8modules](https://github.com/donibaso99-cpu/gpu-nongki-rust-kpm-8modules) |  | 2026-12-27 | Mod / ekstensi |
 | 215 | [jeganxthan/Ferron](https://github.com/jeganxthan/Ferron) | A modern Rust-powered Linux desktop environment focused on performance, simplicity and native Wayland integration. | 2026-12-27 | Mod / ekstensi |
+| 216 | [hafidznoor/idn-finlogos](https://github.com/hafidznoor/idn-finlogos) | Indonesian fintech & financial institution logos - SVG, ESM imports, CDN-ready. v2 of indo-financial-logolibrary. | 2026-12-27 | Library / framework |
