@@ -3,7 +3,7 @@
 Automatically synced from [@Dovefee's public GitHub stars](https://github.com/Dovefee?tab=stars).
 Star timestamps are shown in UTC; categories are inferred from each repository's public metadata.
 
-Total: **212** repositories. Ordered from oldest star to newest.
+Total: **215** repositories. Ordered from oldest star to newest.
 
 | No. | Repository | Description | Starred (UTC) | Category |
 | ---: | --- | --- | --- | --- |
@@ -219,3 +219,6 @@ Total: **212** repositories. Ordered from oldest star to newest.
 | 210 | [Alnyz/dynamic-island](https://github.com/Alnyz/dynamic-island) | A Dynamic Island for KDE Plasma 6 on Wayland: now playing, volume and notification alerts, and a small panel with calendar, weather, timer and tools. | 2026-12-26 | Lainnya |
 | 211 | [PabloSoage/Rustify](https://github.com/PabloSoage/Rustify) | Music player for Android, Windows, Linux, macOS, iOS and the web (self-hosted): your Spotify library with audio backends of your choice, over a native Rust core and one Compose Multiplatform interface | 2026-12-26 | Library / framework |
 | 212 | [fursonek/smooth](https://github.com/fursonek/smooth) | A bar, home panel, Start and window switcher for Windows 11, written in Rust | 2026-12-26 | Lainnya |
+| 213 | [Lernoff/loff-tablet](https://github.com/Lernoff/loff-tablet) | LOFF: Dynamic Island and taskbar replacement for Windows 10/11. Windows, music, volume mixer, clipboard history and notifications in one island | 2026-12-27 | Developer tool |
+| 214 | [donibaso99-cpu/gpu-nongki-rust-kpm-8modules](https://github.com/donibaso99-cpu/gpu-nongki-rust-kpm-8modules) |  | 2026-12-27 | Mod / ekstensi |
+| 215 | [jeganxthan/Ferron](https://github.com/jeganxthan/Ferron) | A modern Rust-powered Linux desktop environment focused on performance, simplicity and native Wayland integration. | 2026-12-27 | Mod / ekstensi |
