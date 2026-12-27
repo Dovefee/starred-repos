@@ -3,7 +3,7 @@
 Automatically synced from [@Dovefee's public GitHub stars](https://github.com/Dovefee?tab=stars).
 Star timestamps are shown in UTC; categories are inferred from each repository's public metadata.
 
-Total: **211** repositories. Ordered from oldest star to newest.
+Total: **212** repositories. Ordered from oldest star to newest.
 
 | No. | Repository | Description | Starred (UTC) | Category |
 | ---: | --- | --- | --- | --- |
@@ -76,7 +76,7 @@ Total: **211** repositories. Ordered from oldest star to newest.
 | 67 | [kuloryan1/dell-7210-hackintosh](https://github.com/kuloryan1/dell-7210-hackintosh) | OpenCore EFI, dokumentasi pengujian, dan panduan lengkap Hackintosh untuk Dell Latitude 7210 2-in-1 (macOS Sonoma & Sequoia) | 2026-11-27 | OS / sistem |
 | 68 | [hoangsvit/google-ai](https://github.com/hoangsvit/google-ai) | A terminal toolkit for Windows and macOS to inspect Google AI Pro offers through Android, ADB, Frida and Google Play. The shared Textual dashboard uses a PowerShell/Python launcher on Windows and a native Python adapter on macOS. | 2026-11-27 | Developer tool |
 | 69 | [acidanthera/OpenCorePkg](https://github.com/acidanthera/OpenCorePkg) | OpenCore bootloader | 2026-11-27 | OS / sistem |
-| 70 | [AlirezaParsi/COPG](https://github.com/AlirezaParsi/COPG) | Advanced per-app device / CPU / GPU spoofer for rooted Android — device profiles, per-app CPU models, prop & Android-ID spoofing, all driven by a full on-device WebUI. Zygisk module for KernelSU / Magisk / APatch. | 2026-11-27 | Mod / ekstensi |
+| 70 | [AlirezaParsi/COPG](https://github.com/AlirezaParsi/COPG) | Advanced Android Customization & Spoofing: per-app device, CPU, GPU, Android ID, IMEI, SIM and GPS spoofing, 120 FPS unlocker. Zygisk module for KernelSU, Magisk and APatch. | 2026-11-27 | Mod / ekstensi |
 | 71 | [likelikeslike/ViPERFX_RE](https://github.com/likelikeslike/ViPERFX_RE) | Reverse Engineering of ViPER4Android FX | 2026-11-27 | Eksperimen / riset |
 | 72 | [bjzhou/PhotonCamera](https://github.com/bjzhou/PhotonCamera) | Open-source Android camera application focused on static photography | 2026-11-29 | Aplikasi |
 | 73 | [mehedieh/paperink](https://github.com/mehedieh/paperink) | I built PAPER: a calm, paper-like reader for PDF & EPUB 📖  • Proper Bangla typography (যুক্তাক্ষর done right) • Highlights, notes, search, focus mode • Offline. No ads. No account. | 2026-11-30 | Mod / ekstensi |
@@ -114,9 +114,9 @@ Total: **211** repositories. Ordered from oldest star to newest.
 | 105 | [mxhm11cr/WSM](https://github.com/mxhm11cr/WSM) | Run Mac apps on Windows in separate windows or use the full desktop in Mac mode. Generally stable with macOS Tahoe; macOS 27 remains experimental. Download only from the official repository: https://github.com/mxhm11cr/WSM/releases | 2026-12-08 | Mod / ekstensi |
 | 106 | [Kutuyyy/Gemini-Pro](https://github.com/Kutuyyy/Gemini-Pro) |  | 2026-12-08 | Lainnya |
 | 107 | [a-ghorbani/pocketpal-ai](https://github.com/a-ghorbani/pocketpal-ai) | An app that brings language models directly to your phone. | 2026-12-09 | Mod / ekstensi |
-| 108 | [25Dark25/ObsLite](https://github.com/25Dark25/ObsLite) | Tinycorder: lightweight screen recorder for Windows and Linux. Hardware H.264 to MP4, desktop audio and mic, replay buffer, global hotkeys. Free and open source. | 2026-12-09 | Lainnya |
+| 108 | [25Dark25/Tinycorder](https://github.com/25Dark25/Tinycorder) | Tinycorder: lightweight screen recorder for Windows and Linux. Hardware H.264 to MP4, desktop audio and mic, replay buffer, global hotkeys. Free and open source. | 2026-12-09 | Lainnya |
 | 109 | [alpersamur3/asoft-ios-android](https://github.com/alpersamur3/asoft-ios-android) | iOS in an Android app, Thats it :) | 2026-12-10 | Aplikasi |
-| 110 | [grapedjuice/ytm-rs](https://github.com/grapedjuice/ytm-rs) | Fast, native YouTube Music desktop app for Windows, macOS and Linux, built in Rust. No Electron, synced karaoke lyrics, 30 themes. | 2026-12-10 | Aplikasi |
+| 110 | [grapedjuice/aeri](https://github.com/grapedjuice/aeri) | Fast, native YouTube Music desktop app for Windows, macOS and Linux, built in Rust. No Electron, synced karaoke lyrics, 30 themes. | 2026-12-10 | Aplikasi |
 | 111 | [muse-skill-collection/muse-skills-collection](https://github.com/muse-skill-collection/muse-skills-collection) | The Muse Skill Collection: 293 publicly available agent skills converted to Muse format, in 10 installable group archives. Free release. | 2026-12-10 | Skill AI |
 | 112 | [fnatyx/musenatix](https://github.com/fnatyx/musenatix) | Musenatix, semua akun Muse dalam satu tempat | 2026-12-10 | Lainnya |
 | 113 | [REAndroid/APKEditor](https://github.com/REAndroid/APKEditor) | Powerful android apk editor - aapt/aapt2 independent | 2026-12-10 | Aplikasi |
@@ -218,3 +218,4 @@ Total: **211** repositories. Ordered from oldest star to newest.
 | 209 | [fxrnands/kisalora-animation](https://github.com/fxrnands/kisalora-animation) | Skill Claude untuk membuat short animasi kartun 2.5D berbahasa Indonesia: dari ide, naskah, dan storyboard sampai video siap render, lengkap dengan subtitle dan thumbnail. | 2026-12-26 | Lainnya |
 | 210 | [Alnyz/dynamic-island](https://github.com/Alnyz/dynamic-island) | A Dynamic Island for KDE Plasma 6 on Wayland: now playing, volume and notification alerts, and a small panel with calendar, weather, timer and tools. | 2026-12-26 | Lainnya |
 | 211 | [PabloSoage/Rustify](https://github.com/PabloSoage/Rustify) | Music player for Android, Windows, Linux, macOS, iOS and the web (self-hosted): your Spotify library with audio backends of your choice, over a native Rust core and one Compose Multiplatform interface | 2026-12-26 | Library / framework |
+| 212 | [fursonek/smooth](https://github.com/fursonek/smooth) | A bar, home panel, Start and window switcher for Windows 11, written in Rust | 2026-12-26 | Lainnya |
