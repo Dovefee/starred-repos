@@ -3,7 +3,7 @@
 Automatically synced from [@Dovefee's public GitHub stars](https://github.com/Dovefee?tab=stars).
 Star timestamps are shown in UTC; categories are inferred from each repository's public metadata.
 
-Total: **216** repositories. Ordered from oldest star to newest.
+Total: **217** repositories. Ordered from oldest star to newest.
 
 | No. | Repository | Description | Starred (UTC) | Category |
 | ---: | --- | --- | --- | --- |
@@ -223,3 +223,4 @@ Total: **216** repositories. Ordered from oldest star to newest.
 | 214 | [donibaso99-cpu/gpu-nongki-rust-kpm-8modules](https://github.com/donibaso99-cpu/gpu-nongki-rust-kpm-8modules) |  | 2026-12-27 | Mod / ekstensi |
 | 215 | [jeganxthan/Ferron](https://github.com/jeganxthan/Ferron) | A modern Rust-powered Linux desktop environment focused on performance, simplicity and native Wayland integration. | 2026-12-27 | Mod / ekstensi |
 | 216 | [hafidznoor/idn-finlogos](https://github.com/hafidznoor/idn-finlogos) | Indonesian fintech & financial institution logos - SVG, ESM imports, CDN-ready. v2 of indo-financial-logolibrary. | 2026-12-27 | Library / framework |
+| 217 | [bayurifkialghifari/cameratranslate](https://github.com/bayurifkialghifari/cameratranslate) | Offline-first Android live camera & screen translator with in-place currency/unit conversion, vertical manga mode, and anti-flicker AR inpainting. | 2026-12-28 | Mod / ekstensi |
