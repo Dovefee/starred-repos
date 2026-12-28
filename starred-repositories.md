@@ -3,7 +3,7 @@
 Automatically synced from [@Dovefee's public GitHub stars](https://github.com/Dovefee?tab=stars).
 Star timestamps are shown in UTC; categories are inferred from each repository's public metadata.
 
-Total: **227** repositories. Ordered from oldest star to newest.
+Total: **237** repositories. Ordered from oldest star to newest.
 
 | No. | Repository | Description | Starred (UTC) | Category |
 | ---: | --- | --- | --- | --- |
@@ -142,7 +142,7 @@ Total: **227** repositories. Ordered from oldest star to newest.
 | 133 | [southstar21dev/southstar21-patches](https://github.com/southstar21dev/southstar21-patches) | The most customizable patches on Morphe: Material3E, Liquid Glass, ad blocking, doomscroll blocking and more for Instagram, YouTube (+Music), Reddit, Pinterest, X. | 2026-12-12 | Mod / ekstensi |
 | 134 | [omacom/omarchy](https://github.com/omacom/omarchy) | Beautiful, Modern & Opinionated Linux | 2026-12-12 | Mod / ekstensi |
 | 135 | [andrew-babo/muse4ai](https://github.com/andrew-babo/muse4ai) | Muse4AI — open-source desktop app that gives your Muse accounts lasting AI employees (identity, memory, skills) and lets Claude, ChatGPT, Cursor and other agents brief them over MCP, REST or CLI. Local-first. Windows + experimental Linux. Not affiliated with Meta. | 2026-12-13 | Mod / ekstensi |
-| 136 | [ArtefactApp/Artefact](https://github.com/ArtefactApp/Artefact) | Free, open-source PDF reader and document editor for Android. Edit PDF, Word and Excel files offline, with notes, lists, photos and voice memos. Rust engine, Kotlin and Jetpack Compose. | 2026-12-13 | Aplikasi |
+| 136 | [ArtefactApp/Artefact](https://github.com/ArtefactApp/Artefact) | Free open-source PDF editor and reader for Android. Edit PDF, Word, Excel and PowerPoint (docx, xlsx, pptx) offline. Sign, annotate, scan and take notes in a fluid liquid-glass UI. No ads, no account, no internet. Formerly ClearPDF. | 2026-12-13 | Aplikasi |
 | 137 | [me-cafebabe-aosp-mainline/android_agents](https://github.com/me-cafebabe-aosp-mainline/android_agents) | Makes your agent behave like experienced retired LineageOS maintainers. Contributions are welcome. | 2026-12-14 | Lainnya |
 | 138 | [IzumiSenaSora/Generic_X86_64](https://github.com/IzumiSenaSora/Generic_X86_64) |  | 2026-12-14 | Lainnya |
 | 139 | [budicuy/dolphin-launcher](https://github.com/budicuy/dolphin-launcher) | Dolphin Launcher is a native desktop game launcher for Linux written in Rust and GPUI. It lets you download, update, repair, and run Windows PC games directly through Dolphin Launcher without installing each game's official launcher. | 2026-12-14 | Lainnya |
@@ -234,3 +234,13 @@ Total: **227** repositories. Ordered from oldest star to newest.
 | 225 | [qoisyahm/wallpaper-studio](https://github.com/qoisyahm/wallpaper-studio) | A light live wallpaper app for Windows 11, written in Rust | 2026-12-28 | Aplikasi |
 | 226 | [aliumutidiz/frame-rust](https://github.com/aliumutidiz/frame-rust) | Lightweight Windows 10/11 live wallpaper engine in Rust — supports Wallpaper Engine scenes, Live2D (Cubism 3/4/5), video, web & apps with low RAM/GPU usage. | 2026-12-28 | Aplikasi |
 | 227 | [erikz86/telegram-drive](https://github.com/erikz86/telegram-drive) |  | 2026-12-28 | Lainnya |
+| 228 | [daboynb/developer-verifier-placeholder](https://github.com/daboynb/developer-verifier-placeholder) | Empty APK placeholder for Android Developer Verifier (bypass install restrictions) | 2026-12-28 | Lainnya |
+| 229 | [beautifulrem/tdl-next](https://github.com/beautifulrem/tdl-next) | A fast, resumable Telegram downloader, uploader and exporter, written in Rust. Command-line tool and full-screen TUI. | 2026-12-28 | Developer tool |
+| 230 | [nimbra-mail/desktop](https://github.com/nimbra-mail/desktop) | A calm, fast email client for macOS, Windows and Linux. Native, keyboard-first and private by default. Works with Gmail, Microsoft, IMAP and JMAP. Built in Rust. | 2026-12-28 | Developer tool |
+| 231 | [danieldaeschle/rusty-teams](https://github.com/danieldaeschle/rusty-teams) | A fast, native Microsoft Teams chat client. | 2026-12-28 | Developer tool |
+| 232 | [rustyardorg/rustyard](https://github.com/rustyardorg/rustyard) | Free, open-source app store and package manager for Rust apps. Includes an MCP server for AI agents, a REST API and an open registry. | 2026-12-28 | Mod / ekstensi |
+| 233 | [VRonGitHub/RustCord](https://github.com/VRonGitHub/RustCord) | Lightweight native Discord client for Windows, Linux and macOS, written in Rust. No Electron, no browser engine. | 2026-12-28 | Developer tool |
+| 234 | [erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything) | Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift. | 2026-12-28 | Developer tool |
+| 235 | [crmne/zapfast](https://github.com/crmne/zapfast) | ZapFast: a fast, native WhatsApp client in Rust and egui | 2026-12-28 | Developer tool |
+| 236 | [Sujalx77/Rustyrar](https://github.com/Sujalx77/Rustyrar) | Fast, memory-safe, multi-threaded desktop archive manager built in Rust and Tauri v2 | 2026-12-28 | Aplikasi |
+| 237 | [EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything) | Find what's slow, test a fix in a private copy and prove the time saved, with the diff and the memory cost. CLI, MCP server and plugin for coding agents. | 2026-12-28 | Mod / ekstensi |
