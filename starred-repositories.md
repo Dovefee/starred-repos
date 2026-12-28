@@ -3,7 +3,7 @@
 Automatically synced from [@Dovefee's public GitHub stars](https://github.com/Dovefee?tab=stars).
 Star timestamps are shown in UTC; categories are inferred from each repository's public metadata.
 
-Total: **217** repositories. Ordered from oldest star to newest.
+Total: **227** repositories. Ordered from oldest star to newest.
 
 | No. | Repository | Description | Starred (UTC) | Category |
 | ---: | --- | --- | --- | --- |
@@ -204,7 +204,7 @@ Total: **217** repositories. Ordered from oldest star to newest.
 | 195 | [UnnamedPeople-Chin/zeph](https://github.com/UnnamedPeople-Chin/zeph) | WhatsApp Web desktop client built with Rust & Tauri v2 — multi-account, Quick-Peek preview, app lock & channel links. | 2026-12-23 | Developer tool |
 | 196 | [VIrage-bench/VIrage](https://github.com/VIrage-bench/VIrage) | Reproducible benchmarks for a recently released, widely played retail game, with scripted routes, reference saves, and extensible measurement probes. | 2026-12-23 | Bacaan / referensi |
 | 197 | [firdiannugraha-source/File-manager](https://github.com/firdiannugraha-source/File-manager) |  | 2026-12-23 | Aplikasi |
-| 198 | [aalmamunsikder/hackbook](https://github.com/aalmamunsikder/hackbook) | Prepare a PC for macOS in plain words: checks your hardware, builds the OpenCore EFI, makes the installer drive, and finds out why macOS did not start. With a window, a command line and an MCP server for AI agents. | 2026-12-23 | OS / sistem |
+| 198 | [aalmamunsikder/hackbook](https://github.com/aalmamunsikder/hackbook) | Hackbook, the hackintosh tool: checks your PC, builds the OpenCore EFI, makes the macOS installer drive, and finds out why macOS did not start. For Windows, Linux and macOS, with a command line and an MCP server for AI agents. | 2026-12-23 | OS / sistem |
 | 199 | [anlyetim/pebble-shell](https://github.com/anlyetim/pebble-shell) | A top bar, workspaces, a window manager and one theme for all of Windows 11, in a single Windhawk mod. | 2026-12-24 | Mod / ekstensi |
 | 200 | [BhargavPalan/DisableFlagSecureZygisk](https://github.com/BhargavPalan/DisableFlagSecureZygisk) | Standalone Zygisk module that enables screenshots and screen recording in FLAG_SECURE apps and blocks screenshot/recording detection. No LSPosed required. Supports Android 12+ on KernelSU, FinaSU, Magisk and APatch | 2026-12-24 | Mod / ekstensi |
 | 201 | [harbroi/Memories](https://github.com/harbroi/Memories) | Automatically back up and sync photos from DCIM/Camera to Telegram using the Telegram API. | 2026-12-25 | Lainnya |
@@ -224,3 +224,13 @@ Total: **217** repositories. Ordered from oldest star to newest.
 | 215 | [jeganxthan/Ferron](https://github.com/jeganxthan/Ferron) | A modern Rust-powered Linux desktop environment focused on performance, simplicity and native Wayland integration. | 2026-12-27 | Mod / ekstensi |
 | 216 | [hafidznoor/idn-finlogos](https://github.com/hafidznoor/idn-finlogos) | Indonesian fintech & financial institution logos - SVG, ESM imports, CDN-ready. v2 of indo-financial-logolibrary. | 2026-12-27 | Library / framework |
 | 217 | [bayurifkialghifari/cameratranslate](https://github.com/bayurifkialghifari/cameratranslate) | Offline-first Android live camera & screen translator with in-place currency/unit conversion, vertical manga mode, and anti-flicker AR inpainting. | 2026-12-28 | Mod / ekstensi |
+| 218 | [storytold/artcraft](https://github.com/storytold/artcraft) | ArtCraft is an intentional crafting engine for artists, designers, and filmmakers | 2026-12-28 | Lainnya |
+| 219 | [storytold/craft-launcher](https://github.com/storytold/craft-launcher) | The Craft App Launcher | 2026-12-28 | Aplikasi |
+| 220 | [Compass-Browser/Compass](https://github.com/Compass-Browser/Compass) | An open-source Arc alternative built on Chromium | 2026-12-28 | Aplikasi |
+| 221 | [toeverything/AFFiNE](https://github.com/toeverything/AFFiNE) | There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use. | 2026-12-28 | Aplikasi |
+| 222 | [obsidianmd/obsidian-releases](https://github.com/obsidianmd/obsidian-releases) | Community plugins list, theme list, and releases of Obsidian. | 2026-12-28 | Mod / ekstensi |
+| 223 | [obsidianmd/obsidian-skills](https://github.com/obsidianmd/obsidian-skills) | Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas. | 2026-12-28 | Developer tool |
+| 224 | [rlaope/oh-my-hermes](https://github.com/rlaope/oh-my-hermes) | ⚚ The agentic coding framework built for hermes agent | 2026-12-28 | Library / framework |
+| 225 | [qoisyahm/wallpaper-studio](https://github.com/qoisyahm/wallpaper-studio) | A light live wallpaper app for Windows 11, written in Rust | 2026-12-28 | Aplikasi |
+| 226 | [aliumutidiz/frame-rust](https://github.com/aliumutidiz/frame-rust) | Lightweight Windows 10/11 live wallpaper engine in Rust — supports Wallpaper Engine scenes, Live2D (Cubism 3/4/5), video, web & apps with low RAM/GPU usage. | 2026-12-28 | Aplikasi |
+| 227 | [erikz86/telegram-drive](https://github.com/erikz86/telegram-drive) |  | 2026-12-28 | Lainnya |
