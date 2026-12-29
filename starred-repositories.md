@@ -3,7 +3,7 @@
 Automatically synced from [@Dovefee's public GitHub stars](https://github.com/Dovefee?tab=stars).
 Star timestamps are shown in UTC; categories are inferred from each repository's public metadata.
 
-Total: **237** repositories. Ordered from oldest star to newest.
+Total: **240** repositories. Ordered from oldest star to newest.
 
 | No. | Repository | Description | Starred (UTC) | Category |
 | ---: | --- | --- | --- | --- |
@@ -244,3 +244,6 @@ Total: **237** repositories. Ordered from oldest star to newest.
 | 235 | [crmne/zapfast](https://github.com/crmne/zapfast) | ZapFast: a fast, native WhatsApp client in Rust and egui | 2026-12-28 | Developer tool |
 | 236 | [Sujalx77/Rustyrar](https://github.com/Sujalx77/Rustyrar) | Fast, memory-safe, multi-threaded desktop archive manager built in Rust and Tauri v2 | 2026-12-28 | Aplikasi |
 | 237 | [EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything) | Find what's slow, test a fix in a private copy and prove the time saved, with the diff and the memory cost. CLI, MCP server and plugin for coding agents. | 2026-12-28 | Mod / ekstensi |
+| 238 | [end-4/dots-hyprland](https://github.com/end-4/dots-hyprland) | Usability-first dotfiles | 2026-12-29 | Lainnya |
+| 239 | [etherka01/platine](https://github.com/etherka01/platine) | Burn CDs, fill old iPods, copy MP3s and record cassettes, straight from your playlists. | 2026-12-29 | Lainnya |
+| 240 | [thumanggors/cancut](https://github.com/thumanggors/cancut) | Editor video open source untuk Windows dan Android, tanpa watermark \| Free video editor in Rust | 2026-12-29 | Aplikasi |
