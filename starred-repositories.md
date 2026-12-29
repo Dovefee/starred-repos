@@ -1,21 +1,21 @@
 # Starred repositories
 
 Automatically synced from [@Dovefee's public GitHub stars](https://github.com/Dovefee?tab=stars).
-Total: **243** repositories · Latest star: **2026-12-29** (UTC) · Ordered from newest star to oldest within each category.
+Total: **247** repositories · Latest star: **2026-12-29** (UTC) · Ordered from newest star to oldest within each category.
 
 ## Ringkasan kategori
 
 | Kategori | Jumlah |
 | --- | ---: |
 | [Riset & Akademik](#riset-akademik) | 12 |
-| [AI, Agent & Skill](#ai-agent-skill) | 41 |
+| [AI, Agent & Skill](#ai-agent-skill) | 42 |
 | [Android Root & Mod](#android-root-mod) | 42 |
 | [OS, Hackintosh & Emulasi](#os-hackintosh-emulasi) | 23 |
 | [Ricing & Desktop UI](#ricing-desktop-ui) | 22 |
 | [Jaringan, Server & Keamanan](#jaringan-server-keamanan) | 20 |
-| [Aplikasi & Client](#aplikasi-client) | 70 |
+| [Aplikasi & Client](#aplikasi-client) | 71 |
 | [Dev Tool, Library & Desain](#dev-tool-library-desain) | 9 |
-| [Lainnya](#lainnya) | 4 |
+| [Lainnya](#lainnya) | 6 |
 
 ## Riset & Akademik
 
@@ -38,6 +38,7 @@ Total: **243** repositories · Latest star: **2026-12-29** (UTC) · Ordered from
 
 | Repository | Description | Language | Starred (UTC) |
 | --- | --- | --- | --- |
+| [github/copilot-cli](https://github.com/github/copilot-cli) | GitHub Copilot CLI brings the power of Copilot coding agent directly to your terminal. | Python | 2026-12-29 |
 | [monid-ai/monid](https://github.com/monid-ai/monid) | Monid - OpenRouter for agent tools. Join our community at https://discord.gg/rQzztcgJV8 | TypeScript | 2026-12-29 |
 | [rustyardorg/rustyard](https://github.com/rustyardorg/rustyard) | Free, open-source app store and package manager for Rust apps. Includes an MCP server for AI agents, a REST API and an open registry. | Rust | 2026-12-28 |
 | [rlaope/oh-my-hermes](https://github.com/rlaope/oh-my-hermes) | ⚚ The engineering intelligence packages built for hermes-agent | Python | 2026-12-28 |
@@ -143,7 +144,7 @@ Total: **243** repositories · Latest star: **2026-12-29** (UTC) · Ordered from
 | [IzumiSenaSora/Generic_X86_64](https://github.com/IzumiSenaSora/Generic_X86_64) | — | — | 2026-12-14 |
 | [omacom/omarchy](https://github.com/omacom/omarchy) | Beautiful, Modern & Opinionated Linux | Shell | 2026-12-12 |
 | [LiberNT/LiberNT](https://github.com/LiberNT/LiberNT) | A free Windows-compatible Operating System | C | 2026-12-11 |
-| [alpersamur3/asoft-ios-android](https://github.com/alpersamur3/asoft-ios-android) | iOS in an Android app, Thats it :) | Java | 2026-12-10 |
+| [alpersamur3/asoft-ios-android](https://github.com/alpersamur3/asoft-ios-android) | Run iOS 27, macOS and watchOS on an Android phone, on its own chip. No PC, no root. | Java | 2026-12-10 |
 | [mxhm11cr/WSM](https://github.com/mxhm11cr/WSM) | Run Mac apps on Windows in separate windows or use the full desktop in Mac mode. Generally stable with macOS Tahoe; macOS 27 remains experimental. Download only from the official repository: https://github.com/mxhm11cr/WSM/releases | C++ | 2026-12-08 |
 | [waydroid-helper/waydroid-helper](https://github.com/waydroid-helper/waydroid-helper) | — | Python | 2026-12-07 |
 | [atomsprout/vphone-windows](https://github.com/atomsprout/vphone-windows) | Run full iOS as a windowed app on x86-64 Windows: an emulated virtual iPhone on QEMU, GPU-rendered through Vulkan. | Swift | 2026-12-07 |
@@ -163,7 +164,7 @@ Total: **243** repositories · Latest star: **2026-12-29** (UTC) · Ordered from
 | [aliumutidiz/frame-rust](https://github.com/aliumutidiz/frame-rust) | Lightweight Windows 10/11 live wallpaper engine in Rust — supports Wallpaper Engine scenes, Live2D (Cubism 3/4/5), video, web & apps with low RAM/GPU usage. | Rust | 2026-12-28 |
 | [qoisyahm/wallpaper-studio](https://github.com/qoisyahm/wallpaper-studio) | A light live wallpaper app for Windows 11, written in Rust | Rust | 2026-12-28 |
 | [jeganxthan/Ferron](https://github.com/jeganxthan/Ferron) | A modern Rust-powered Linux desktop environment focused on performance, simplicity and native Wayland integration. | Rust | 2026-12-27 |
-| [Lernoff/loff-tablet](https://github.com/Lernoff/loff-tablet) | LOFF: Dynamic Island and taskbar replacement for Windows 10/11. Windows, music, volume mixer, clipboard history and notifications in one island | — | 2026-12-27 |
+| [Lernoff/loff-pill](https://github.com/Lernoff/loff-pill) | LOFF: Dynamic Island and taskbar replacement for Windows 10/11. Windows, music, volume mixer, clipboard history and notifications in one island | — | 2026-12-27 |
 | [fursonek/smooth](https://github.com/fursonek/smooth) | A bar, home panel, Start and window switcher for Windows 11, written in Rust | Rust | 2026-12-26 |
 | [Alnyz/dynamic-island](https://github.com/Alnyz/dynamic-island) | A Dynamic Island for KDE Plasma 6 on Wayland: now playing, volume and notification alerts, and a small panel with calendar, weather, timer and tools. | QML | 2026-12-26 |
 | [anlyetim/pebble-shell](https://github.com/anlyetim/pebble-shell) | A top bar, workspaces, a window manager and one theme for all of Windows 11, in a single Windhawk mod. | C++ | 2026-12-24 |
@@ -211,6 +212,7 @@ Total: **243** repositories · Latest star: **2026-12-29** (UTC) · Ordered from
 
 | Repository | Description | Language | Starred (UTC) |
 | --- | --- | --- | --- |
+| [Kurohiko-id/Waku-Discord-Co-op-Webcam-Isolator-Overlay](https://github.com/Kurohiko-id/Waku-Discord-Co-op-Webcam-Isolator-Overlay) | Waku : Discord Co-op Webcam Isolator Overlay | JavaScript | 2026-12-29 |
 | [ilryz/rfquickshare](https://github.com/ilryz/rfquickshare) | Experimental Quick Share community add-on for RustyFiles on Windows 11 x64 | Rust | 2026-12-29 |
 | [thumanggors/cancut](https://github.com/thumanggors/cancut) | Editor video open source untuk Windows dan Android, tanpa watermark \| Free video editor in Rust | Rust | 2026-12-29 |
 | [etherka01/platine](https://github.com/etherka01/platine) | Burn CDs, fill old iPods, copy MP3s and record cassettes, straight from your playlists. | — | 2026-12-29 |
@@ -300,6 +302,8 @@ Total: **243** repositories · Latest star: **2026-12-29** (UTC) · Ordered from
 
 | Repository | Description | Language | Starred (UTC) |
 | --- | --- | --- | --- |
+| [rokartur/rscode](https://github.com/rokartur/rscode) | Visual Studio Code, rebuilt in Rust | Rust | 2026-12-29 |
+| [Kurohiko-id/Kurodock](https://github.com/Kurohiko-id/Kurodock) | Kuro Dock: OBS plugin with scene organizer, search, notes, toolbar and emergency button | C++ | 2026-12-29 |
 | [slayedkaito/smoothcam-web](https://github.com/slayedkaito/smoothcam-web) | — | TypeScript | 2026-12-08 |
 | [craxid/mousike](https://github.com/craxid/mousike) | — | Kotlin | 2026-11-26 |
 | [Parivallalin/downloads](https://github.com/Parivallalin/downloads) | — | HTML | 2026-11-22 |
