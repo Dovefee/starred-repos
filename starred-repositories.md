@@ -3,7 +3,7 @@
 Automatically synced from [@Dovefee's public GitHub stars](https://github.com/Dovefee?tab=stars).
 Star timestamps are shown in UTC; categories are inferred from each repository's public metadata.
 
-Total: **240** repositories. Ordered from oldest star to newest.
+Total: **244** repositories. Ordered from oldest star to newest.
 
 | No. | Repository | Description | Starred (UTC) | Category |
 | ---: | --- | --- | --- | --- |
@@ -53,7 +53,7 @@ Total: **240** repositories. Ordered from oldest star to newest.
 | 44 | [Zackriya-Solutions/meetily](https://github.com/Zackriya-Solutions/meetily) | Privacy-first AI meeting note taker for Windows, macOS and Linux. Free, open source (MIT). On-device Whisper/Parakeet transcription and speaker diarization, no meeting bot. Open-source alternative to Granola, Otter and Fireflies. https://meetily.ai | 2026-11-20 | Lainnya |
 | 45 | [Dr-TSNG/ZygiskNext](https://github.com/Dr-TSNG/ZygiskNext) | Standalone implementation of Zygisk | 2026-11-21 | Mod / ekstensi |
 | 46 | [PerformanC/ReZygisk](https://github.com/PerformanC/ReZygisk) | Transparent implementation of Zygisk. | 2026-11-21 | Mod / ekstensi |
-| 47 | [Parivallalin/hifinis](https://github.com/Parivallalin/hifinis) | Hifinis — hi-res, bit-perfect music player for Android. Website, privacy policy & APK releases. By Curvio Studio. | 2026-11-22 | Aplikasi |
+| 47 | [Parivallalin/downloads](https://github.com/Parivallalin/downloads) |  | 2026-11-22 | Lainnya |
 | 48 | [Zusyaku/Module-Magisk](https://github.com/Zusyaku/Module-Magisk) | For Root Android | 2026-11-24 | Mod / ekstensi |
 | 49 | [7Mohan/mohalaboptimazation](https://github.com/7Mohan/mohalaboptimazation) | ⚡ Moha Lab Optimization — real Android gaming tweaks. Free, no ads. Download the APK from Releases. | 2026-11-24 | Lainnya |
 | 50 | [Ryuta290/VOID_ADB](https://github.com/Ryuta290/VOID_ADB) | Otimizador via Shizuku. | 2026-11-24 | Lainnya |
@@ -158,7 +158,7 @@ Total: **240** repositories. Ordered from oldest star to newest.
 | 149 | [tiann/iDroid](https://github.com/tiann/iDroid) | Run unmodified iOS natively on Android, in an ordinary app. Also iPadOS, macOS, watchOS and tvOS. No root, no emulation. | 2026-12-16 | Mod / ekstensi |
 | 150 | [dreamhunter2333/cloudflare_temp_email](https://github.com/dreamhunter2333/cloudflare_temp_email) | Self-host temporary email on your own domain with Cloudflare Workers. Send and receive mail with attachments and use SMTP, IMAP, or Telegram. \| 基于 Cloudflare Workers 自建域名临时邮箱，支持收发邮件、附件、SMTP、IMAP 和 Telegram。 | 2026-12-16 | Server / jaringan |
 | 151 | [vercel-labs/skills](https://github.com/vercel-labs/skills) | The open agent skills tool - npx skills | 2026-12-16 | Skill AI |
-| 152 | [aicodedecode/awesome-muse-skills](https://github.com/aicodedecode/awesome-muse-skills) | 3,485 agent skills for Muse & other AI agents — 950 originals + 2,535 curated in SKILL.md. Works with Muse, Claude, ChatGPT, Grok, Antigravity. Safety-reviewed & free, by Abhit Tomar · museaicodes.com | 2026-12-16 | Skill AI |
+| 152 | [aicodedecode/awesome-muse-skills](https://github.com/aicodedecode/awesome-muse-skills) | 3,485 agent awesome skills for Muse & other AI agents — 950 originals + 2,535 curated in SKILL.md. Works with Muse, Claude, ChatGPT, Grok, Antigravity. Safety-reviewed & free, by Abhit Tomar · museaicodes.com | 2026-12-16 | Bacaan / referensi |
 | 153 | [shuo4476-ship-it/muse-active-learning](https://github.com/shuo4476-ship-it/muse-active-learning) | Muse 主动学习 skill：让 Muse 遇到不会的事主动去 GitHub 学习、经用户确认后使用，并沉淀为记忆和技能 | 2026-12-16 | Lainnya |
 | 154 | [linx-systems/clamui](https://github.com/linx-systems/clamui) | ClamAV Desktop application ( GUI ) | 2026-12-16 | Aplikasi |
 | 155 | [PopostAI/popost](https://github.com/PopostAI/popost) | Remake viral videos and image posts with AI agents. Turn links from 10+ platforms, including TikTok, Instagram, and YouTube, into editable projects. 200+ templates and support for 20+ agents including Codex and Claude Code. Free to run locally. | 2026-12-16 | Lainnya |
@@ -222,7 +222,7 @@ Total: **240** repositories. Ordered from oldest star to newest.
 | 213 | [Lernoff/loff-tablet](https://github.com/Lernoff/loff-tablet) | LOFF: Dynamic Island and taskbar replacement for Windows 10/11. Windows, music, volume mixer, clipboard history and notifications in one island | 2026-12-27 | Developer tool |
 | 214 | [donibaso99-cpu/gpu-nongki-rust-kpm-8modules](https://github.com/donibaso99-cpu/gpu-nongki-rust-kpm-8modules) |  | 2026-12-27 | Mod / ekstensi |
 | 215 | [jeganxthan/Ferron](https://github.com/jeganxthan/Ferron) | A modern Rust-powered Linux desktop environment focused on performance, simplicity and native Wayland integration. | 2026-12-27 | Mod / ekstensi |
-| 216 | [hafidznoor/idn-finlogos](https://github.com/hafidznoor/idn-finlogos) | Indonesian fintech & financial institution logos - SVG, ESM imports, CDN-ready. v2 of indo-financial-logolibrary. | 2026-12-27 | Library / framework |
+| 216 | [hafidznoor/idn-finlogos](https://github.com/hafidznoor/idn-finlogos) | Indonesian financial logos for banks, e-wallets, payment networks, and more. Optimized SVGs for web and mobile, with ESM imports and CDN access. | 2026-12-27 | Library / framework |
 | 217 | [bayurifkialghifari/cameratranslate](https://github.com/bayurifkialghifari/cameratranslate) | Offline-first Android live camera & screen translator with in-place currency/unit conversion, vertical manga mode, and anti-flicker AR inpainting. | 2026-12-28 | Mod / ekstensi |
 | 218 | [storytold/artcraft](https://github.com/storytold/artcraft) | ArtCraft is an intentional crafting engine for artists, designers, and filmmakers | 2026-12-28 | Lainnya |
 | 219 | [storytold/craft-launcher](https://github.com/storytold/craft-launcher) | The Craft App Launcher | 2026-12-28 | Aplikasi |
@@ -247,3 +247,7 @@ Total: **240** repositories. Ordered from oldest star to newest.
 | 238 | [end-4/dots-hyprland](https://github.com/end-4/dots-hyprland) | Usability-first dotfiles | 2026-12-29 | Lainnya |
 | 239 | [etherka01/platine](https://github.com/etherka01/platine) | Burn CDs, fill old iPods, copy MP3s and record cassettes, straight from your playlists. | 2026-12-29 | Lainnya |
 | 240 | [thumanggors/cancut](https://github.com/thumanggors/cancut) | Editor video open source untuk Windows dan Android, tanpa watermark \| Free video editor in Rust | 2026-12-29 | Aplikasi |
+| 241 | [ilryz/rfquickshare](https://github.com/ilryz/rfquickshare) | Experimental Quick Share community add-on for RustyFiles on Windows 11 x64 | 2026-12-29 | Eksperimen / riset |
+| 242 | [monid-ai/monid](https://github.com/monid-ai/monid) | Monid - OpenRouter for agent tools. Join our community at https://discord.gg/rQzztcgJV8 | 2026-12-29 | Lainnya |
+| 243 | [cameleonnbss/dolphy-enhanced](https://github.com/cameleonnbss/dolphy-enhanced) | Dolphy Enhanced — Android multi-tool for wireless protocol research, NFC/RFID and hardware emulation. 15 languages, card database, streaming wordlists, AI module generator. | 2026-12-29 | Mod / ekstensi |
+| 244 | [zhinea/tinydroid](https://github.com/zhinea/tinydroid) | An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser. | 2026-12-29 | Aplikasi |
