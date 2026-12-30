@@ -7,13 +7,14 @@ import re
 import urllib.error
 import urllib.request
 from collections import defaultdict
-from datetime import datetime
+from datetime import datetime, timezone
 from pathlib import Path
 
 
 ROOT = Path(__file__).resolve().parent.parent
 OVERRIDES_PATH = ROOT / "scripts" / "overrides.json"
 OUTPUT_PATH = ROOT / "starred-repositories.md"
+DATA_PATH = ROOT / "docs" / "data" / "stars.json"
 
 CATEGORY_RULES = [
     (
@@ -485,13 +486,57 @@ def render_markdown(username, repositories, overrides=None):
     return "\n".join(lines) + "\n"
 
 
+def export_stars_json(repositories, path=DATA_PATH, overrides=None, last_updated=None):
+    exported_repositories = []
+    for item in repositories:
+        repository = item.get("repo")
+        if not item.get("starred_at") or not isinstance(repository, dict):
+            raise ValueError("GitHub returned a star without its timestamp or repository metadata")
+        full_name = repository.get("full_name")
+        if not full_name:
+            raise ValueError("GitHub returned a repository without its full name")
+        datetime.fromisoformat(item["starred_at"].replace("Z", "+00:00"))
+        exported_repositories.append(
+            {
+                "full_name": full_name,
+                "url": repository.get("html_url") or f"https://github.com/{full_name}",
+                "description": repository.get("description") or "",
+                "language": repository.get("language") or "",
+                "category": classify_repository(repository, overrides),
+                "starred_at": item["starred_at"],
+            }
+        )
+
+    exported_repositories.sort(
+        key=lambda item: (item["starred_at"], item["full_name"].lower()),
+        reverse=True,
+    )
+    updated_at = last_updated or datetime.now(timezone.utc)
+    if updated_at.tzinfo is None:
+        updated_at = updated_at.replace(tzinfo=timezone.utc)
+    payload = {
+        "metadata": {
+            "total_repositories": len(exported_repositories),
+            "last_updated": updated_at.astimezone(timezone.utc).isoformat().replace("+00:00", "Z"),
+        },
+        "repositories": exported_repositories,
+    }
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(json.dumps(payload, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    return payload
+
+
 def main():
     username = os.environ.get("GITHUB_USERNAME", "Dovefee")
     token = os.environ.get("GITHUB_TOKEN", "")
     repositories = fetch_starred_repositories(username, token)
     overrides = load_overrides()
     OUTPUT_PATH.write_text(render_markdown(username, repositories, overrides), encoding="utf-8")
-    print(f"Updated {OUTPUT_PATH.name} with {len(repositories)} starred repositories.")
+    payload = export_stars_json(repositories, overrides=overrides)
+    print(
+        f"Updated {OUTPUT_PATH.name} and {DATA_PATH.relative_to(ROOT)} "
+        f"with {payload['metadata']['total_repositories']} starred repositories."
+    )
 
 
 if __name__ == "__main__":

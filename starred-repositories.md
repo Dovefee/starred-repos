@@ -1,27 +1,32 @@
 # Starred repositories
 
 Automatically synced from [@Dovefee's public GitHub stars](https://github.com/Dovefee?tab=stars).
-Total: **268** repositories · Latest star: **2026-12-30** (UTC) · Ordered from newest star to oldest.
+Total: **273** repositories · Latest star: **2026-12-30** (UTC) · Ordered from newest star to oldest.
 
 ## Ringkasan kategori
 
 | Kategori | Jumlah |
 | --- | ---: |
 | [Riset & Akademik](#riset-akademik) | 6 |
-| [AI, Agent & Skill](#ai-agent-skill) | 49 |
+| [AI, Agent & Skill](#ai-agent-skill) | 51 |
 | [Android Root & Mod](#android-root-mod) | 43 |
 | [OS, Hackintosh & Emulasi](#os-hackintosh-emulasi) | 23 |
-| [Ricing & Desktop UI](#ricing-desktop-ui) | 22 |
+| [Ricing & Desktop UI](#ricing-desktop-ui) | 23 |
 | [Jaringan, Server & Keamanan](#jaringan-server-keamanan) | 20 |
 | [Media, Audio & Streaming](#media-audio-streaming) | 30 |
 | [Dev Tool, Library & Desain](#dev-tool-library-desain) | 18 |
 | [Aplikasi & Utilitas](#aplikasi-utilitas) | 42 |
-| [Lainnya](#lainnya) | 15 |
+| [Lainnya](#lainnya) | 17 |
 
 ## Baru Di-star (15 Terbaru)
 
 | Repository | Description | Language | Starred (UTC) |
 | --- | --- | --- | --- |
+| [K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | Turn any AI agent into an AI Scientist. The #1 Agent Skills library for science, used by 250,000+ scientists worldwide. 177 ready-to-use validated skills plus 100+ scientific databases covering biology, chemistry, medicine, and drug discovery. Compatible with Cursor, Claude Code, Codex, Pi, Antigravity, and the open Agent Skills standard. | Python | 2026-12-30 |
+| [KodekaTeam/superior-skills](https://github.com/KodekaTeam/superior-skills) | Build smarter. Work superior. An opinionated rule set for AI coding agents to create original interfaces, compelling content, and production-ready code. | PowerShell | 2026-12-30 |
+| [dypras666/SigerOS](https://github.com/dypras666/SigerOS) | Alpha, not for production. A small desktop operating system for ARM64 computers, written in Rust on the Armbian kernel. | Rust | 2026-12-30 |
+| [Larcel09/larcclipper-pro](https://github.com/Larcel09/larcclipper-pro) | AI-powered desktop video clipper that turns long videos into vertical shorts with smart reframing, animated captions, and GPU rendering. | Python | 2026-12-30 |
+| [Rover1218/PixelPerch](https://github.com/Rover1218/PixelPerch) | A Dynamic Island and a glass dock (taskbar replacement) for Windows 11 and Windows 10, on x64 and ARM64: music, calendar, file shelf, clipboard and more. One small file, written in Rust. | Rust | 2026-12-30 |
 | [oentoro/autoclipper](https://github.com/oentoro/autoclipper) | — | TypeScript | 2026-12-30 |
 | [dipqi/warganetizer](https://github.com/dipqi/warganetizer) | Skill AI untuk menulis ulang teks jadi bahasa warganet Indonesia di Threads, X, Facebook Groups, dan komentar TikTok. Turunan humanizer-indonesia. Untuk Claude, juga ChatGPT, Gemini, dan AI lain. | Python | 2026-12-30 |
 | [yodeput/mused](https://github.com/yodeput/mused) | Unofficial muse ACP & MCP Server for personal Muse (muse.ai) cloud agents | Rust | 2026-12-30 |
@@ -32,11 +37,6 @@ Total: **268** repositories · Latest star: **2026-12-30** (UTC) · Ordered from
 | [pdfarranger/pdfarranger](https://github.com/pdfarranger/pdfarranger) | Small python-gtk application, which helps the user to merge or split PDF documents and rotate, crop and rearrange their pages using an interactive and intuitive graphical interface. | Python | 2026-12-30 |
 | [bitwarden/clients](https://github.com/bitwarden/clients) | Bitwarden client apps (web, browser extension, desktop, and cli). | TypeScript | 2026-12-30 |
 | [ONLYOFFICE/DesktopEditors](https://github.com/ONLYOFFICE/DesktopEditors) | Open-source office suite pack that comprises all the tools you need to work with documents, spreadsheets, presentations, PDFs, and PDF forms on Windows, Linux, and macOS | — | 2026-12-30 |
-| [Arcie94/PodClip-Releases](https://github.com/Arcie94/PodClip-Releases) | — | — | 2026-12-30 |
-| [Comfy-Org/ComfyUI](https://github.com/Comfy-Org/ComfyUI) | The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface. The fastest local inference engine in the world. | Python | 2026-12-30 |
-| [resemble-ai/chatterbox](https://github.com/resemble-ai/chatterbox) | SoTA open-source TTS | Python | 2026-12-30 |
-| [Anjok07/ultimatevocalremovergui](https://github.com/Anjok07/ultimatevocalremovergui) | GUI for a Vocal Remover that uses Deep Neural Networks. | Python | 2026-12-30 |
-| [chidiwilliams/buzz](https://github.com/chidiwilliams/buzz) | Buzz transcribes and translates audio offline on your personal computer. Powered by OpenAI's Whisper. | Python | 2026-12-30 |
 
 ## Riset & Akademik
 
@@ -55,6 +55,8 @@ Total: **268** repositories · Latest star: **2026-12-30** (UTC) · Ordered from
 
 | Repository | Description | Language | Starred (UTC) |
 | --- | --- | --- | --- |
+| [K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | Turn any AI agent into an AI Scientist. The #1 Agent Skills library for science, used by 250,000+ scientists worldwide. 177 ready-to-use validated skills plus 100+ scientific databases covering biology, chemistry, medicine, and drug discovery. Compatible with Cursor, Claude Code, Codex, Pi, Antigravity, and the open Agent Skills standard. | Python | 2026-12-30 |
+| [KodekaTeam/superior-skills](https://github.com/KodekaTeam/superior-skills) | Build smarter. Work superior. An opinionated rule set for AI coding agents to create original interfaces, compelling content, and production-ready code. | PowerShell | 2026-12-30 |
 | [yodeput/mused](https://github.com/yodeput/mused) | Unofficial muse ACP & MCP Server for personal Muse (muse.ai) cloud agents | Rust | 2026-12-30 |
 | [OpenHands/OpenHands](https://github.com/OpenHands/OpenHands) | 🙌 OpenHands: AI-Driven Development | TypeScript | 2026-12-30 |
 | [janhq/jan](https://github.com/janhq/jan) | Jan is an open source alternative to ChatGPT that runs 100% offline on your computer. | Rust | 2026-12-30 |
@@ -111,7 +113,7 @@ Total: **268** repositories · Latest star: **2026-12-30** (UTC) · Ordered from
 
 | Repository | Description | Language | Starred (UTC) |
 | --- | --- | --- | --- |
-| [zhinea/tinydroid](https://github.com/zhinea/tinydroid) | An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser. | C | 2026-12-29 |
+| [zhinea/tinydroid](https://github.com/zhinea/tinydroid) | An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser. | Rust | 2026-12-29 |
 | [daboynb/developer-verifier-placeholder](https://github.com/daboynb/developer-verifier-placeholder) | Empty APK placeholder for Android Developer Verifier (bypass install restrictions) | Shell | 2026-12-28 |
 | [BhargavPalan/DisableFlagSecureZygisk](https://github.com/BhargavPalan/DisableFlagSecureZygisk) | Standalone Zygisk module that enables screenshots and screen recording in FLAG_SECURE apps and blocks screenshot/recording detection. No LSPosed required. Supports Android 12+ on KernelSU, FinaSU, Magisk and APatch | C++ | 2026-12-24 |
 | [imribiy/XOS](https://github.com/imribiy/XOS) | XOS: a Windows optimization suite for gaming and privacy. Source, releases, installation guide and FAQ. | Rust | 2026-12-20 |
@@ -191,6 +193,7 @@ Total: **268** repositories · Latest star: **2026-12-30** (UTC) · Ordered from
 
 | Repository | Description | Language | Starred (UTC) |
 | --- | --- | --- | --- |
+| [Rover1218/PixelPerch](https://github.com/Rover1218/PixelPerch) | A Dynamic Island and a glass dock (taskbar replacement) for Windows 11 and Windows 10, on x64 and ARM64: music, calendar, file shelf, clipboard and more. One small file, written in Rust. | Rust | 2026-12-30 |
 | [end-4/dots-hyprland](https://github.com/end-4/dots-hyprland) | Usability-first dotfiles | QML | 2026-12-29 |
 | [aliumutidiz/frame-rust](https://github.com/aliumutidiz/frame-rust) | Lightweight Windows 10/11 live wallpaper engine in Rust — supports Wallpaper Engine scenes, Live2D (Cubism 3/4/5), video, web & apps with low RAM/GPU usage. | Rust | 2026-12-28 |
 | [qoisyahm/wallpaper-studio](https://github.com/qoisyahm/wallpaper-studio) | A light live wallpaper app for Windows 11, written in Rust | Rust | 2026-12-28 |
@@ -286,7 +289,7 @@ Total: **268** repositories · Latest star: **2026-12-30** (UTC) · Ordered from
 | --- | --- | --- | --- |
 | [bitwarden/clients](https://github.com/bitwarden/clients) | Bitwarden client apps (web, browser extension, desktop, and cli). | TypeScript | 2026-12-30 |
 | [rokartur/rscode](https://github.com/rokartur/rscode) | Visual Studio Code, rebuilt in Rust | Rust | 2026-12-29 |
-| [erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything) | Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift. | Rust | 2026-12-28 |
+| [erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything) | Rewrite your app in Rust, piece by piece, checked against the original at every step. Claude Code plugin and skill that also works in Codex and Cursor. Ports TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift. | Rust | 2026-12-28 |
 | [toeverything/AFFiNE](https://github.com/toeverything/AFFiNE) | There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use. | TypeScript | 2026-12-28 |
 | [storytold/artcraft](https://github.com/storytold/artcraft) | ArtCraft is an intentional crafting engine for artists, designers, and filmmakers | Rust | 2026-12-28 |
 | [hafidznoor/idn-finlogos](https://github.com/hafidznoor/idn-finlogos) | Indonesian financial logos for banks, e-wallets, payment networks, and more. Optimized SVGs for web and mobile, with ESM imports and CDN access. | JavaScript | 2026-12-27 |
@@ -358,6 +361,8 @@ Total: **268** repositories · Latest star: **2026-12-30** (UTC) · Ordered from
 
 | Repository | Description | Language | Starred (UTC) |
 | --- | --- | --- | --- |
+| [dypras666/SigerOS](https://github.com/dypras666/SigerOS) | Alpha, not for production. A small desktop operating system for ARM64 computers, written in Rust on the Armbian kernel. | Rust | 2026-12-30 |
+| [Larcel09/larcclipper-pro](https://github.com/Larcel09/larcclipper-pro) | AI-powered desktop video clipper that turns long videos into vertical shorts with smart reframing, animated captions, and GPU rendering. | Python | 2026-12-30 |
 | [oentoro/autoclipper](https://github.com/oentoro/autoclipper) | — | TypeScript | 2026-12-30 |
 | [Arcie94/PodClip-Releases](https://github.com/Arcie94/PodClip-Releases) | — | — | 2026-12-30 |
 | [Comfy-Org/ComfyUI](https://github.com/Comfy-Org/ComfyUI) | The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface. The fastest local inference engine in the world. | Python | 2026-12-30 |

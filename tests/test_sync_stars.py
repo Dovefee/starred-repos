@@ -1,11 +1,13 @@
 import json
 import tempfile
 import unittest
+from datetime import datetime
 from pathlib import Path
 
 from scripts.sync_stars import (
     CATEGORY_ORDER,
     classify_repository,
+    export_stars_json,
     load_overrides,
     render_markdown,
 )
@@ -89,6 +91,48 @@ class RenderMarkdownTests(unittest.TestCase):
         self.assertIn("[↑ Kembali ke atas](#starred-repositories)", markdown)
         self.assertIn("| Repository | Description | Language | Starred (UTC) |", markdown)
         self.assertLess(markdown.index("owner/repo-17]"), markdown.index("owner/repo-1]"))
+
+
+class ExportStarsJsonTests(unittest.TestCase):
+    def test_json_export_contains_metadata_and_structured_repository_fields(self):
+        repositories = [
+            {
+                "starred_at": "2026-01-02T12:00:00Z",
+                "repo": {
+                    "full_name": "owner/file-manager",
+                    "html_url": "https://github.com/owner/file-manager",
+                    "description": "A file manager",
+                    "language": "Rust",
+                },
+            },
+            {
+                "starred_at": "2026-01-03T12:00:00Z",
+                "repo": {
+                    "full_name": "owner/empty",
+                    "description": None,
+                    "language": None,
+                },
+            },
+        ]
+
+        with tempfile.TemporaryDirectory() as directory:
+            path = Path(directory) / "data" / "stars.json"
+            payload = export_stars_json(
+                repositories,
+                path=path,
+                last_updated=datetime.fromisoformat("2026-01-04T00:00:00+00:00"),
+            )
+
+            self.assertEqual(payload["metadata"]["total_repositories"], 2)
+            self.assertEqual(payload["metadata"]["last_updated"], "2026-01-04T00:00:00Z")
+            self.assertEqual(payload["repositories"][0]["full_name"], "owner/empty")
+            self.assertEqual(
+                set(payload["repositories"][0]),
+                {"full_name", "url", "description", "language", "category", "starred_at"},
+            )
+            self.assertEqual(payload["repositories"][0]["url"], "https://github.com/owner/empty")
+            self.assertEqual(payload["repositories"][0]["category"], "Lainnya")
+            self.assertEqual(json.loads(path.read_text(encoding="utf-8")), payload)
 
 
 if __name__ == "__main__":
