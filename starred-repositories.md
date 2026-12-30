@@ -1,38 +1,54 @@
 # Starred repositories
 
 Automatically synced from [@Dovefee's public GitHub stars](https://github.com/Dovefee?tab=stars).
-Total: **247** repositories · Latest star: **2026-12-29** (UTC) · Ordered from newest star to oldest within each category.
+Total: **249** repositories · Latest star: **2026-12-29** (UTC) · Ordered from newest star to oldest.
 
 ## Ringkasan kategori
 
 | Kategori | Jumlah |
 | --- | ---: |
-| [Riset & Akademik](#riset-akademik) | 12 |
-| [AI, Agent & Skill](#ai-agent-skill) | 42 |
-| [Android Root & Mod](#android-root-mod) | 42 |
+| [Riset & Akademik](#riset-akademik) | 5 |
+| [AI, Agent & Skill](#ai-agent-skill) | 45 |
+| [Android Root & Mod](#android-root-mod) | 43 |
 | [OS, Hackintosh & Emulasi](#os-hackintosh-emulasi) | 23 |
 | [Ricing & Desktop UI](#ricing-desktop-ui) | 22 |
-| [Jaringan, Server & Keamanan](#jaringan-server-keamanan) | 20 |
-| [Aplikasi & Client](#aplikasi-client) | 71 |
-| [Dev Tool, Library & Desain](#dev-tool-library-desain) | 9 |
-| [Lainnya](#lainnya) | 6 |
+| [Jaringan, Server & Keamanan](#jaringan-server-keamanan) | 18 |
+| [Media, Audio & Streaming](#media-audio-streaming) | 28 |
+| [Dev Tool, Library & Desain](#dev-tool-library-desain) | 17 |
+| [Aplikasi & Utilitas](#aplikasi-utilitas) | 38 |
+| [Lainnya](#lainnya) | 10 |
+
+## Baru Di-star (15 Terbaru)
+
+| Repository | Description | Language | Starred (UTC) |
+| --- | --- | --- | --- |
+| [XayahSuSuSu/Android-DataBackup](https://github.com/XayahSuSuSu/Android-DataBackup) | DataBackup for Android 7.0+ | Kotlin | 2026-12-29 |
+| [NeoApplications/Neo-Backup](https://github.com/NeoApplications/Neo-Backup) | backup manager for android | Kotlin | 2026-12-29 |
+| [github/copilot-cli](https://github.com/github/copilot-cli) | GitHub Copilot CLI brings the power of Copilot coding agent directly to your terminal. | Python | 2026-12-29 |
+| [rokartur/rscode](https://github.com/rokartur/rscode) | Visual Studio Code, rebuilt in Rust | Rust | 2026-12-29 |
+| [Kurohiko-id/Kurodock](https://github.com/Kurohiko-id/Kurodock) | Kuro Dock: OBS plugin with scene organizer, search, notes, toolbar and emergency button | C++ | 2026-12-29 |
+| [Kurohiko-id/Waku-Discord-Co-op-Webcam-Isolator-Overlay](https://github.com/Kurohiko-id/Waku-Discord-Co-op-Webcam-Isolator-Overlay) | Waku : Discord Co-op Webcam Isolator Overlay | JavaScript | 2026-12-29 |
+| [zhinea/tinydroid](https://github.com/zhinea/tinydroid) | An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser. | C | 2026-12-29 |
+| [cameleonnbss/dolphy-enhanced](https://github.com/cameleonnbss/dolphy-enhanced) | Dolphy Enhanced — Android multi-tool for wireless protocol research, NFC/RFID and hardware emulation. 15 languages, card database, streaming wordlists, AI module generator. | Kotlin | 2026-12-29 |
+| [monid-ai/monid](https://github.com/monid-ai/monid) | Monid - OpenRouter for agent tools. Join our community at https://discord.gg/rQzztcgJV8 | TypeScript | 2026-12-29 |
+| [ilryz/rfquickshare](https://github.com/ilryz/rfquickshare) | Experimental Quick Share community add-on for RustyFiles on Windows 11 x64 | Rust | 2026-12-29 |
+| [thumanggors/cancut](https://github.com/thumanggors/cancut) | Editor video open source untuk Windows dan Android, tanpa watermark \| Free video editor in Rust | Rust | 2026-12-29 |
+| [etherka01/platine](https://github.com/etherka01/platine) | Burn CDs, fill old iPods, copy MP3s and record cassettes, straight from your playlists. | — | 2026-12-29 |
+| [end-4/dots-hyprland](https://github.com/end-4/dots-hyprland) | Usability-first dotfiles | QML | 2026-12-29 |
+| [EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything) | Find what's slow, test a fix in a private copy and prove the time saved, with the diff and the memory cost. CLI, MCP server and plugin for coding agents. | Rust | 2026-12-28 |
+| [Sujalx77/Rustyrar](https://github.com/Sujalx77/Rustyrar) | Fast, memory-safe, multi-threaded desktop archive manager built in Rust and Tauri v2 | Rust | 2026-12-28 |
 
 ## Riset & Akademik
 
 | Repository | Description | Language | Starred (UTC) |
 | --- | --- | --- | --- |
-| [EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything) | Find what's slow, test a fix in a private copy and prove the time saved, with the diff and the memory cost. CLI, MCP server and plugin for coding agents. | Rust | 2026-12-28 |
 | [triwifarma-commits/sitaka-academic-research-suite](https://github.com/triwifarma-commits/sitaka-academic-research-suite) | Zero-hallucination academic research suite for researchers & AI agents. Query 25 scholarly databases, verify DOIs, audit citations, draft papers, and export publication-ready DOCX via MCP & CLI. | Python | 2026-12-25 |
-| [VIrage-bench/VIrage](https://github.com/VIrage-bench/VIrage) | Reproducible benchmarks for a recently released, widely played retail game, with scripted routes, reference saves, and extensible measurement probes. | Rust | 2026-12-23 |
 | [fandiplay/Makalah-Builder](https://github.com/fandiplay/Makalah-Builder) | Aplikasi web sederhana untuk menyusun makalah sekolah (SMA) dan perguruan tinggi langsung dari browser, dengan format dokumen yang konsisten dan pratinjau sebelum diekspor. | JavaScript | 2026-12-19 |
-| [aicodedecode/awesome-muse-skills](https://github.com/aicodedecode/awesome-muse-skills) | 3,485 agent awesome skills for Muse & other AI agents — 950 originals + 2,535 curated in SKILL.md. Works with Muse, Claude, ChatGPT, Grok, Antigravity. Safety-reviewed & free, by Abhit Tomar · museaicodes.com | Python | 2026-12-16 |
-| [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md) | A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI. | — | 2026-12-15 |
-| [Inhishonor/awesome-linux-desktop](https://github.com/Inhishonor/awesome-linux-desktop) | An awesome list of the best desktop environments for Linux. | — | 2026-12-01 |
 | [FRCHN-GSTN/MenulisCep4t](https://github.com/FRCHN-GSTN/MenulisCep4t) | Engine dokumen akademik Indonesia untuk AI Agents: preset kampus build Typst+Pandoc, penyunting EYD V/KBBI, deteksi pola AI, cek rujukan OpenAlex/Crossref, MCP server. Gabungan dari github.com/muadzhdz/laporan-generator + github.com/nothinx/naskah-id + github.com/blader/humanizer (MIT). | Python | 2026-11-10 |
 | [Imbad0202/academic-research-skills](https://github.com/Imbad0202/academic-research-skills) | Academic Research Skills for Claude Code: research → write → review → revise → finalize | Python | 2026-11-10 |
 | [apissaj/humanizer-id](https://github.com/apissaj/humanizer-id) | Editorial guide for Indonesian academic writing: reduce cliches, clarify structure, and preserve meaning | Python | 2026-11-10 |
-| [PaRr0tBoY/Awesome-Vivaldi](https://github.com/PaRr0tBoY/Awesome-Vivaldi) | The hands-down best Vivaldi modpack to recreate the Zen/Arc browser Vibe. | JavaScript | 2026-10-05 |
-| [awesome-android-root/awesome-android-root](https://github.com/awesome-android-root/awesome-android-root) | Discover best root apps, Magisk, KernelSu & LSPosed(xposed) modules & rooting guides | TypeScript | 2026-10-05 |
+
+[↑ Kembali ke atas](#starred-repositories)
 
 ## AI, Agent & Skill
 
@@ -40,6 +56,7 @@ Total: **247** repositories · Latest star: **2026-12-29** (UTC) · Ordered from
 | --- | --- | --- | --- |
 | [github/copilot-cli](https://github.com/github/copilot-cli) | GitHub Copilot CLI brings the power of Copilot coding agent directly to your terminal. | Python | 2026-12-29 |
 | [monid-ai/monid](https://github.com/monid-ai/monid) | Monid - OpenRouter for agent tools. Join our community at https://discord.gg/rQzztcgJV8 | TypeScript | 2026-12-29 |
+| [EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything) | Find what's slow, test a fix in a private copy and prove the time saved, with the diff and the memory cost. CLI, MCP server and plugin for coding agents. | Rust | 2026-12-28 |
 | [rustyardorg/rustyard](https://github.com/rustyardorg/rustyard) | Free, open-source app store and package manager for Rust apps. Includes an MCP server for AI agents, a REST API and an open registry. | Rust | 2026-12-28 |
 | [rlaope/oh-my-hermes](https://github.com/rlaope/oh-my-hermes) | ⚚ The engineering intelligence packages built for hermes-agent | Python | 2026-12-28 |
 | [obsidianmd/obsidian-skills](https://github.com/obsidianmd/obsidian-skills) | Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas. | Shell | 2026-12-28 |
@@ -58,7 +75,9 @@ Total: **247** repositories · Latest star: **2026-12-29** (UTC) · Ordered from
 | [homieyangg/muse-auto-approve](https://github.com/homieyangg/muse-auto-approve) | Chrome extension that clicks Allow on muse.ai approval cards for you. Unofficial and not affiliated with Meta. | JavaScript | 2026-12-19 |
 | [PopostAI/popost](https://github.com/PopostAI/popost) | Remake viral videos and image posts with AI agents. Turn links from 10+ platforms, including TikTok, Instagram, and YouTube, into editable projects. 200+ templates and support for 20+ agents including Codex and Claude Code. Free to run locally. | TypeScript | 2026-12-16 |
 | [shuo4476-ship-it/muse-active-learning](https://github.com/shuo4476-ship-it/muse-active-learning) | Muse 主动学习 skill：让 Muse 遇到不会的事主动去 GitHub 学习、经用户确认后使用，并沉淀为记忆和技能 | — | 2026-12-16 |
+| [aicodedecode/awesome-muse-skills](https://github.com/aicodedecode/awesome-muse-skills) | 3,485 agent awesome skills for Muse & other AI agents — 950 originals + 2,535 curated in SKILL.md. Works with Muse, Claude, ChatGPT, Grok, Antigravity. Safety-reviewed & free, by Abhit Tomar · museaicodes.com | Python | 2026-12-16 |
 | [vercel-labs/skills](https://github.com/vercel-labs/skills) | The open agent skills tool - npx skills | TypeScript | 2026-12-16 |
+| [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md) | A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI. | — | 2026-12-15 |
 | [dembrandt/dembrandt](https://github.com/dembrandt/dembrandt) | Extract any website's design system in one command: DESIGN.md, design tokens, shadcn/ui and Tailwind themes. CLI and MCP server. | TypeScript | 2026-12-15 |
 | [me-cafebabe-aosp-mainline/android_agents](https://github.com/me-cafebabe-aosp-mainline/android_agents) | Makes your agent behave like experienced retired LineageOS maintainers. Contributions are welcome. | Python | 2026-12-14 |
 | [andrew-babo/muse4ai](https://github.com/andrew-babo/muse4ai) | Muse4AI — open-source desktop app that gives your Muse accounts lasting AI employees (identity, memory, skills) and lets Claude, ChatGPT, Cursor and other agents brief them over MCP, REST or CLI. Local-first. Windows + experimental Linux. Not affiliated with Meta. | TypeScript | 2026-12-13 |
@@ -80,6 +99,8 @@ Total: **247** repositories · Latest star: **2026-12-29** (UTC) · Ordered from
 | [ade1256/google-ai-pro-farming-2-years](https://github.com/ade1256/google-ai-pro-farming-2-years) | — | Python | 2026-11-08 |
 | [zeroa234/ryza-ai-revive](https://github.com/zeroa234/ryza-ai-revive) | Ryza AI companion. Bring your own LLM/TTS. 莱莎 AI 陪伴，自填大模型与语音。 | JavaScript | 2026-10-06 |
 | [miqdadbadjuber/anti-slop](https://github.com/miqdadbadjuber/anti-slop) | Rules for an AI coding agent to filter out generic AI-generated UI designs, text, and code. | Python | 2026-09-28 |
+
+[↑ Kembali ke atas](#starred-repositories)
 
 ## Android Root & Mod
 
@@ -124,9 +145,12 @@ Total: **247** repositories · Latest star: **2026-12-29** (UTC) · Ordered from
 | [WaEnhancerX/WaEnhancer](https://github.com/WaEnhancerX/WaEnhancer) | WhatsApp tools for Android | Kotlin | 2026-11-20 |
 | [palincat/gama](https://github.com/palincat/gama) | Graphics API Manager for Android (GAMA) | Kotlin | 2026-10-30 |
 | [LSPosed/LSPrivilege](https://github.com/LSPosed/LSPrivilege) | Modular kernel privilege-escalation app for Android | C++ | 2026-10-05 |
+| [awesome-android-root/awesome-android-root](https://github.com/awesome-android-root/awesome-android-root) | Discover best root apps, Magisk, KernelSu & LSPosed(xposed) modules & rooting guides | TypeScript | 2026-10-05 |
 | [Rev4N1/GPhotosUnlimited](https://github.com/Rev4N1/GPhotosUnlimited) | Unlimited Google Photos Magisk Module works with Zygisk | C++ | 2026-10-04 |
 | [j-hc/revanced-magisk-module](https://github.com/j-hc/revanced-magisk-module) | Extensive ReVanced builder. Builds both modules and APKs. Updated daily. | Shell | 2026-09-25 |
 | [Universal-Debloater-Alliance/universal-android-debloater-next-generation](https://github.com/Universal-Debloater-Alliance/universal-android-debloater-next-generation) | Cross-platform GUI written in Rust using ADB to debloat non-rooted Android devices. Improve your privacy, the security and battery life of your device. | Rust | 2026-08-04 |
+
+[↑ Kembali ke atas](#starred-repositories)
 
 ## OS, Hackintosh & Emulasi
 
@@ -156,6 +180,8 @@ Total: **247** repositories · Latest star: **2026-12-29** (UTC) · Ordered from
 | [megabitsenmzq/OSWarp](https://github.com/megabitsenmzq/OSWarp) | Reboot into another OS with one click. Especially useful for Win/Linux dual-boot. | Python | 2026-10-15 |
 | [ntdevlabs/nano11](https://github.com/ntdevlabs/nano11) | Script to build possibly the most trimmed-down Windows 11 experience. | PowerShell | 2026-10-12 |
 
+[↑ Kembali ke atas](#starred-repositories)
+
 ## Ricing & Desktop UI
 
 | Repository | Description | Language | Starred (UTC) |
@@ -165,7 +191,6 @@ Total: **247** repositories · Latest star: **2026-12-29** (UTC) · Ordered from
 | [qoisyahm/wallpaper-studio](https://github.com/qoisyahm/wallpaper-studio) | A light live wallpaper app for Windows 11, written in Rust | Rust | 2026-12-28 |
 | [jeganxthan/Ferron](https://github.com/jeganxthan/Ferron) | A modern Rust-powered Linux desktop environment focused on performance, simplicity and native Wayland integration. | Rust | 2026-12-27 |
 | [Lernoff/loff-pill](https://github.com/Lernoff/loff-pill) | LOFF: Dynamic Island and taskbar replacement for Windows 10/11. Windows, music, volume mixer, clipboard history and notifications in one island | — | 2026-12-27 |
-| [fursonek/smooth](https://github.com/fursonek/smooth) | A bar, home panel, Start and window switcher for Windows 11, written in Rust | Rust | 2026-12-26 |
 | [Alnyz/dynamic-island](https://github.com/Alnyz/dynamic-island) | A Dynamic Island for KDE Plasma 6 on Wayland: now playing, volume and notification alerts, and a small panel with calendar, weather, timer and tools. | QML | 2026-12-26 |
 | [anlyetim/pebble-shell](https://github.com/anlyetim/pebble-shell) | A top bar, workspaces, a window manager and one theme for all of Windows 11, in a single Windhawk mod. | C++ | 2026-12-24 |
 | [rustdesk/rustdesk](https://github.com/rustdesk/rustdesk) | An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer. | Rust | 2026-12-22 |
@@ -181,24 +206,24 @@ Total: **247** repositories · Latest star: **2026-12-29** (UTC) · Ordered from
 | [amarashaff/LiquidMac](https://github.com/amarashaff/LiquidMac) | Menu bar, Dynamic Island, Dock & Launchpad gaya macOS (Liquid Glass) untuk Windows 11 | C# | 2026-11-10 |
 | [Yujonpradhananga/Persona-Quickshell](https://github.com/Yujonpradhananga/Persona-Quickshell) | Persona 3 Reload Quickshell theme for Hyprland | QML | 2026-11-01 |
 | [jms830/VivaldiMods](https://github.com/jms830/VivaldiMods) | Arc-style theming for Vivaldi Browser with web configurator | JavaScript | 2026-10-05 |
+| [PaRr0tBoY/Awesome-Vivaldi](https://github.com/PaRr0tBoY/Awesome-Vivaldi) | The hands-down best Vivaldi modpack to recreate the Zen/Arc browser Vibe. | JavaScript | 2026-10-05 |
 | [R0STEFAN/Vivaldi-Tree-Style-Tabs](https://github.com/R0STEFAN/Vivaldi-Tree-Style-Tabs) | Full custom vertical tab sidebar rendered directly inside Vivaldi UI, Tree tabs with parent/child relationships | JavaScript | 2026-10-05 |
+
+[↑ Kembali ke atas](#starred-repositories)
 
 ## Jaringan, Server & Keamanan
 
 | Repository | Description | Language | Starred (UTC) |
 | --- | --- | --- | --- |
-| [cameleonnbss/dolphy-enhanced](https://github.com/cameleonnbss/dolphy-enhanced) | Dolphy Enhanced — Android multi-tool for wireless protocol research, NFC/RFID and hardware emulation. 15 languages, card database, streaming wordlists, AI module generator. | Kotlin | 2026-12-29 |
 | [PabloSoage/Rustify](https://github.com/PabloSoage/Rustify) | Music player for Android, Windows, Linux, macOS, iOS and the web (self-hosted): your Spotify library with audio backends of your choice, over a native Rust core and one Compose Multiplatform interface | Kotlin | 2026-12-26 |
 | [Stirling-Tools/Stirling-PDF](https://github.com/Stirling-Tools/Stirling-PDF) | #1 PDF Application on GitHub that lets you edit PDFs on any device anywhere | TypeScript | 2026-12-22 |
 | [adileo/squirreldisk](https://github.com/adileo/squirreldisk) | Free, open-source disk usage analyzer for macOS, Windows and Linux. See what fills your disk, servers (SSH) and cloud storage in an animated sunburst or treemap, and clean it up safely. A DaisyDisk, WizTree and WinDirStat alternative, in native Rust 🦀 | Rust | 2026-12-22 |
 | [wongsxs/hp-bekas-jadi-cloud](https://github.com/wongsxs/hp-bekas-jadi-cloud) | Sulap HP bekas jadi Cloud Pribadi 24 jam pakai Termux + Python + Cloudflare Tunnel | Python | 2026-12-21 |
 | [lazlanrafar/temuku](https://github.com/lazlanrafar/temuku) | A light monitor and deployer for your Linux servers. | Rust | 2026-12-21 |
 | [sherlock-project/sherlock](https://github.com/sherlock-project/sherlock) | Hunt down social media accounts by username across social networks | Python | 2026-12-20 |
-| [timeworn/revivalside-launcher](https://github.com/timeworn/revivalside-launcher) | — | TypeScript | 2026-12-20 |
 | [mzyui/proxy-list](https://github.com/mzyui/proxy-list) | Free HTTP, SOCKS4 & SOCKS5 proxy lists — 560k+ proxies aggregated from 11 sources, refreshed every 3 hours. Download as txt, JSON or CSV. | Rust | 2026-12-19 |
 | [daijro/camoucat](https://github.com/daijro/camoucat) | 🐱 Anti-detect browser based on Mozilla's Firefox | C | 2026-12-19 |
 | [dreamhunter2333/cloudflare_temp_email](https://github.com/dreamhunter2333/cloudflare_temp_email) | Self-host temporary email on your own domain with Cloudflare Workers. Send and receive mail with attachments and use SMTP, IMAP, or Telegram. \| 基于 Cloudflare Workers 自建域名临时邮箱，支持收发邮件、附件、SMTP、IMAP 和 Telegram。 | TypeScript | 2026-12-16 |
-| [ENDFI3LD/RevivalSide](https://github.com/ENDFI3LD/RevivalSide) | Revival:Side is a private server implementation project for Counter:Side | JavaScript | 2026-12-12 |
 | [AdAway/AdAway](https://github.com/AdAway/AdAway) | AdAway is a free and open source ad blocker for Android. | C | 2026-12-10 |
 | [sudiptacmd/homedroid](https://github.com/sudiptacmd/homedroid) | Turn an old Android phone into a home server: SSH, web hosting, Jellyfin with hardware transcoding, Immich, qBittorrent, Home Assistant and a web dashboard. No root. | Kotlin | 2026-12-07 |
 | [hafizhlf/lintas-vpn](https://github.com/hafizhlf/lintas-vpn) | — | Kotlin | 2026-12-04 |
@@ -206,105 +231,128 @@ Total: **247** repositories · Latest star: **2026-12-29** (UTC) · Ordered from
 | [7wp81x/NRSuite](https://github.com/7wp81x/NRSuite) | NRSuite a wireless security testing toolkit for Android with no root required. Uses a $3 ESP32 over USB to add Wi-Fi packet capture, WPA2/PMKID handshake grabbing, BLE HID keyboard injection, USB mass storage, and BadUSB payloads to any Android phone through Termux. | C++ | 2026-11-26 |
 | [craxid/gooshe-kun](https://github.com/craxid/gooshe-kun) | Google Shell VPS Lifetime | Shell | 2026-11-26 |
 | [net-merge/net-merge](https://github.com/net-merge/net-merge) | Use all your internet connections at once on Windows, macOS, Linux and Android: per-connection load balancing over Wi-Fi, Ethernet, mobile data and phone tethers | Go | 2026-10-27 |
+| [mrk9091/SmartBypass](https://github.com/mrk9091/SmartBypass) | — | Shell | 2026-10-06 |
 | [xdreizein666/getcontact-cli](https://github.com/xdreizein666/getcontact-cli) | GetContact CLI adalah project Python untuk melakukan lookup nomor telepon lewat API GetContact, tanpa aplikasi Android dan tanpa browser. | Python | 2026-09-28 |
 
-## Aplikasi & Client
+[↑ Kembali ke atas](#starred-repositories)
+
+## Media, Audio & Streaming
 
 | Repository | Description | Language | Starred (UTC) |
 | --- | --- | --- | --- |
-| [Kurohiko-id/Waku-Discord-Co-op-Webcam-Isolator-Overlay](https://github.com/Kurohiko-id/Waku-Discord-Co-op-Webcam-Isolator-Overlay) | Waku : Discord Co-op Webcam Isolator Overlay | JavaScript | 2026-12-29 |
-| [ilryz/rfquickshare](https://github.com/ilryz/rfquickshare) | Experimental Quick Share community add-on for RustyFiles on Windows 11 x64 | Rust | 2026-12-29 |
+| [Kurohiko-id/Kurodock](https://github.com/Kurohiko-id/Kurodock) | Kuro Dock: OBS plugin with scene organizer, search, notes, toolbar and emergency button | C++ | 2026-12-29 |
+| [cameleonnbss/dolphy-enhanced](https://github.com/cameleonnbss/dolphy-enhanced) | Dolphy Enhanced — Android multi-tool for wireless protocol research, NFC/RFID and hardware emulation. 15 languages, card database, streaming wordlists, AI module generator. | Kotlin | 2026-12-29 |
 | [thumanggors/cancut](https://github.com/thumanggors/cancut) | Editor video open source untuk Windows dan Android, tanpa watermark \| Free video editor in Rust | Rust | 2026-12-29 |
 | [etherka01/platine](https://github.com/etherka01/platine) | Burn CDs, fill old iPods, copy MP3s and record cassettes, straight from your playlists. | — | 2026-12-29 |
+| [beautifulrem/tdl-next](https://github.com/beautifulrem/tdl-next) | A fast, resumable Telegram downloader, uploader and exporter, written in Rust. Command-line tool and full-screen TUI. | Rust | 2026-12-28 |
+| [qarmin/czkawka](https://github.com/qarmin/czkawka) | Multi functional app to find duplicates, empty folders, similar images etc. | Rust | 2026-12-25 |
+| [webadderallorg/Recordly](https://github.com/webadderallorg/Recordly) | Create polished demo videos without editing skills. Mac/Windows/Linux | TypeScript | 2026-12-22 |
+| [aldiabvi/kdm](https://github.com/aldiabvi/kdm) | KDM (Kencang Download Manager) — browser dan pengunduh Android yang ringan, cepat, dan stabil untuk Android 7.0 ke atas. | — | 2026-12-19 |
+| [xNabil/Telegram-Save-Restricted-Content](https://github.com/xNabil/Telegram-Save-Restricted-Content) | An asynchronous Telegram cloner to transfer messages and media between chats, channels, or forum topics using message ID ranges. It intelligently handles albums and can bypass forwarding restrictions by automatically downloading and re-uploading content. | Python | 2026-12-18 |
+| [Juliusgtr/nada](https://github.com/Juliusgtr/nada) | Nada♪ Pemutar musik ringan 185 KB, Android 7+, bersama Airis-chan | HTML | 2026-12-17 |
+| [Mahmud0808/TeleDrive](https://github.com/Mahmud0808/TeleDrive) | Turn a private Telegram channel into your personal cloud drive. Android, Windows, Linux and macOS, auto backup, optional E2E encryption, built-in file manager and player. | Kotlin | 2026-12-12 |
+| [MetrolistGroup/Metrolist](https://github.com/MetrolistGroup/Metrolist) | Material Design YouTube Music client for Android, iOS and desktop | Kotlin | 2026-12-10 |
+| [InfinityLoop1308/PipePipe](https://github.com/InfinityLoop1308/PipePipe) | An open-source Android streaming client for YouTube, BiliBili, NicoNico and more, with powerful customization, content filtering and plugin support. | Shell | 2026-12-10 |
+| [grapedjuice/aeri](https://github.com/grapedjuice/aeri) | Fast, native YouTube Music desktop app for Windows, macOS and Linux, built in Rust. No Electron, synced karaoke lyrics, 30 themes. | Rust | 2026-12-10 |
+| [slayedkaito/smoothcam-web](https://github.com/slayedkaito/smoothcam-web) | — | TypeScript | 2026-12-08 |
+| [realidkroo/Mochy-Music](https://github.com/realidkroo/Mochy-Music) | A modern, cool, sleek music player. made with <3 | Kotlin | 2026-12-03 |
+| [zenvyzenshiro/zenlink](https://github.com/zenvyzenshiro/zenlink) | ZenLink — Native iPhone, iPad & Android screen mirroring for Windows. 60fps on iPhone/iPad, up to 120fps on Android, H.264/H.265 hardware decode, full mouse & keyboard control, synced audio, OBS-ready capture, OCR copy (Alt+C), stealth dim. USB or Wi-Fi, no app on Android. | Rust | 2026-11-30 |
+| [craxid/mousike](https://github.com/craxid/mousike) | — | Kotlin | 2026-11-26 |
+| [james34602/JamesDSPManager](https://github.com/james34602/JamesDSPManager) | Audio DSP effects build on Android system framework layer. This is a repository contains a pack of high quality DSP algorithms specialized for audio processing. | C | 2026-11-26 |
+| [timschneeb/RootlessJamesDSP](https://github.com/timschneeb/RootlessJamesDSP) | An implementation of the system-wide JamesDSP audio processing engine for non-rooted Android devices | C | 2026-11-26 |
+| [rudrakshchatterjee3-creator/Jadoo-DSP](https://github.com/rudrakshchatterjee3-creator/Jadoo-DSP) | JadOO DSP — Android audio processing app with parametric EQ, Analog Bass, HDR Dynamics, Surround+, and more | Kotlin | 2026-11-26 |
+| [anefzaoui/misterdownloadmanager](https://github.com/anefzaoui/misterdownloadmanager) | misterdownloadmanager: The ultimate open-source, clean-room download manager written from scratch in pure Rust for Windows, Mac, and Linux | Rust | 2026-11-12 |
+| [TeamBitChord/BitChord](https://github.com/TeamBitChord/BitChord) | BitChord - A modern YouTube music client with clean aesthetics inspired from Apple Music | Kotlin | 2026-11-07 |
+| [FortoGraphy/prism-download-manager](https://github.com/FortoGraphy/prism-download-manager) | Free, open-source IDM alternative for Windows, macOS and Linux — up to 32 connections, browser integration, video & MP3 downloads, torrents, crash-safe resume. | Rust | 2026-10-29 |
+| [DEVIROYrus/gatefold-foobar2000](https://github.com/DEVIROYrus/gatefold-foobar2000) | Turns foobar2000 into a modern, full-featured music player. | — | 2026-10-23 |
+| [storytold/photocraft](https://github.com/storytold/photocraft) | PhotoCraft: An open-source photo editor written from scratch in pure Rust | Rust | 2026-10-10 |
+| [mornyeapp/Mornye](https://github.com/mornyeapp/Mornye) | Mobile music utility built with Flutter and Rust. High-quality audio management for your personal library. open source, no ads, no subscription. | Dart | 2026-07-20 |
+| [Kurohiko-id/Kurohiko-Stream-kit-AIO](https://github.com/Kurohiko-id/Kurohiko-Stream-kit-AIO) | Aplikasi Sounboard, Video Meme untuk Streamer. | HTML | 2026-03-05 |
+
+[↑ Kembali ke atas](#starred-repositories)
+
+## Dev Tool, Library & Desain
+
+| Repository | Description | Language | Starred (UTC) |
+| --- | --- | --- | --- |
+| [rokartur/rscode](https://github.com/rokartur/rscode) | Visual Studio Code, rebuilt in Rust | Rust | 2026-12-29 |
+| [erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything) | Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift. | Rust | 2026-12-28 |
+| [toeverything/AFFiNE](https://github.com/toeverything/AFFiNE) | There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use. | TypeScript | 2026-12-28 |
+| [storytold/artcraft](https://github.com/storytold/artcraft) | ArtCraft is an intentional crafting engine for artists, designers, and filmmakers | Rust | 2026-12-28 |
+| [hafidznoor/idn-finlogos](https://github.com/hafidznoor/idn-finlogos) | Indonesian financial logos for banks, e-wallets, payment networks, and more. Optimized SVGs for web and mobile, with ESM imports and CDN access. | JavaScript | 2026-12-27 |
+| [rizonesoft/Notepad3](https://github.com/rizonesoft/Notepad3) | Notepad like text editor based on the Scintilla source code. Notepad3 based on code from Notepad2 and MiniPath on code from metapath. Download Notepad3: | C++ | 2026-12-26 |
+| [gka/chroma.js](https://github.com/gka/chroma.js) | JavaScript library for all kinds of color manipulations | JavaScript | 2026-12-15 |
+| [shadcn-ui/ui](https://github.com/shadcn-ui/ui) | Composable, accessible components with thoughtful defaults. Build your own component library with code you can customize, extend, and make your own. | TypeScript | 2026-12-15 |
+| [ArtefactApp/Artefact](https://github.com/ArtefactApp/Artefact) | Free open-source PDF editor and reader for Android. Edit PDF, Word, Excel and PowerPoint (docx, xlsx, pptx) offline. Sign, annotate, scan and take notes in a fluid liquid-glass UI. No ads, no account, no internet. Formerly ClearPDF. | Rust | 2026-12-13 |
+| [anomalyco/rune](https://github.com/anomalyco/rune) | Rune: Native UI framework | Rust | 2026-12-01 |
+| [verssache/qris-dinamis](https://github.com/verssache/qris-dinamis) | Convert static QRIS to dynamic — parse, validate, and generate QR codes for the Indonesian payment system. | TypeScript | 2026-11-30 |
+| [likelikeslike/ViPERFX_RE](https://github.com/likelikeslike/ViPERFX_RE) | Reverse Engineering of ViPER4Android FX | C | 2026-11-27 |
+| [finktheartist/sakuga-vfx](https://github.com/finktheartist/sakuga-vfx) | Thirty-one ordinary UI controls that react like anime. One file each, no dependencies. | JavaScript | 2026-11-26 |
+| [storytold/craft-anything](https://github.com/storytold/craft-anything) | Craft Anything: understand how any software works, and craft your own. | Rust | 2026-11-24 |
+| [morluto/rea](https://github.com/morluto/rea) | Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools | TypeScript | 2026-11-10 |
+| [bilawalsidhu/gods-eye-view](https://github.com/bilawalsidhu/gods-eye-view) | God's Eye View: a spy satellite simulator in your browser, except the data is real. Live open source spatial intelligence on a photorealistic 3D globe. Official site: godseyeview.ai | JavaScript | 2026-09-06 |
+| [Automattic/harper](https://github.com/Automattic/harper) | Offline, privacy-first grammar checker. Fast, open-source, Rust-powered | Rust | 2026-07-23 |
+
+[↑ Kembali ke atas](#starred-repositories)
+
+## Aplikasi & Utilitas
+
+| Repository | Description | Language | Starred (UTC) |
+| --- | --- | --- | --- |
+| [NeoApplications/Neo-Backup](https://github.com/NeoApplications/Neo-Backup) | backup manager for android | Kotlin | 2026-12-29 |
+| [Kurohiko-id/Waku-Discord-Co-op-Webcam-Isolator-Overlay](https://github.com/Kurohiko-id/Waku-Discord-Co-op-Webcam-Isolator-Overlay) | Waku : Discord Co-op Webcam Isolator Overlay | JavaScript | 2026-12-29 |
+| [ilryz/rfquickshare](https://github.com/ilryz/rfquickshare) | Experimental Quick Share community add-on for RustyFiles on Windows 11 x64 | Rust | 2026-12-29 |
 | [Sujalx77/Rustyrar](https://github.com/Sujalx77/Rustyrar) | Fast, memory-safe, multi-threaded desktop archive manager built in Rust and Tauri v2 | Rust | 2026-12-28 |
 | [crmne/zapfast](https://github.com/crmne/zapfast) | ZapFast: a fast, native WhatsApp client in Rust and egui | Rust | 2026-12-28 |
-| [erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything) | Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift. | Rust | 2026-12-28 |
 | [VRonGitHub/RustCord](https://github.com/VRonGitHub/RustCord) | Lightweight native Discord client for Windows, Linux and macOS, written in Rust. No Electron, no browser engine. | Rust | 2026-12-28 |
 | [danieldaeschle/rusty-teams](https://github.com/danieldaeschle/rusty-teams) | A fast, native Microsoft Teams chat client. | Rust | 2026-12-28 |
 | [nimbra-mail/desktop](https://github.com/nimbra-mail/desktop) | A calm, fast email client for macOS, Windows and Linux. Native, keyboard-first and private by default. Works with Gmail, Microsoft, IMAP and JMAP. Built in Rust. | Rust | 2026-12-28 |
-| [beautifulrem/tdl-next](https://github.com/beautifulrem/tdl-next) | A fast, resumable Telegram downloader, uploader and exporter, written in Rust. Command-line tool and full-screen TUI. | Rust | 2026-12-28 |
 | [erikz86/telegram-drive](https://github.com/erikz86/telegram-drive) | — | JavaScript | 2026-12-28 |
 | [obsidianmd/obsidian-releases](https://github.com/obsidianmd/obsidian-releases) | Community plugins list, theme list, and releases of Obsidian. | — | 2026-12-28 |
-| [toeverything/AFFiNE](https://github.com/toeverything/AFFiNE) | There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use. | TypeScript | 2026-12-28 |
 | [Compass-Browser/Compass](https://github.com/Compass-Browser/Compass) | An open-source Arc alternative built on Chromium | C++ | 2026-12-28 |
 | [storytold/craft-launcher](https://github.com/storytold/craft-launcher) | The Craft App Launcher | Rust | 2026-12-28 |
 | [bayurifkialghifari/cameratranslate](https://github.com/bayurifkialghifari/cameratranslate) | Offline-first Android live camera & screen translator with in-place currency/unit conversion, vertical manga mode, and anti-flicker AR inpainting. | Kotlin | 2026-12-28 |
-| [rizonesoft/Notepad3](https://github.com/rizonesoft/Notepad3) | Notepad like text editor based on the Scintilla source code. Notepad3 based on code from Notepad2 and MiniPath on code from metapath. Download Notepad3: | C++ | 2026-12-26 |
-| [qarmin/czkawka](https://github.com/qarmin/czkawka) | Multi functional app to find duplicates, empty folders, similar images etc. | Rust | 2026-12-25 |
 | [harbroi/Memories](https://github.com/harbroi/Memories) | Automatically back up and sync photos from DCIM/Camera to Telegram using the Telegram API. | Kotlin | 2026-12-25 |
 | [firdiannugraha-source/File-manager](https://github.com/firdiannugraha-source/File-manager) | — | Kotlin | 2026-12-23 |
 | [UnnamedPeople-Chin/zeph](https://github.com/UnnamedPeople-Chin/zeph) | WhatsApp Web desktop client built with Rust & Tauri v2 — multi-account, Quick-Peek preview, app lock & channel links. | Rust | 2026-12-23 |
 | [AppFlowy-IO/AppFlowy](https://github.com/AppFlowy-IO/AppFlowy) | Bring projects, wikis, and teams together with AI. AppFlowy is the AI collaborative workspace where you achieve more without losing control of your data. The leading open source Notion alternative. | Dart | 2026-12-22 |
-| [webadderallorg/Recordly](https://github.com/webadderallorg/Recordly) | Create polished demo videos without editing skills. Mac/Windows/Linux | TypeScript | 2026-12-22 |
 | [madriztra/Madify](https://github.com/madriztra/Madify) | Lightweight web browser for Windows 10 and 11, written in Rust. About 1 MB, with 12 themes, encrypted DNS, ad blocking, and self-closing private tabs. | — | 2026-12-21 |
 | [Ray-lea/Argus](https://github.com/Ray-lea/Argus) | 现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit. | Rust | 2026-12-21 |
 | [bayurifkialghifari/cameratransfer](https://github.com/bayurifkialghifari/cameratransfer) | Strictly offline Android screen-to-camera file transfer using Fountain Codes, color calibration, and real-time perspective homography. | Kotlin | 2026-12-20 |
-| [aldiabvi/kdm](https://github.com/aldiabvi/kdm) | KDM (Kencang Download Manager) — browser dan pengunduh Android yang ringan, cepat, dan stabil untuk Android 7.0 ke atas. | — | 2026-12-19 |
-| [xNabil/Telegram-Save-Restricted-Content](https://github.com/xNabil/Telegram-Save-Restricted-Content) | An asynchronous Telegram cloner to transfer messages and media between chats, channels, or forum topics using message ID ranges. It intelligently handles albums and can bypass forwarding restrictions by automatically downloading and re-uploading content. | Python | 2026-12-18 |
-| [Juliusgtr/nada](https://github.com/Juliusgtr/nada) | Nada♪ Pemutar musik ringan 185 KB, Android 7+, bersama Airis-chan | HTML | 2026-12-17 |
 | [linx-systems/clamui](https://github.com/linx-systems/clamui) | ClamAV Desktop application ( GUI ) | Rust | 2026-12-16 |
 | [dimzfrantic/Tele2Drive](https://github.com/dimzfrantic/Tele2Drive) | Use Telegram as an unlimited drive on Windows - English fork of Xerife TeleDisco | JavaScript | 2026-12-15 |
 | [budicuy/dolphin-launcher](https://github.com/budicuy/dolphin-launcher) | Dolphin Launcher is a native desktop game launcher for Linux written in Rust and GPUI. It lets you download, update, repair, and run Windows PC games directly through Dolphin Launcher without installing each game's official launcher. | Rust | 2026-12-14 |
-| [ArtefactApp/Artefact](https://github.com/ArtefactApp/Artefact) | Free open-source PDF editor and reader for Android. Edit PDF, Word, Excel and PowerPoint (docx, xlsx, pptx) offline. Sign, annotate, scan and take notes in a fluid liquid-glass UI. No ads, no account, no internet. Formerly ClearPDF. | Rust | 2026-12-13 |
-| [Mahmud0808/TeleDrive](https://github.com/Mahmud0808/TeleDrive) | Turn a private Telegram channel into your personal cloud drive. Android, Windows, Linux and macOS, auto backup, optional E2E encryption, built-in file manager and player. | Kotlin | 2026-12-12 |
-| [MetrolistGroup/Metrolist](https://github.com/MetrolistGroup/Metrolist) | Material Design YouTube Music client for Android, iOS and desktop | Kotlin | 2026-12-10 |
-| [libre-tube/LibreTube](https://github.com/libre-tube/LibreTube) | An alternative frontend for YouTube, for Android. | Kotlin | 2026-12-10 |
-| [InfinityLoop1308/PipePipe](https://github.com/InfinityLoop1308/PipePipe) | An open-source Android streaming client for YouTube, BiliBili, NicoNico and more, with powerful customization, content filtering and plugin support. | Shell | 2026-12-10 |
-| [grapedjuice/aeri](https://github.com/grapedjuice/aeri) | Fast, native YouTube Music desktop app for Windows, macOS and Linux, built in Rust. No Electron, synced karaoke lyrics, 30 themes. | Rust | 2026-12-10 |
 | [peraja/fast-explorer](https://github.com/peraja/fast-explorer) | Fast, GPU-accelerated Windows file explorer written in Rust with native icons, Quick Look, and Everything-style search. | Rust | 2026-12-08 |
 | [sa2kiryo/Keshin2D-Unlimited](https://github.com/sa2kiryo/Keshin2D-Unlimited) | Keshin2D Unlimited: full-body, soft-motion 2D avatar (based on rotejin/Keshin2D) | Python | 2026-12-08 |
-| [realidkroo/Mochy-Music](https://github.com/realidkroo/Mochy-Music) | A modern, cool, sleek music player. made with <3 | Kotlin | 2026-12-03 |
 | [AKARandy/oh-my-monev](https://github.com/AKARandy/oh-my-monev) | Aplikasi Android anti-lupa absen MagangHub Monev. Lupa isi laporan? Alarm otomatis bakal ngingetin sesuai hari kerjamu. Masih kelewat juga? Tenang, aplikasi bisa ngisi dan kirim laporan absen sendiri secara otomatis | Kotlin | 2026-12-03 |
 | [aindranto/Sodium](https://github.com/aindranto/Sodium) | Sodium (Na) - all your social & messaging services in one place, the light way. A lightweight, clean-room rebuild of the Ferdium concept with Tauri 2. | JavaScript | 2026-12-03 |
 | [karem505/whatRust](https://github.com/karem505/whatRust) | whatRust — a lightweight, open-source WhatsApp Web desktop client built with Rust + Tauri. A low-RAM alternative to the official WhatsApp Desktop for Linux, Windows, and macOS. | Rust | 2026-12-03 |
 | [Koimsurai/Arke](https://github.com/Koimsurai/Arke) | A fast, beautiful file explorer for Windows that never makes you wait. Built with Rust and GPUI. | Rust | 2026-12-01 |
 | [gelenmedya/rustyfiles](https://github.com/gelenmedya/rustyfiles) | A fast file manager for Windows and macOS that never freezes: tabs, dual panes, archives as folders, Quick Look-style previews. A File Explorer and Finder alternative written in Rust. | Rust | 2026-12-01 |
 | [magnetite-browser/magnetite](https://github.com/magnetite-browser/magnetite) | Open-source browser built in Rust on CEF. Sidebar, spaces, split view, end-to-end encrypted sync, no telemetry, no account. EUPL-1.2. | Rust | 2026-11-30 |
-| [zenvyzenshiro/zenlink](https://github.com/zenvyzenshiro/zenlink) | ZenLink — Native iPhone, iPad & Android screen mirroring for Windows. 60fps on iPhone/iPad, up to 120fps on Android, H.264/H.265 hardware decode, full mouse & keyboard control, synced audio, OBS-ready capture, OCR copy (Alt+C), stealth dim. USB or Wi-Fi, no app on Android. | Rust | 2026-11-30 |
 | [mehedieh/paperink](https://github.com/mehedieh/paperink) | I built PAPER: a calm, paper-like reader for PDF & EPUB 📖  • Proper Bangla typography (যুক্তাক্ষর done right) • Highlights, notes, search, focus mode • Offline. No ads. No account. | JavaScript | 2026-11-30 |
-| [bjzhou/PhotonCamera](https://github.com/bjzhou/PhotonCamera) | Open-source Android camera application focused on static photography | Kotlin | 2026-11-29 |
-| [james34602/JamesDSPManager](https://github.com/james34602/JamesDSPManager) | Audio DSP effects build on Android system framework layer. This is a repository contains a pack of high quality DSP algorithms specialized for audio processing. | C | 2026-11-26 |
-| [timschneeb/RootlessJamesDSP](https://github.com/timschneeb/RootlessJamesDSP) | An implementation of the system-wide JamesDSP audio processing engine for non-rooted Android devices | C | 2026-11-26 |
-| [rudrakshchatterjee3-creator/Jadoo-DSP](https://github.com/rudrakshchatterjee3-creator/Jadoo-DSP) | JadOO DSP — Android audio processing app with parametric EQ, Analog Bass, HDR Dynamics, Surround+, and more | Kotlin | 2026-11-26 |
-| [anefzaoui/misterdownloadmanager](https://github.com/anefzaoui/misterdownloadmanager) | misterdownloadmanager: The ultimate open-source, clean-room download manager written from scratch in pure Rust for Windows, Mac, and Linux | Rust | 2026-11-12 |
-| [morluto/rea](https://github.com/morluto/rea) | Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools | TypeScript | 2026-11-10 |
-| [TeamBitChord/BitChord](https://github.com/TeamBitChord/BitChord) | BitChord - A modern YouTube music client with clean aesthetics inspired from Apple Music | Kotlin | 2026-11-07 |
 | [thtbee/nectarlink](https://github.com/thtbee/nectarlink) | Your Android phone and your PC, working as one. Windows, Mac and Linux. Local-first, end-to-end encrypted, no account. | Rust | 2026-11-02 |
-| [sp00nznet/recomp-launcher](https://github.com/sp00nznet/recomp-launcher) | The installer for a sp00nznet recomp: here's my game, Build, here's my recomp. One per game, built from its launcher.json; Windows, Linux, macOS. | Go | 2026-11-01 |
-| [FortoGraphy/prism-download-manager](https://github.com/FortoGraphy/prism-download-manager) | Free, open-source IDM alternative for Windows, macOS and Linux — up to 32 connections, browser integration, video & MP3 downloads, torrents, crash-safe resume. | Rust | 2026-10-29 |
-| [DEVIROYrus/gatefold-foobar2000](https://github.com/DEVIROYrus/gatefold-foobar2000) | Turns foobar2000 into a modern, full-featured music player. | — | 2026-10-23 |
 | [ntdevlabs/tiny11builder](https://github.com/ntdevlabs/tiny11builder) | WinUI app for building smaller, customized Windows 11 images. | C# | 2026-10-12 |
-| [storytold/photocraft](https://github.com/storytold/photocraft) | PhotoCraft: An open-source photo editor written from scratch in pure Rust | Rust | 2026-10-10 |
 | [maeldotdev/palwyn](https://github.com/maeldotdev/palwyn) | Your Android phone on your Windows PC. Local-first: no cloud, no account. Calls, messages, notifications, photos, files, clipboard and more. | C# | 2026-10-01 |
 | [vianziro/Whatsapp-Dekstop](https://github.com/vianziro/Whatsapp-Dekstop) | WhatsApp Desk is a fast, ultra-lightweight, privacy-respecting desktop client for WhatsApp Web. Built with native operating system web engines — WebKit on macOS, WebView2 on Windows, and WebKitGTK on Linux. Zero Electron bloat • Zero telemetry • Zero message relay servers • Complete local privacy. | Go | 2026-09-28 |
 | [Kotatsu-Redo/Kotatsu-Redo](https://github.com/Kotatsu-Redo/Kotatsu-Redo) | Manga reader for Android | Kotlin | 2026-09-28 |
 | [Adytm404/whatsapp-web.view](https://github.com/Adytm404/whatsapp-web.view) | Lightweight Windows desktop wrapper for WhatsApp Web, built with Go and Microsoft Edge WebView2. | Go | 2026-09-28 |
-| [bilawalsidhu/gods-eye-view](https://github.com/bilawalsidhu/gods-eye-view) | God's Eye View: a spy satellite simulator in your browser, except the data is real. Live open source spatial intelligence on a photorealistic 3D globe. Official site: godseyeview.ai | JavaScript | 2026-09-06 |
-| [Automattic/harper](https://github.com/Automattic/harper) | Offline, privacy-first grammar checker. Fast, open-source, Rust-powered | Rust | 2026-07-23 |
-| [mornyeapp/Mornye](https://github.com/mornyeapp/Mornye) | Mobile music utility built with Flutter and Rust. High-quality audio management for your personal library. open source, no ads, no subscription. | Dart | 2026-07-20 |
-| [Kurohiko-id/Kurohiko-Stream-kit-AIO](https://github.com/Kurohiko-id/Kurohiko-Stream-kit-AIO) | Aplikasi Sounboard, Video Meme untuk Streamer. | HTML | 2026-03-05 |
 
-## Dev Tool, Library & Desain
-
-| Repository | Description | Language | Starred (UTC) |
-| --- | --- | --- | --- |
-| [storytold/artcraft](https://github.com/storytold/artcraft) | ArtCraft is an intentional crafting engine for artists, designers, and filmmakers | Rust | 2026-12-28 |
-| [hafidznoor/idn-finlogos](https://github.com/hafidznoor/idn-finlogos) | Indonesian financial logos for banks, e-wallets, payment networks, and more. Optimized SVGs for web and mobile, with ESM imports and CDN access. | JavaScript | 2026-12-27 |
-| [gka/chroma.js](https://github.com/gka/chroma.js) | JavaScript library for all kinds of color manipulations | JavaScript | 2026-12-15 |
-| [shadcn-ui/ui](https://github.com/shadcn-ui/ui) | Composable, accessible components with thoughtful defaults. Build your own component library with code you can customize, extend, and make your own. | TypeScript | 2026-12-15 |
-| [anomalyco/rune](https://github.com/anomalyco/rune) | Rune: Native UI framework | Rust | 2026-12-01 |
-| [verssache/qris-dinamis](https://github.com/verssache/qris-dinamis) | Convert static QRIS to dynamic — parse, validate, and generate QR codes for the Indonesian payment system. | TypeScript | 2026-11-30 |
-| [likelikeslike/ViPERFX_RE](https://github.com/likelikeslike/ViPERFX_RE) | Reverse Engineering of ViPER4Android FX | C | 2026-11-27 |
-| [finktheartist/sakuga-vfx](https://github.com/finktheartist/sakuga-vfx) | Thirty-one ordinary UI controls that react like anime. One file each, no dependencies. | JavaScript | 2026-11-26 |
-| [storytold/craft-anything](https://github.com/storytold/craft-anything) | Craft Anything: understand how any software works, and craft your own. | Rust | 2026-11-24 |
+[↑ Kembali ke atas](#starred-repositories)
 
 ## Lainnya
 
 | Repository | Description | Language | Starred (UTC) |
 | --- | --- | --- | --- |
-| [rokartur/rscode](https://github.com/rokartur/rscode) | Visual Studio Code, rebuilt in Rust | Rust | 2026-12-29 |
-| [Kurohiko-id/Kurodock](https://github.com/Kurohiko-id/Kurodock) | Kuro Dock: OBS plugin with scene organizer, search, notes, toolbar and emergency button | C++ | 2026-12-29 |
-| [slayedkaito/smoothcam-web](https://github.com/slayedkaito/smoothcam-web) | — | TypeScript | 2026-12-08 |
-| [craxid/mousike](https://github.com/craxid/mousike) | — | Kotlin | 2026-11-26 |
+| [XayahSuSuSu/Android-DataBackup](https://github.com/XayahSuSuSu/Android-DataBackup) | DataBackup for Android 7.0+ | Kotlin | 2026-12-29 |
+| [fursonek/smooth](https://github.com/fursonek/smooth) | A bar, home panel, Start and window switcher for Windows 11, written in Rust | Rust | 2026-12-26 |
+| [VIrage-bench/VIrage](https://github.com/VIrage-bench/VIrage) | Reproducible benchmarks for a recently released, widely played retail game, with scripted routes, reference saves, and extensible measurement probes. | Rust | 2026-12-23 |
+| [timeworn/revivalside-launcher](https://github.com/timeworn/revivalside-launcher) | — | TypeScript | 2026-12-20 |
+| [ENDFI3LD/RevivalSide](https://github.com/ENDFI3LD/RevivalSide) | Revival:Side is a private server implementation project for Counter:Side | JavaScript | 2026-12-12 |
+| [libre-tube/LibreTube](https://github.com/libre-tube/LibreTube) | An alternative frontend for YouTube, for Android. | Kotlin | 2026-12-10 |
+| [Inhishonor/awesome-linux-desktop](https://github.com/Inhishonor/awesome-linux-desktop) | An awesome list of the best desktop environments for Linux. | — | 2026-12-01 |
+| [bjzhou/PhotonCamera](https://github.com/bjzhou/PhotonCamera) | Open-source Android camera application focused on static photography | Kotlin | 2026-11-29 |
 | [Parivallalin/downloads](https://github.com/Parivallalin/downloads) | — | HTML | 2026-11-22 |
-| [mrk9091/SmartBypass](https://github.com/mrk9091/SmartBypass) | — | Shell | 2026-10-06 |
+| [sp00nznet/recomp-launcher](https://github.com/sp00nznet/recomp-launcher) | The installer for a sp00nznet recomp: here's my game, Build, here's my recomp. One per game, built from its launcher.json; Windows, Linux, macOS. | Go | 2026-11-01 |
+
+[↑ Kembali ke atas](#starred-repositories)
