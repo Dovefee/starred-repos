@@ -1,27 +1,30 @@
 # Starred repositories
 
 Automatically synced from [@Dovefee's public GitHub stars](https://github.com/Dovefee?tab=stars).
-Total: **249** repositories · Latest star: **2026-12-29** (UTC) · Ordered from newest star to oldest.
+Total: **252** repositories · Latest star: **2026-12-30** (UTC) · Ordered from newest star to oldest.
 
 ## Ringkasan kategori
 
 | Kategori | Jumlah |
 | --- | ---: |
 | [Riset & Akademik](#riset-akademik) | 5 |
-| [AI, Agent & Skill](#ai-agent-skill) | 45 |
+| [AI, Agent & Skill](#ai-agent-skill) | 46 |
 | [Android Root & Mod](#android-root-mod) | 43 |
 | [OS, Hackintosh & Emulasi](#os-hackintosh-emulasi) | 23 |
 | [Ricing & Desktop UI](#ricing-desktop-ui) | 22 |
 | [Jaringan, Server & Keamanan](#jaringan-server-keamanan) | 18 |
 | [Media, Audio & Streaming](#media-audio-streaming) | 28 |
 | [Dev Tool, Library & Desain](#dev-tool-library-desain) | 17 |
-| [Aplikasi & Utilitas](#aplikasi-utilitas) | 38 |
-| [Lainnya](#lainnya) | 10 |
+| [Aplikasi & Utilitas](#aplikasi-utilitas) | 39 |
+| [Lainnya](#lainnya) | 11 |
 
 ## Baru Di-star (15 Terbaru)
 
 | Repository | Description | Language | Starred (UTC) |
 | --- | --- | --- | --- |
+| [umarsandifajar/rapihin](https://github.com/umarsandifajar/rapihin) | Rapihin folder berantakan sekali klik: pilah file per jenis & tanggal, ikut subfolder, deteksi duplikat, drag & drop, Preview & Undo. Windows app, UI soft dark, ID/EN | Python | 2026-12-30 |
+| [minhdevtry/agy-byom](https://github.com/minhdevtry/agy-byom) | Independent open-source plugin for Google Antigravity backed by a local gateway: bring your own API keys, ChatGPT/Kiro subscriptions, or local runtimes into the model picker, Orchestrator/Executor, and /swarm. One-command install, no app patching. | Go | 2026-12-30 |
+| [tatv-dev/MoonAGY](https://github.com/tatv-dev/MoonAGY) | — | Go | 2026-12-30 |
 | [XayahSuSuSu/Android-DataBackup](https://github.com/XayahSuSuSu/Android-DataBackup) | DataBackup for Android 7.0+ | Kotlin | 2026-12-29 |
 | [NeoApplications/Neo-Backup](https://github.com/NeoApplications/Neo-Backup) | backup manager for android | Kotlin | 2026-12-29 |
 | [github/copilot-cli](https://github.com/github/copilot-cli) | GitHub Copilot CLI brings the power of Copilot coding agent directly to your terminal. | Python | 2026-12-29 |
@@ -34,9 +37,6 @@ Total: **249** repositories · Latest star: **2026-12-29** (UTC) · Ordered from
 | [ilryz/rfquickshare](https://github.com/ilryz/rfquickshare) | Experimental Quick Share community add-on for RustyFiles on Windows 11 x64 | Rust | 2026-12-29 |
 | [thumanggors/cancut](https://github.com/thumanggors/cancut) | Editor video open source untuk Windows dan Android, tanpa watermark \| Free video editor in Rust | Rust | 2026-12-29 |
 | [etherka01/platine](https://github.com/etherka01/platine) | Burn CDs, fill old iPods, copy MP3s and record cassettes, straight from your playlists. | — | 2026-12-29 |
-| [end-4/dots-hyprland](https://github.com/end-4/dots-hyprland) | Usability-first dotfiles | QML | 2026-12-29 |
-| [EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything) | Find what's slow, test a fix in a private copy and prove the time saved, with the diff and the memory cost. CLI, MCP server and plugin for coding agents. | Rust | 2026-12-28 |
-| [Sujalx77/Rustyrar](https://github.com/Sujalx77/Rustyrar) | Fast, memory-safe, multi-threaded desktop archive manager built in Rust and Tauri v2 | Rust | 2026-12-28 |
 
 ## Riset & Akademik
 
@@ -54,6 +54,7 @@ Total: **249** repositories · Latest star: **2026-12-29** (UTC) · Ordered from
 
 | Repository | Description | Language | Starred (UTC) |
 | --- | --- | --- | --- |
+| [minhdevtry/agy-byom](https://github.com/minhdevtry/agy-byom) | Independent open-source plugin for Google Antigravity backed by a local gateway: bring your own API keys, ChatGPT/Kiro subscriptions, or local runtimes into the model picker, Orchestrator/Executor, and /swarm. One-command install, no app patching. | Go | 2026-12-30 |
 | [github/copilot-cli](https://github.com/github/copilot-cli) | GitHub Copilot CLI brings the power of Copilot coding agent directly to your terminal. | Python | 2026-12-29 |
 | [monid-ai/monid](https://github.com/monid-ai/monid) | Monid - OpenRouter for agent tools. Join our community at https://discord.gg/rQzztcgJV8 | TypeScript | 2026-12-29 |
 | [EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything) | Find what's slow, test a fix in a private copy and prove the time saved, with the diff and the memory cost. CLI, MCP server and plugin for coding agents. | Rust | 2026-12-28 |
@@ -299,6 +300,7 @@ Total: **249** repositories · Latest star: **2026-12-29** (UTC) · Ordered from
 
 | Repository | Description | Language | Starred (UTC) |
 | --- | --- | --- | --- |
+| [umarsandifajar/rapihin](https://github.com/umarsandifajar/rapihin) | Rapihin folder berantakan sekali klik: pilah file per jenis & tanggal, ikut subfolder, deteksi duplikat, drag & drop, Preview & Undo. Windows app, UI soft dark, ID/EN | Python | 2026-12-30 |
 | [NeoApplications/Neo-Backup](https://github.com/NeoApplications/Neo-Backup) | backup manager for android | Kotlin | 2026-12-29 |
 | [Kurohiko-id/Waku-Discord-Co-op-Webcam-Isolator-Overlay](https://github.com/Kurohiko-id/Waku-Discord-Co-op-Webcam-Isolator-Overlay) | Waku : Discord Co-op Webcam Isolator Overlay | JavaScript | 2026-12-29 |
 | [ilryz/rfquickshare](https://github.com/ilryz/rfquickshare) | Experimental Quick Share community add-on for RustyFiles on Windows 11 x64 | Rust | 2026-12-29 |
@@ -344,6 +346,7 @@ Total: **249** repositories · Latest star: **2026-12-29** (UTC) · Ordered from
 
 | Repository | Description | Language | Starred (UTC) |
 | --- | --- | --- | --- |
+| [tatv-dev/MoonAGY](https://github.com/tatv-dev/MoonAGY) | — | Go | 2026-12-30 |
 | [XayahSuSuSu/Android-DataBackup](https://github.com/XayahSuSuSu/Android-DataBackup) | DataBackup for Android 7.0+ | Kotlin | 2026-12-29 |
 | [fursonek/smooth](https://github.com/fursonek/smooth) | A bar, home panel, Start and window switcher for Windows 11, written in Rust | Rust | 2026-12-26 |
 | [VIrage-bench/VIrage](https://github.com/VIrage-bench/VIrage) | Reproducible benchmarks for a recently released, widely played retail game, with scripted routes, reference saves, and extensible measurement probes. | Rust | 2026-12-23 |
