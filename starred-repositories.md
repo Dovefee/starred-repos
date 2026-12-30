@@ -1,47 +1,48 @@
 # Starred repositories
 
 Automatically synced from [@Dovefee's public GitHub stars](https://github.com/Dovefee?tab=stars).
-Total: **252** repositories · Latest star: **2026-12-30** (UTC) · Ordered from newest star to oldest.
+Total: **268** repositories · Latest star: **2026-12-30** (UTC) · Ordered from newest star to oldest.
 
 ## Ringkasan kategori
 
 | Kategori | Jumlah |
 | --- | ---: |
-| [Riset & Akademik](#riset-akademik) | 5 |
-| [AI, Agent & Skill](#ai-agent-skill) | 46 |
+| [Riset & Akademik](#riset-akademik) | 6 |
+| [AI, Agent & Skill](#ai-agent-skill) | 49 |
 | [Android Root & Mod](#android-root-mod) | 43 |
 | [OS, Hackintosh & Emulasi](#os-hackintosh-emulasi) | 23 |
 | [Ricing & Desktop UI](#ricing-desktop-ui) | 22 |
-| [Jaringan, Server & Keamanan](#jaringan-server-keamanan) | 18 |
-| [Media, Audio & Streaming](#media-audio-streaming) | 28 |
-| [Dev Tool, Library & Desain](#dev-tool-library-desain) | 17 |
-| [Aplikasi & Utilitas](#aplikasi-utilitas) | 39 |
-| [Lainnya](#lainnya) | 11 |
+| [Jaringan, Server & Keamanan](#jaringan-server-keamanan) | 20 |
+| [Media, Audio & Streaming](#media-audio-streaming) | 30 |
+| [Dev Tool, Library & Desain](#dev-tool-library-desain) | 18 |
+| [Aplikasi & Utilitas](#aplikasi-utilitas) | 42 |
+| [Lainnya](#lainnya) | 15 |
 
 ## Baru Di-star (15 Terbaru)
 
 | Repository | Description | Language | Starred (UTC) |
 | --- | --- | --- | --- |
-| [umarsandifajar/rapihin](https://github.com/umarsandifajar/rapihin) | Rapihin folder berantakan sekali klik: pilah file per jenis & tanggal, ikut subfolder, deteksi duplikat, drag & drop, Preview & Undo. Windows app, UI soft dark, ID/EN | Python | 2026-12-30 |
-| [minhdevtry/agy-byom](https://github.com/minhdevtry/agy-byom) | Independent open-source plugin for Google Antigravity backed by a local gateway: bring your own API keys, ChatGPT/Kiro subscriptions, or local runtimes into the model picker, Orchestrator/Executor, and /swarm. One-command install, no app patching. | Go | 2026-12-30 |
-| [tatv-dev/MoonAGY](https://github.com/tatv-dev/MoonAGY) | — | Go | 2026-12-30 |
-| [XayahSuSuSu/Android-DataBackup](https://github.com/XayahSuSuSu/Android-DataBackup) | DataBackup for Android 7.0+ | Kotlin | 2026-12-29 |
-| [NeoApplications/Neo-Backup](https://github.com/NeoApplications/Neo-Backup) | backup manager for android | Kotlin | 2026-12-29 |
-| [github/copilot-cli](https://github.com/github/copilot-cli) | GitHub Copilot CLI brings the power of Copilot coding agent directly to your terminal. | Python | 2026-12-29 |
-| [rokartur/rscode](https://github.com/rokartur/rscode) | Visual Studio Code, rebuilt in Rust | Rust | 2026-12-29 |
-| [Kurohiko-id/Kurodock](https://github.com/Kurohiko-id/Kurodock) | Kuro Dock: OBS plugin with scene organizer, search, notes, toolbar and emergency button | C++ | 2026-12-29 |
-| [Kurohiko-id/Waku-Discord-Co-op-Webcam-Isolator-Overlay](https://github.com/Kurohiko-id/Waku-Discord-Co-op-Webcam-Isolator-Overlay) | Waku : Discord Co-op Webcam Isolator Overlay | JavaScript | 2026-12-29 |
-| [zhinea/tinydroid](https://github.com/zhinea/tinydroid) | An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser. | C | 2026-12-29 |
-| [cameleonnbss/dolphy-enhanced](https://github.com/cameleonnbss/dolphy-enhanced) | Dolphy Enhanced — Android multi-tool for wireless protocol research, NFC/RFID and hardware emulation. 15 languages, card database, streaming wordlists, AI module generator. | Kotlin | 2026-12-29 |
-| [monid-ai/monid](https://github.com/monid-ai/monid) | Monid - OpenRouter for agent tools. Join our community at https://discord.gg/rQzztcgJV8 | TypeScript | 2026-12-29 |
-| [ilryz/rfquickshare](https://github.com/ilryz/rfquickshare) | Experimental Quick Share community add-on for RustyFiles on Windows 11 x64 | Rust | 2026-12-29 |
-| [thumanggors/cancut](https://github.com/thumanggors/cancut) | Editor video open source untuk Windows dan Android, tanpa watermark \| Free video editor in Rust | Rust | 2026-12-29 |
-| [etherka01/platine](https://github.com/etherka01/platine) | Burn CDs, fill old iPods, copy MP3s and record cassettes, straight from your playlists. | — | 2026-12-29 |
+| [oentoro/autoclipper](https://github.com/oentoro/autoclipper) | — | TypeScript | 2026-12-30 |
+| [dipqi/warganetizer](https://github.com/dipqi/warganetizer) | Skill AI untuk menulis ulang teks jadi bahasa warganet Indonesia di Threads, X, Facebook Groups, dan komentar TikTok. Turunan humanizer-indonesia. Untuk Claude, juga ChatGPT, Gemini, dan AI lain. | Python | 2026-12-30 |
+| [yodeput/mused](https://github.com/yodeput/mused) | Unofficial muse ACP & MCP Server for personal Muse (muse.ai) cloud agents | Rust | 2026-12-30 |
+| [lbjlaq/Antigravity-Manager](https://github.com/lbjlaq/Antigravity-Manager) | Professional Antigravity Account Manager & Switcher. One-click seamless account switching for Antigravity Tools. Built with Tauri v2 + React (Rust).专业的 Antigravity 账号管理与切换工具。为 Antigravity 提供一键无缝账号切换功能。 | Rust | 2026-12-30 |
+| [masadjie/djie-shell](https://github.com/masadjie/djie-shell) | SSH client native untuk macOS & Windows | Rust | 2026-12-30 |
+| [zenhosta/9drive](https://github.com/zenhosta/9drive) | 9Drive is a storage gateway web app for connecting multiple Google Drive accounts into one virtual storage dashboard. Users can connect Google Drive accounts, track quota, upload files, organize files with virtual folders, preview files, and let the backend route uploads to the Drive account with enough free space. | TypeScript | 2026-12-30 |
+| [OpenHands/OpenHands](https://github.com/OpenHands/OpenHands) | 🙌 OpenHands: AI-Driven Development | TypeScript | 2026-12-30 |
+| [pdfarranger/pdfarranger](https://github.com/pdfarranger/pdfarranger) | Small python-gtk application, which helps the user to merge or split PDF documents and rotate, crop and rearrange their pages using an interactive and intuitive graphical interface. | Python | 2026-12-30 |
+| [bitwarden/clients](https://github.com/bitwarden/clients) | Bitwarden client apps (web, browser extension, desktop, and cli). | TypeScript | 2026-12-30 |
+| [ONLYOFFICE/DesktopEditors](https://github.com/ONLYOFFICE/DesktopEditors) | Open-source office suite pack that comprises all the tools you need to work with documents, spreadsheets, presentations, PDFs, and PDF forms on Windows, Linux, and macOS | — | 2026-12-30 |
+| [Arcie94/PodClip-Releases](https://github.com/Arcie94/PodClip-Releases) | — | — | 2026-12-30 |
+| [Comfy-Org/ComfyUI](https://github.com/Comfy-Org/ComfyUI) | The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface. The fastest local inference engine in the world. | Python | 2026-12-30 |
+| [resemble-ai/chatterbox](https://github.com/resemble-ai/chatterbox) | SoTA open-source TTS | Python | 2026-12-30 |
+| [Anjok07/ultimatevocalremovergui](https://github.com/Anjok07/ultimatevocalremovergui) | GUI for a Vocal Remover that uses Deep Neural Networks. | Python | 2026-12-30 |
+| [chidiwilliams/buzz](https://github.com/chidiwilliams/buzz) | Buzz transcribes and translates audio offline on your personal computer. Powered by OpenAI's Whisper. | Python | 2026-12-30 |
 
 ## Riset & Akademik
 
 | Repository | Description | Language | Starred (UTC) |
 | --- | --- | --- | --- |
+| [dipqi/warganetizer](https://github.com/dipqi/warganetizer) | Skill AI untuk menulis ulang teks jadi bahasa warganet Indonesia di Threads, X, Facebook Groups, dan komentar TikTok. Turunan humanizer-indonesia. Untuk Claude, juga ChatGPT, Gemini, dan AI lain. | Python | 2026-12-30 |
 | [triwifarma-commits/sitaka-academic-research-suite](https://github.com/triwifarma-commits/sitaka-academic-research-suite) | Zero-hallucination academic research suite for researchers & AI agents. Query 25 scholarly databases, verify DOIs, audit citations, draft papers, and export publication-ready DOCX via MCP & CLI. | Python | 2026-12-25 |
 | [fandiplay/Makalah-Builder](https://github.com/fandiplay/Makalah-Builder) | Aplikasi web sederhana untuk menyusun makalah sekolah (SMA) dan perguruan tinggi langsung dari browser, dengan format dokumen yang konsisten dan pratinjau sebelum diekspor. | JavaScript | 2026-12-19 |
 | [FRCHN-GSTN/MenulisCep4t](https://github.com/FRCHN-GSTN/MenulisCep4t) | Engine dokumen akademik Indonesia untuk AI Agents: preset kampus build Typst+Pandoc, penyunting EYD V/KBBI, deteksi pola AI, cek rujukan OpenAlex/Crossref, MCP server. Gabungan dari github.com/muadzhdz/laporan-generator + github.com/nothinx/naskah-id + github.com/blader/humanizer (MIT). | Python | 2026-11-10 |
@@ -54,6 +55,9 @@ Total: **252** repositories · Latest star: **2026-12-30** (UTC) · Ordered from
 
 | Repository | Description | Language | Starred (UTC) |
 | --- | --- | --- | --- |
+| [yodeput/mused](https://github.com/yodeput/mused) | Unofficial muse ACP & MCP Server for personal Muse (muse.ai) cloud agents | Rust | 2026-12-30 |
+| [OpenHands/OpenHands](https://github.com/OpenHands/OpenHands) | 🙌 OpenHands: AI-Driven Development | TypeScript | 2026-12-30 |
+| [janhq/jan](https://github.com/janhq/jan) | Jan is an open source alternative to ChatGPT that runs 100% offline on your computer. | Rust | 2026-12-30 |
 | [minhdevtry/agy-byom](https://github.com/minhdevtry/agy-byom) | Independent open-source plugin for Google Antigravity backed by a local gateway: bring your own API keys, ChatGPT/Kiro subscriptions, or local runtimes into the model picker, Orchestrator/Executor, and /swarm. One-command install, no app patching. | Go | 2026-12-30 |
 | [github/copilot-cli](https://github.com/github/copilot-cli) | GitHub Copilot CLI brings the power of Copilot coding agent directly to your terminal. | Python | 2026-12-29 |
 | [monid-ai/monid](https://github.com/monid-ai/monid) | Monid - OpenRouter for agent tools. Join our community at https://discord.gg/rQzztcgJV8 | TypeScript | 2026-12-29 |
@@ -216,6 +220,8 @@ Total: **252** repositories · Latest star: **2026-12-30** (UTC) · Ordered from
 
 | Repository | Description | Language | Starred (UTC) |
 | --- | --- | --- | --- |
+| [masadjie/djie-shell](https://github.com/masadjie/djie-shell) | SSH client native untuk macOS & Windows | Rust | 2026-12-30 |
+| [zenhosta/9drive](https://github.com/zenhosta/9drive) | 9Drive is a storage gateway web app for connecting multiple Google Drive accounts into one virtual storage dashboard. Users can connect Google Drive accounts, track quota, upload files, organize files with virtual folders, preview files, and let the backend route uploads to the Drive account with enough free space. | TypeScript | 2026-12-30 |
 | [PabloSoage/Rustify](https://github.com/PabloSoage/Rustify) | Music player for Android, Windows, Linux, macOS, iOS and the web (self-hosted): your Spotify library with audio backends of your choice, over a native Rust core and one Compose Multiplatform interface | Kotlin | 2026-12-26 |
 | [Stirling-Tools/Stirling-PDF](https://github.com/Stirling-Tools/Stirling-PDF) | #1 PDF Application on GitHub that lets you edit PDFs on any device anywhere | TypeScript | 2026-12-22 |
 | [adileo/squirreldisk](https://github.com/adileo/squirreldisk) | Free, open-source disk usage analyzer for macOS, Windows and Linux. See what fills your disk, servers (SSH) and cloud storage in an animated sunburst or treemap, and clean it up safely. A DaisyDisk, WizTree and WinDirStat alternative, in native Rust 🦀 | Rust | 2026-12-22 |
@@ -241,6 +247,8 @@ Total: **252** repositories · Latest star: **2026-12-30** (UTC) · Ordered from
 
 | Repository | Description | Language | Starred (UTC) |
 | --- | --- | --- | --- |
+| [Anjok07/ultimatevocalremovergui](https://github.com/Anjok07/ultimatevocalremovergui) | GUI for a Vocal Remover that uses Deep Neural Networks. | Python | 2026-12-30 |
+| [chidiwilliams/buzz](https://github.com/chidiwilliams/buzz) | Buzz transcribes and translates audio offline on your personal computer. Powered by OpenAI's Whisper. | Python | 2026-12-30 |
 | [Kurohiko-id/Kurodock](https://github.com/Kurohiko-id/Kurodock) | Kuro Dock: OBS plugin with scene organizer, search, notes, toolbar and emergency button | C++ | 2026-12-29 |
 | [cameleonnbss/dolphy-enhanced](https://github.com/cameleonnbss/dolphy-enhanced) | Dolphy Enhanced — Android multi-tool for wireless protocol research, NFC/RFID and hardware emulation. 15 languages, card database, streaming wordlists, AI module generator. | Kotlin | 2026-12-29 |
 | [thumanggors/cancut](https://github.com/thumanggors/cancut) | Editor video open source untuk Windows dan Android, tanpa watermark \| Free video editor in Rust | Rust | 2026-12-29 |
@@ -276,6 +284,7 @@ Total: **252** repositories · Latest star: **2026-12-30** (UTC) · Ordered from
 
 | Repository | Description | Language | Starred (UTC) |
 | --- | --- | --- | --- |
+| [bitwarden/clients](https://github.com/bitwarden/clients) | Bitwarden client apps (web, browser extension, desktop, and cli). | TypeScript | 2026-12-30 |
 | [rokartur/rscode](https://github.com/rokartur/rscode) | Visual Studio Code, rebuilt in Rust | Rust | 2026-12-29 |
 | [erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything) | Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift. | Rust | 2026-12-28 |
 | [toeverything/AFFiNE](https://github.com/toeverything/AFFiNE) | There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use. | TypeScript | 2026-12-28 |
@@ -300,6 +309,9 @@ Total: **252** repositories · Latest star: **2026-12-30** (UTC) · Ordered from
 
 | Repository | Description | Language | Starred (UTC) |
 | --- | --- | --- | --- |
+| [lbjlaq/Antigravity-Manager](https://github.com/lbjlaq/Antigravity-Manager) | Professional Antigravity Account Manager & Switcher. One-click seamless account switching for Antigravity Tools. Built with Tauri v2 + React (Rust).专业的 Antigravity 账号管理与切换工具。为 Antigravity 提供一键无缝账号切换功能。 | Rust | 2026-12-30 |
+| [pdfarranger/pdfarranger](https://github.com/pdfarranger/pdfarranger) | Small python-gtk application, which helps the user to merge or split PDF documents and rotate, crop and rearrange their pages using an interactive and intuitive graphical interface. | Python | 2026-12-30 |
+| [ONLYOFFICE/DesktopEditors](https://github.com/ONLYOFFICE/DesktopEditors) | Open-source office suite pack that comprises all the tools you need to work with documents, spreadsheets, presentations, PDFs, and PDF forms on Windows, Linux, and macOS | — | 2026-12-30 |
 | [umarsandifajar/rapihin](https://github.com/umarsandifajar/rapihin) | Rapihin folder berantakan sekali klik: pilah file per jenis & tanggal, ikut subfolder, deteksi duplikat, drag & drop, Preview & Undo. Windows app, UI soft dark, ID/EN | Python | 2026-12-30 |
 | [NeoApplications/Neo-Backup](https://github.com/NeoApplications/Neo-Backup) | backup manager for android | Kotlin | 2026-12-29 |
 | [Kurohiko-id/Waku-Discord-Co-op-Webcam-Isolator-Overlay](https://github.com/Kurohiko-id/Waku-Discord-Co-op-Webcam-Isolator-Overlay) | Waku : Discord Co-op Webcam Isolator Overlay | JavaScript | 2026-12-29 |
@@ -346,6 +358,10 @@ Total: **252** repositories · Latest star: **2026-12-30** (UTC) · Ordered from
 
 | Repository | Description | Language | Starred (UTC) |
 | --- | --- | --- | --- |
+| [oentoro/autoclipper](https://github.com/oentoro/autoclipper) | — | TypeScript | 2026-12-30 |
+| [Arcie94/PodClip-Releases](https://github.com/Arcie94/PodClip-Releases) | — | — | 2026-12-30 |
+| [Comfy-Org/ComfyUI](https://github.com/Comfy-Org/ComfyUI) | The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface. The fastest local inference engine in the world. | Python | 2026-12-30 |
+| [resemble-ai/chatterbox](https://github.com/resemble-ai/chatterbox) | SoTA open-source TTS | Python | 2026-12-30 |
 | [tatv-dev/MoonAGY](https://github.com/tatv-dev/MoonAGY) | — | Go | 2026-12-30 |
 | [XayahSuSuSu/Android-DataBackup](https://github.com/XayahSuSuSu/Android-DataBackup) | DataBackup for Android 7.0+ | Kotlin | 2026-12-29 |
 | [fursonek/smooth](https://github.com/fursonek/smooth) | A bar, home panel, Start and window switcher for Windows 11, written in Rust | Rust | 2026-12-26 |
