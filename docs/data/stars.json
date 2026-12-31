@@ -1,9 +1,73 @@
 {
   "metadata": {
-    "total_repositories": 273,
-    "last_updated": "2026-12-30T23:38:59.820791Z"
+    "total_repositories": 281,
+    "last_updated": "2026-12-31T04:03:09.586503Z"
   },
   "repositories": [
+    {
+      "full_name": "obra/superpowers",
+      "url": "https://github.com/obra/superpowers",
+      "description": "An agentic skills framework & software development methodology that works.",
+      "language": "Shell",
+      "category": "AI, Agent & Skill",
+      "starred_at": "2026-12-31T03:42:05Z"
+    },
+    {
+      "full_name": "zen-browser/desktop",
+      "url": "https://github.com/zen-browser/desktop",
+      "description": "Welcome to a calmer internet",
+      "language": "C++",
+      "category": "Aplikasi & Utilitas",
+      "starred_at": "2026-12-31T03:38:38Z"
+    },
+    {
+      "full_name": "ardia-browser/ardia",
+      "url": "https://github.com/ardia-browser/ardia",
+      "description": "Free, open-source Chromium browser with a vertical sidebar, uBlock Origin, and a CLI for your own agents. Mac, Windows, Linux, iOS & Android.",
+      "language": "Rust",
+      "category": "Dev Tool, Library & Desain",
+      "starred_at": "2026-12-31T03:34:38Z"
+    },
+    {
+      "full_name": "crabrowser/cra",
+      "url": "https://github.com/crabrowser/cra",
+      "description": "The open-source Arc replacement for macOS, and Arc Search's on iPhone (App Store). Spaces, pinned tabs, split view, Little Windows and Arc's shortcuts on Chromium, with your Arc sidebar imported in one go.",
+      "language": "Swift",
+      "category": "Aplikasi & Utilitas",
+      "starred_at": "2026-12-31T03:33:25Z"
+    },
+    {
+      "full_name": "BetonBertulang/Template-Tesis-Magister",
+      "url": "https://github.com/BetonBertulang/Template-Tesis-Magister",
+      "description": "",
+      "language": "TeX",
+      "category": "Lainnya",
+      "starred_at": "2026-12-31T03:10:41Z"
+    },
+    {
+      "full_name": "fuzionix/muse-os",
+      "url": "https://github.com/fuzionix/muse-os",
+      "description": "A desktop-style Muse Space with files, terminal, editor, previews, and live system status.",
+      "language": "",
+      "category": "AI, Agent & Skill",
+      "starred_at": "2026-12-31T02:45:30Z"
+    },
+    {
+      "full_name": "WindySha/WinDroid",
+      "url": "https://github.com/WindySha/WinDroid",
+      "description": "Run unmodified Windows 10 Mobile (ARM64) natively on Android, inside an ordinary app. No root, no virtual machine.",
+      "language": "C++",
+      "category": "Aplikasi & Utilitas",
+      "starred_at": "2026-12-31T02:40:37Z"
+    },
+    {
+      "full_name": "anthropics/skills",
+      "url": "https://github.com/anthropics/skills",
+      "description": "Public repository for Agent Skills",
+      "language": "Python",
+      "category": "AI, Agent & Skill",
+      "starred_at": "2026-12-30T23:48:24Z"
+    },
     {
       "full_name": "K-Dense-AI/scientific-agent-skills",
       "url": "https://github.com/K-Dense-AI/scientific-agent-skills",

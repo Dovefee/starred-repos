@@ -1,27 +1,35 @@
 # Starred repositories
 
 Automatically synced from [@Dovefee's public GitHub stars](https://github.com/Dovefee?tab=stars).
-Total: **273** repositories · Latest star: **2026-12-30** (UTC) · Ordered from newest star to oldest.
+Total: **281** repositories · Latest star: **2026-12-31** (UTC) · Ordered from newest star to oldest.
 
 ## Ringkasan kategori
 
 | Kategori | Jumlah |
 | --- | ---: |
 | [Riset & Akademik](#riset-akademik) | 6 |
-| [AI, Agent & Skill](#ai-agent-skill) | 51 |
+| [AI, Agent & Skill](#ai-agent-skill) | 54 |
 | [Android Root & Mod](#android-root-mod) | 43 |
 | [OS, Hackintosh & Emulasi](#os-hackintosh-emulasi) | 23 |
 | [Ricing & Desktop UI](#ricing-desktop-ui) | 23 |
 | [Jaringan, Server & Keamanan](#jaringan-server-keamanan) | 20 |
 | [Media, Audio & Streaming](#media-audio-streaming) | 30 |
-| [Dev Tool, Library & Desain](#dev-tool-library-desain) | 18 |
-| [Aplikasi & Utilitas](#aplikasi-utilitas) | 42 |
-| [Lainnya](#lainnya) | 17 |
+| [Dev Tool, Library & Desain](#dev-tool-library-desain) | 19 |
+| [Aplikasi & Utilitas](#aplikasi-utilitas) | 45 |
+| [Lainnya](#lainnya) | 18 |
 
 ## Baru Di-star (15 Terbaru)
 
 | Repository | Description | Language | Starred (UTC) |
 | --- | --- | --- | --- |
+| [obra/superpowers](https://github.com/obra/superpowers) | An agentic skills framework & software development methodology that works. | Shell | 2026-12-31 |
+| [zen-browser/desktop](https://github.com/zen-browser/desktop) | Welcome to a calmer internet | C++ | 2026-12-31 |
+| [ardia-browser/ardia](https://github.com/ardia-browser/ardia) | Free, open-source Chromium browser with a vertical sidebar, uBlock Origin, and a CLI for your own agents. Mac, Windows, Linux, iOS & Android. | Rust | 2026-12-31 |
+| [crabrowser/cra](https://github.com/crabrowser/cra) | The open-source Arc replacement for macOS, and Arc Search's on iPhone (App Store). Spaces, pinned tabs, split view, Little Windows and Arc's shortcuts on Chromium, with your Arc sidebar imported in one go. | Swift | 2026-12-31 |
+| [BetonBertulang/Template-Tesis-Magister](https://github.com/BetonBertulang/Template-Tesis-Magister) | — | TeX | 2026-12-31 |
+| [fuzionix/muse-os](https://github.com/fuzionix/muse-os) | A desktop-style Muse Space with files, terminal, editor, previews, and live system status. | — | 2026-12-31 |
+| [WindySha/WinDroid](https://github.com/WindySha/WinDroid) | Run unmodified Windows 10 Mobile (ARM64) natively on Android, inside an ordinary app. No root, no virtual machine. | C++ | 2026-12-31 |
+| [anthropics/skills](https://github.com/anthropics/skills) | Public repository for Agent Skills | Python | 2026-12-30 |
 | [K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | Turn any AI agent into an AI Scientist. The #1 Agent Skills library for science, used by 250,000+ scientists worldwide. 177 ready-to-use validated skills plus 100+ scientific databases covering biology, chemistry, medicine, and drug discovery. Compatible with Cursor, Claude Code, Codex, Pi, Antigravity, and the open Agent Skills standard. | Python | 2026-12-30 |
 | [KodekaTeam/superior-skills](https://github.com/KodekaTeam/superior-skills) | Build smarter. Work superior. An opinionated rule set for AI coding agents to create original interfaces, compelling content, and production-ready code. | PowerShell | 2026-12-30 |
 | [dypras666/SigerOS](https://github.com/dypras666/SigerOS) | Alpha, not for production. A small desktop operating system for ARM64 computers, written in Rust on the Armbian kernel. | Rust | 2026-12-30 |
@@ -29,14 +37,6 @@ Total: **273** repositories · Latest star: **2026-12-30** (UTC) · Ordered from
 | [Rover1218/PixelPerch](https://github.com/Rover1218/PixelPerch) | A Dynamic Island and a glass dock (taskbar replacement) for Windows 11 and Windows 10, on x64 and ARM64: music, calendar, file shelf, clipboard and more. One small file, written in Rust. | Rust | 2026-12-30 |
 | [oentoro/autoclipper](https://github.com/oentoro/autoclipper) | — | TypeScript | 2026-12-30 |
 | [dipqi/warganetizer](https://github.com/dipqi/warganetizer) | Skill AI untuk menulis ulang teks jadi bahasa warganet Indonesia di Threads, X, Facebook Groups, dan komentar TikTok. Turunan humanizer-indonesia. Untuk Claude, juga ChatGPT, Gemini, dan AI lain. | Python | 2026-12-30 |
-| [yodeput/mused](https://github.com/yodeput/mused) | Unofficial muse ACP & MCP Server for personal Muse (muse.ai) cloud agents | Rust | 2026-12-30 |
-| [lbjlaq/Antigravity-Manager](https://github.com/lbjlaq/Antigravity-Manager) | Professional Antigravity Account Manager & Switcher. One-click seamless account switching for Antigravity Tools. Built with Tauri v2 + React (Rust).专业的 Antigravity 账号管理与切换工具。为 Antigravity 提供一键无缝账号切换功能。 | Rust | 2026-12-30 |
-| [masadjie/djie-shell](https://github.com/masadjie/djie-shell) | SSH client native untuk macOS & Windows | Rust | 2026-12-30 |
-| [zenhosta/9drive](https://github.com/zenhosta/9drive) | 9Drive is a storage gateway web app for connecting multiple Google Drive accounts into one virtual storage dashboard. Users can connect Google Drive accounts, track quota, upload files, organize files with virtual folders, preview files, and let the backend route uploads to the Drive account with enough free space. | TypeScript | 2026-12-30 |
-| [OpenHands/OpenHands](https://github.com/OpenHands/OpenHands) | 🙌 OpenHands: AI-Driven Development | TypeScript | 2026-12-30 |
-| [pdfarranger/pdfarranger](https://github.com/pdfarranger/pdfarranger) | Small python-gtk application, which helps the user to merge or split PDF documents and rotate, crop and rearrange their pages using an interactive and intuitive graphical interface. | Python | 2026-12-30 |
-| [bitwarden/clients](https://github.com/bitwarden/clients) | Bitwarden client apps (web, browser extension, desktop, and cli). | TypeScript | 2026-12-30 |
-| [ONLYOFFICE/DesktopEditors](https://github.com/ONLYOFFICE/DesktopEditors) | Open-source office suite pack that comprises all the tools you need to work with documents, spreadsheets, presentations, PDFs, and PDF forms on Windows, Linux, and macOS | — | 2026-12-30 |
 
 ## Riset & Akademik
 
@@ -55,6 +55,9 @@ Total: **273** repositories · Latest star: **2026-12-30** (UTC) · Ordered from
 
 | Repository | Description | Language | Starred (UTC) |
 | --- | --- | --- | --- |
+| [obra/superpowers](https://github.com/obra/superpowers) | An agentic skills framework & software development methodology that works. | Shell | 2026-12-31 |
+| [fuzionix/muse-os](https://github.com/fuzionix/muse-os) | A desktop-style Muse Space with files, terminal, editor, previews, and live system status. | — | 2026-12-31 |
+| [anthropics/skills](https://github.com/anthropics/skills) | Public repository for Agent Skills | Python | 2026-12-30 |
 | [K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | Turn any AI agent into an AI Scientist. The #1 Agent Skills library for science, used by 250,000+ scientists worldwide. 177 ready-to-use validated skills plus 100+ scientific databases covering biology, chemistry, medicine, and drug discovery. Compatible with Cursor, Claude Code, Codex, Pi, Antigravity, and the open Agent Skills standard. | Python | 2026-12-30 |
 | [KodekaTeam/superior-skills](https://github.com/KodekaTeam/superior-skills) | Build smarter. Work superior. An opinionated rule set for AI coding agents to create original interfaces, compelling content, and production-ready code. | PowerShell | 2026-12-30 |
 | [yodeput/mused](https://github.com/yodeput/mused) | Unofficial muse ACP & MCP Server for personal Muse (muse.ai) cloud agents | Rust | 2026-12-30 |
@@ -287,6 +290,7 @@ Total: **273** repositories · Latest star: **2026-12-30** (UTC) · Ordered from
 
 | Repository | Description | Language | Starred (UTC) |
 | --- | --- | --- | --- |
+| [ardia-browser/ardia](https://github.com/ardia-browser/ardia) | Free, open-source Chromium browser with a vertical sidebar, uBlock Origin, and a CLI for your own agents. Mac, Windows, Linux, iOS & Android. | Rust | 2026-12-31 |
 | [bitwarden/clients](https://github.com/bitwarden/clients) | Bitwarden client apps (web, browser extension, desktop, and cli). | TypeScript | 2026-12-30 |
 | [rokartur/rscode](https://github.com/rokartur/rscode) | Visual Studio Code, rebuilt in Rust | Rust | 2026-12-29 |
 | [erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything) | Rewrite your app in Rust, piece by piece, checked against the original at every step. Claude Code plugin and skill that also works in Codex and Cursor. Ports TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift. | Rust | 2026-12-28 |
@@ -312,6 +316,9 @@ Total: **273** repositories · Latest star: **2026-12-30** (UTC) · Ordered from
 
 | Repository | Description | Language | Starred (UTC) |
 | --- | --- | --- | --- |
+| [zen-browser/desktop](https://github.com/zen-browser/desktop) | Welcome to a calmer internet | C++ | 2026-12-31 |
+| [crabrowser/cra](https://github.com/crabrowser/cra) | The open-source Arc replacement for macOS, and Arc Search's on iPhone (App Store). Spaces, pinned tabs, split view, Little Windows and Arc's shortcuts on Chromium, with your Arc sidebar imported in one go. | Swift | 2026-12-31 |
+| [WindySha/WinDroid](https://github.com/WindySha/WinDroid) | Run unmodified Windows 10 Mobile (ARM64) natively on Android, inside an ordinary app. No root, no virtual machine. | C++ | 2026-12-31 |
 | [lbjlaq/Antigravity-Manager](https://github.com/lbjlaq/Antigravity-Manager) | Professional Antigravity Account Manager & Switcher. One-click seamless account switching for Antigravity Tools. Built with Tauri v2 + React (Rust).专业的 Antigravity 账号管理与切换工具。为 Antigravity 提供一键无缝账号切换功能。 | Rust | 2026-12-30 |
 | [pdfarranger/pdfarranger](https://github.com/pdfarranger/pdfarranger) | Small python-gtk application, which helps the user to merge or split PDF documents and rotate, crop and rearrange their pages using an interactive and intuitive graphical interface. | Python | 2026-12-30 |
 | [ONLYOFFICE/DesktopEditors](https://github.com/ONLYOFFICE/DesktopEditors) | Open-source office suite pack that comprises all the tools you need to work with documents, spreadsheets, presentations, PDFs, and PDF forms on Windows, Linux, and macOS | — | 2026-12-30 |
@@ -361,6 +368,7 @@ Total: **273** repositories · Latest star: **2026-12-30** (UTC) · Ordered from
 
 | Repository | Description | Language | Starred (UTC) |
 | --- | --- | --- | --- |
+| [BetonBertulang/Template-Tesis-Magister](https://github.com/BetonBertulang/Template-Tesis-Magister) | — | TeX | 2026-12-31 |
 | [dypras666/SigerOS](https://github.com/dypras666/SigerOS) | Alpha, not for production. A small desktop operating system for ARM64 computers, written in Rust on the Armbian kernel. | Rust | 2026-12-30 |
 | [Larcel09/larcclipper-pro](https://github.com/Larcel09/larcclipper-pro) | AI-powered desktop video clipper that turns long videos into vertical shorts with smart reframing, animated captions, and GPU rendering. | Python | 2026-12-30 |
 | [oentoro/autoclipper](https://github.com/oentoro/autoclipper) | — | TypeScript | 2026-12-30 |
