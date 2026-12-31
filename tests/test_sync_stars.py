@@ -103,6 +103,7 @@ class ExportStarsJsonTests(unittest.TestCase):
                     "html_url": "https://github.com/owner/file-manager",
                     "description": "A file manager",
                     "language": "Rust",
+                    "stargazers_count": 1234,
                 },
             },
             {
@@ -128,10 +129,12 @@ class ExportStarsJsonTests(unittest.TestCase):
             self.assertEqual(payload["repositories"][0]["full_name"], "owner/empty")
             self.assertEqual(
                 set(payload["repositories"][0]),
-                {"full_name", "url", "description", "language", "category", "starred_at"},
+                {"full_name", "url", "description", "language", "category", "starred_at", "stars"},
             )
             self.assertEqual(payload["repositories"][0]["url"], "https://github.com/owner/empty")
             self.assertEqual(payload["repositories"][0]["category"], "Lainnya")
+            self.assertEqual(payload["repositories"][0]["stars"], 0)
+            self.assertEqual(payload["repositories"][1]["stars"], 1234)
             self.assertEqual(json.loads(path.read_text(encoding="utf-8")), payload)
 
 

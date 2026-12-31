@@ -1,4 +1,11 @@
 const STORAGE_KEY = "dovefee-starred-repos:v1";
+const PREFS_KEY = "dovefee-starred-repos:prefs:v1";
+const DEFAULT_ACCENT = "#8b9cff";
+const ICONS = {
+  copy: '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg>',
+  bookmark: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4.75A1.75 1.75 0 0 1 7.75 3h8.5A1.75 1.75 0 0 1 18 4.75V21l-6-4-6 4V4.75Z"/></svg>',
+  note: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9Z"/><path d="M14 3v6h6M8 13h8M8 17h8"/></svg>',
+};
 
 const elements = {
   total: document.querySelector("#total-stat"),
@@ -21,6 +28,11 @@ const elements = {
   exportButton: document.querySelector("#export-button"),
   importButton: document.querySelector("#import-button"),
   importFile: document.querySelector("#import-file"),
+  appearanceButton: document.querySelector("#appearance-button"),
+  appearancePanel: document.querySelector("#appearance-panel"),
+  themeOptions: [...document.querySelectorAll("[data-theme-value]")],
+  accentSwatches: [...document.querySelectorAll(".accent-swatch")],
+  customAccent: document.querySelector("#custom-accent"),
 };
 
 let repositories = [];
@@ -28,7 +40,63 @@ let selectedCategory = "";
 let showPinnedOnly = false;
 let viewMode = "grid";
 let savedState = loadSavedState();
+let preferences = loadPreferences();
 let saveTimer;
+
+function loadPreferences() {
+  try {
+    const saved = JSON.parse(localStorage.getItem(PREFS_KEY) || "{}");
+    return {
+      theme: saved.theme === "amoled" ? "amoled" : "dark",
+      accent: typeof saved.accent === "string" && /^#[\da-f]{6}$/i.test(saved.accent)
+        ? saved.accent.toLowerCase()
+        : DEFAULT_ACCENT,
+    };
+  } catch (error) {
+    console.warn("Preferensi tampilan tidak dapat dibaca:", error);
+    return { theme: "dark", accent: DEFAULT_ACCENT };
+  }
+}
+
+function applyPreferences() {
+  const root = document.documentElement;
+  root.dataset.theme = preferences.theme;
+  root.style.setProperty("--accent", preferences.accent);
+  root.style.setProperty("--accent-text", contrastText(preferences.accent));
+  document.querySelector('meta[name="theme-color"]').content =
+    preferences.theme === "amoled" ? "#000000" : "#0d1117";
+  elements.themeOptions.forEach((button) => {
+    button.setAttribute("aria-pressed", String(button.dataset.themeValue === preferences.theme));
+  });
+  elements.accentSwatches.forEach((button) => {
+    button.setAttribute("aria-pressed", String(button.dataset.accent === preferences.accent));
+  });
+  elements.customAccent.value = preferences.accent;
+}
+
+function contrastText(hex) {
+  const channels = hex.slice(1).match(/.{2}/g).map((channel) => parseInt(channel, 16) / 255);
+  const luminance = channels.map((channel) => (
+    channel <= 0.04045 ? channel / 12.92 : ((channel + 0.055) / 1.055) ** 2.4
+  )).reduce((total, channel, index) => total + channel * [0.2126, 0.7152, 0.0722][index], 0);
+  return luminance > 0.4 ? "#0d1117" : "#ffffff";
+}
+
+function savePreferences() {
+  try {
+    localStorage.setItem(PREFS_KEY, JSON.stringify(preferences));
+    applyPreferences();
+  } catch (error) {
+    console.error("Preferensi tampilan tidak dapat disimpan:", error);
+    elements.saveStatus.textContent = "Preferensi tampilan tidak dapat disimpan";
+  }
+}
+
+function createIcon(name) {
+  const template = document.createElement("template");
+  template.innerHTML = ICONS[name];
+  return template.content.firstElementChild;
+}
 
 function loadSavedState() {
   try {
@@ -126,6 +194,10 @@ function visibleRepositories() {
     return !query || searchable.includes(query);
   }).sort((a, b) => {
     if (elements.sort.value === "az") return a.full_name.localeCompare(b.full_name, undefined, { sensitivity: "base" });
+    if (elements.sort.value === "stars") {
+      return (Number(b.stars) || 0) - (Number(a.stars) || 0)
+        || new Date(b.starred_at) - new Date(a.starred_at);
+    }
     return new Date(b.starred_at) - new Date(a.starred_at) || a.full_name.localeCompare(b.full_name);
   });
 }
@@ -148,7 +220,7 @@ function createRepoCard(repo) {
   const copy = document.createElement("button");
   copy.className = "repo-action";
   copy.type = "button";
-  copy.textContent = "⧉";
+  copy.append(createIcon("copy"));
   copy.title = "Copy URL";
   copy.setAttribute("aria-label", `Copy URL ${repo.full_name}`);
   copy.addEventListener("click", async () => {
@@ -167,8 +239,9 @@ function createRepoCard(repo) {
   pin.type = "button";
   pin.setAttribute("aria-label", `${isPinned(repo.full_name) ? "Lepas pin" : "Pin"} ${repo.full_name}`);
   pin.setAttribute("aria-pressed", String(isPinned(repo.full_name)));
+  pin.dataset.pinned = String(isPinned(repo.full_name));
   pin.title = isPinned(repo.full_name) ? "Lepas pin" : "Pin favorit";
-  pin.textContent = isPinned(repo.full_name) ? "★" : "☆";
+  pin.append(createIcon("bookmark"));
   pin.addEventListener("click", () => {
     savedState.pinned = isPinned(repo.full_name)
       ? savedState.pinned.filter((name) => name !== repo.full_name)
@@ -176,7 +249,14 @@ function createRepoCard(repo) {
     persistSavedState();
     render();
   });
-  actions.append(copy, pin);
+  const noteToggle = document.createElement("button");
+  noteToggle.className = `repo-action note-action${savedState.notes[repo.full_name] ? " has-note" : ""}`;
+  noteToggle.type = "button";
+  noteToggle.setAttribute("aria-label", `${savedState.notes[repo.full_name] ? "Edit catatan" : "Tambah catatan"} ${repo.full_name}`);
+  noteToggle.setAttribute("aria-expanded", "false");
+  noteToggle.title = savedState.notes[repo.full_name] ? "Edit catatan" : "Tambah catatan";
+  noteToggle.append(createIcon("note"));
+  actions.append(copy, noteToggle, pin);
   head.append(link, actions);
   card.append(head);
 
@@ -206,23 +286,19 @@ function createRepoCard(repo) {
   const date = document.createElement("span");
   date.className = "repo-date";
   date.textContent = formatDate(repo.starred_at);
-  meta.append(date);
+  const stars = document.createElement("span");
+  stars.className = "star-count";
+  stars.setAttribute("aria-label", Number.isFinite(repo.stars) ? `${formatStarCount(repo.stars)} stars` : "Jumlah stars belum tersedia");
+  const starIcon = document.createElement("span");
+  starIcon.className = "star-icon";
+  starIcon.setAttribute("aria-hidden", "true");
+  starIcon.textContent = "★";
+  const starValue = document.createElement("span");
+  starValue.textContent = Number.isFinite(repo.stars) ? formatStarCount(repo.stars) : "—";
+  stars.append(starIcon, starValue);
+  meta.append(stars, date);
   card.append(meta);
 
-  const noteWrap = document.createElement("div");
-  noteWrap.className = "note-row";
-  const noteToggle = document.createElement("button");
-  noteToggle.className = "note-toggle";
-  noteToggle.type = "button";
-  noteToggle.setAttribute("aria-expanded", "false");
-  noteToggle.textContent = savedState.notes[repo.full_name] ? "Catatan tersimpan" : "Catatan";
-  if (savedState.notes[repo.full_name]) {
-    noteToggle.classList.add("has-note");
-    const indicator = document.createElement("span");
-    indicator.className = "note-indicator";
-    indicator.setAttribute("aria-label", "Memiliki catatan");
-    noteToggle.prepend(indicator);
-  }
   const note = document.createElement("textarea");
   note.className = "repo-note";
   note.rows = 1;
@@ -234,27 +310,29 @@ function createRepoCard(repo) {
   noteToggle.addEventListener("click", () => {
     note.hidden = !note.hidden;
     noteToggle.setAttribute("aria-expanded", String(!note.hidden));
+    noteToggle.classList.toggle("has-note", Boolean(savedState.notes[repo.full_name]));
+    noteToggle.setAttribute(
+      "aria-label",
+      note.hidden
+        ? `${savedState.notes[repo.full_name] ? "Edit catatan" : "Tambah catatan"} ${repo.full_name}`
+        : `Sembunyikan catatan ${repo.full_name}`,
+    );
     if (!note.hidden) note.focus();
   });
   note.addEventListener("input", () => {
     if (note.value.trim()) savedState.notes[repo.full_name] = note.value;
     else delete savedState.notes[repo.full_name];
-    noteToggle.replaceChildren();
-    if (note.value.trim()) {
-      const indicator = document.createElement("span");
-      indicator.className = "note-indicator";
-      indicator.setAttribute("aria-label", "Memiliki catatan");
-      noteToggle.append(indicator, document.createTextNode("Catatan tersimpan"));
-      noteToggle.classList.add("has-note");
-    } else {
-      noteToggle.textContent = "Catatan";
-      noteToggle.classList.remove("has-note");
-    }
+    noteToggle.classList.toggle("has-note", Boolean(note.value.trim()));
     persistSavedState();
   });
-  noteWrap.append(noteToggle, note);
-  card.append(noteWrap);
+  note.classList.add("note-editor");
+  card.append(note);
   return card;
+}
+
+function formatStarCount(stars) {
+  return new Intl.NumberFormat("en", { notation: "compact", maximumFractionDigits: 1 })
+    .format(stars).toLowerCase();
 }
 
 function languageColor(language) {
@@ -384,6 +462,33 @@ elements.importButton.addEventListener("click", () => elements.importFile.click(
 elements.importFile.addEventListener("change", () => {
   if (elements.importFile.files[0]) importNotes(elements.importFile.files[0]);
 });
+elements.appearanceButton.addEventListener("click", () => {
+  const isOpen = elements.appearanceButton.getAttribute("aria-expanded") === "true";
+  elements.appearanceButton.setAttribute("aria-expanded", String(!isOpen));
+  elements.appearancePanel.hidden = isOpen;
+});
+elements.themeOptions.forEach((button) => {
+  button.addEventListener("click", () => {
+    preferences.theme = button.dataset.themeValue;
+    savePreferences();
+  });
+});
+elements.accentSwatches.forEach((button) => {
+  button.addEventListener("click", () => {
+    preferences.accent = button.dataset.accent;
+    savePreferences();
+  });
+});
+elements.customAccent.addEventListener("input", () => {
+  preferences.accent = elements.customAccent.value.toLowerCase();
+  savePreferences();
+});
+document.addEventListener("click", (event) => {
+  if (!elements.appearancePanel.hidden && !event.target.closest(".appearance")) {
+    elements.appearancePanel.hidden = true;
+    elements.appearanceButton.setAttribute("aria-expanded", "false");
+  }
+});
 document.addEventListener("keydown", (event) => {
   if (event.key === "/" && !["INPUT", "TEXTAREA", "SELECT"].includes(document.activeElement.tagName)) {
     event.preventDefault();
@@ -393,6 +498,12 @@ document.addEventListener("keydown", (event) => {
     elements.search.value = "";
     render();
   }
+  if (event.key === "Escape" && !elements.appearancePanel.hidden) {
+    elements.appearancePanel.hidden = true;
+    elements.appearanceButton.setAttribute("aria-expanded", "false");
+    elements.appearanceButton.focus();
+  }
 });
 
+applyPreferences();
 initialize();

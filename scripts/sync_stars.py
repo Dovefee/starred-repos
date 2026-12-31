@@ -504,6 +504,7 @@ def export_stars_json(repositories, path=DATA_PATH, overrides=None, last_updated
                 "language": repository.get("language") or "",
                 "category": classify_repository(repository, overrides),
                 "starred_at": item["starred_at"],
+                "stars": int(repository.get("stargazers_count") or 0),
             }
         )
 

@@ -6,6 +6,27 @@
     <meta name="theme-color" content="#0d1117">
     <meta name="description" content="Jelajahi katalog GitHub stars Dovefee.">
     <title>Starred Repos — Dovefee</title>
+    <script>
+      (() => {
+        try {
+          const prefs = JSON.parse(localStorage.getItem("dovefee-starred-repos:prefs:v1") || "{}");
+          const root = document.documentElement;
+          root.dataset.theme = prefs.theme === "amoled" ? "amoled" : "dark";
+          document.querySelector('meta[name="theme-color"]').content =
+            root.dataset.theme === "amoled" ? "#000000" : "#0d1117";
+          if (typeof prefs.accent === "string" && /^#[\da-f]{6}$/i.test(prefs.accent)) {
+            root.style.setProperty("--accent", prefs.accent);
+            const channels = prefs.accent.slice(1).match(/.{2}/g).map((channel) => parseInt(channel, 16) / 255);
+            const luminance = channels.map((channel) =>
+              channel <= 0.04045 ? channel / 12.92 : ((channel + 0.055) / 1.055) ** 2.4
+            ).reduce((total, channel, index) => total + channel * [0.2126, 0.7152, 0.0722][index], 0);
+            root.style.setProperty("--accent-text", luminance > 0.4 ? "#0d1117" : "#ffffff");
+          }
+        } catch {
+          document.documentElement.dataset.theme = "dark";
+        }
+      })();
+    </script>
     <link rel="stylesheet" href="styles.css">
     <script src="app.js" defer></script>
   </head>
@@ -24,9 +45,44 @@
               <kbd>/</kbd>
             </label>
             <div class="topbar-actions">
-              <button class="icon-button" id="export-button" type="button" aria-label="Export catatan" title="Export catatan">↓</button>
-              <button class="icon-button" id="import-button" type="button" aria-label="Import catatan" title="Import catatan">↑</button>
-              <a class="source-link" href="https://github.com/Dovefee/starred-repos" target="_blank" rel="noreferrer" aria-label="Lihat source di GitHub" title="Lihat source di GitHub">↗</a>
+              <div class="appearance">
+                <button class="icon-button" id="appearance-button" type="button" aria-label="Pengaturan tampilan" title="Pengaturan tampilan" aria-expanded="false" aria-controls="appearance-panel">
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 0 18h1.2a2 2 0 0 0 1.4-3.4 1.5 1.5 0 0 1 1.1-2.6H18a3 3 0 0 0 3-3c0-5-4-9-9-9Z"/><path d="M7.5 11h.01M10 7.5h.01M15 8.5h.01"/></svg>
+                </button>
+                <section class="appearance-panel" id="appearance-panel" aria-label="Pengaturan tampilan" hidden>
+                  <div class="appearance-section">
+                    <span class="panel-label">Tema</span>
+                    <div class="theme-options" role="group" aria-label="Pilih tema">
+                      <button class="theme-option" type="button" data-theme-value="dark" aria-pressed="true">Dark</button>
+                      <button class="theme-option" type="button" data-theme-value="amoled" aria-pressed="false">AMOLED</button>
+                    </div>
+                  </div>
+                  <div class="appearance-section">
+                    <span class="panel-label">Warna aksen</span>
+                    <div class="accent-options" role="group" aria-label="Pilih warna aksen">
+                      <button class="accent-swatch" type="button" data-accent="#8b9cff" aria-label="Indigo" title="Indigo" style="--swatch:#8b9cff"></button>
+                      <button class="accent-swatch" type="button" data-accent="#38bdf8" aria-label="Sky" title="Sky" style="--swatch:#38bdf8"></button>
+                      <button class="accent-swatch" type="button" data-accent="#34d399" aria-label="Emerald" title="Emerald" style="--swatch:#34d399"></button>
+                      <button class="accent-swatch" type="button" data-accent="#fbbf24" aria-label="Amber" title="Amber" style="--swatch:#fbbf24"></button>
+                      <button class="accent-swatch" type="button" data-accent="#fb7185" aria-label="Rose" title="Rose" style="--swatch:#fb7185"></button>
+                      <button class="accent-swatch" type="button" data-accent="#a78bfa" aria-label="Violet" title="Violet" style="--swatch:#a78bfa"></button>
+                      <label class="custom-accent" title="Pilih warna aksen bebas">
+                        <span class="sr-only">Warna aksen bebas</span>
+                        <input id="custom-accent" type="color" value="#8b9cff" aria-label="Pilih warna aksen bebas">
+                      </label>
+                    </div>
+                  </div>
+                </section>
+              </div>
+              <button class="icon-button" id="export-button" type="button" aria-label="Export catatan" title="Export catatan">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0 4-4m-4 4-4-4"/><path d="M5 16v4h14v-4"/></svg>
+              </button>
+              <button class="icon-button" id="import-button" type="button" aria-label="Import catatan" title="Import catatan">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V3m0 0 4 4m-4-4L8 7"/><path d="M5 16v4h14v-4"/></svg>
+              </button>
+              <a class="source-link" href="https://github.com/Dovefee/starred-repos" target="_blank" rel="noreferrer" aria-label="Lihat source di GitHub" title="Lihat source di GitHub">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 5h6v6"/><path d="m19 5-9 9"/><path d="M18 13v5a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg>
+              </a>
               <input id="import-file" type="file" accept="application/json,.json" hidden>
             </div>
           </div>
@@ -41,8 +97,9 @@
               <label class="select-wrap">
                 <span class="sr-only">Urutkan repositori</span>
                 <select id="sort-select" aria-label="Urutkan repositori">
-                  <option value="recent">Terbaru</option>
+                  <option value="recent">Terbaru di-star</option>
                   <option value="az">Nama A–Z</option>
+                  <option value="stars">Star terbanyak</option>
                 </select>
               </label>
             </div>
@@ -50,7 +107,10 @@
               <button id="grid-view" class="view-button is-active" type="button" aria-label="Tampilan grid" aria-pressed="true" title="Grid view">▦</button>
               <button id="list-view" class="view-button" type="button" aria-label="Tampilan list" aria-pressed="false" title="List view">☰</button>
             </div>
-            <button id="pinned-toggle" class="chip pinned-filter" type="button" aria-pressed="false"><span aria-hidden="true">★</span> Favorit</button>
+            <button id="pinned-toggle" class="chip pinned-filter" type="button" aria-pressed="false">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4.75A1.75 1.75 0 0 1 7.75 3h8.5A1.75 1.75 0 0 1 18 4.75V21l-6-4-6 4V4.75Z"/></svg>
+              Favorit
+            </button>
           </div>
           <div class="category-row">
             <div id="category-chips" class="chips" role="group" aria-label="Filter kategori">

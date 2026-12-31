@@ -1,7 +1,7 @@
 {
   "metadata": {
     "total_repositories": 300,
-    "last_updated": "2026-12-31T18:39:34.355806Z"
+    "last_updated": "2026-12-31T19:20:38.139342Z"
   },
   "repositories": [
     {
@@ -10,7 +10,8 @@
       "description": "Mini OS Mobile — native Rust mobile OS, pure-Rust DockDroid Android runtime, and device/SoC porting definitions",
       "language": "Rust",
       "category": "Dev Tool, Library & Desain",
-      "starred_at": "2026-12-31T18:25:49Z"
+      "starred_at": "2026-12-31T18:25:49Z",
+      "stars": 26
     },
     {
       "full_name": "MorpheApp/morphe-patcher",
@@ -18,7 +19,8 @@
       "description": "Patcher for Morphe",
       "language": "Kotlin",
       "category": "Android Root & Mod",
-      "starred_at": "2026-12-31T10:16:31Z"
+      "starred_at": "2026-12-31T10:16:31Z",
+      "stars": 310
     },
     {
       "full_name": "MorpheApp/morphe-desktop",
@@ -26,7 +28,8 @@
       "description": "Morphe desktop patching tool",
       "language": "Kotlin",
       "category": "Android Root & Mod",
-      "starred_at": "2026-12-31T10:16:23Z"
+      "starred_at": "2026-12-31T10:16:23Z",
+      "stars": 988
     },
     {
       "full_name": "MorpheApp/morphe-manager",
@@ -34,7 +37,8 @@
       "description": "Morphe app patcher for Android",
       "language": "Kotlin",
       "category": "Android Root & Mod",
-      "starred_at": "2026-12-31T10:16:15Z"
+      "starred_at": "2026-12-31T10:16:15Z",
+      "stars": 12293
     },
     {
       "full_name": "MorpheApp/morphe-patches",
@@ -42,7 +46,8 @@
       "description": "Morphe Patches",
       "language": "Java",
       "category": "Android Root & Mod",
-      "starred_at": "2026-12-31T10:16:07Z"
+      "starred_at": "2026-12-31T10:16:07Z",
+      "stars": 6003
     },
     {
       "full_name": "MorpheApp/morphe-microg",
@@ -50,7 +55,8 @@
       "description": "GmsCore fork for Morphe patched apps",
       "language": "Java",
       "category": "Android Root & Mod",
-      "starred_at": "2026-12-31T10:15:59Z"
+      "starred_at": "2026-12-31T10:15:59Z",
+      "stars": 7792
     },
     {
       "full_name": "BxiiDN/iDroMac",
@@ -58,7 +64,8 @@
       "description": "",
       "language": "Rust",
       "category": "Lainnya",
-      "starred_at": "2026-12-31T09:29:54Z"
+      "starred_at": "2026-12-31T09:29:54Z",
+      "stars": 4
     },
     {
       "full_name": "HeyPuter/everything",
@@ -66,7 +73,8 @@
       "description": "We're rebuilding and open-sourcing the world’s software from scratch.",
       "language": "JavaScript",
       "category": "Lainnya",
-      "starred_at": "2026-12-31T07:43:46Z"
+      "starred_at": "2026-12-31T07:43:46Z",
+      "stars": 19213
     },
     {
       "full_name": "s-kris/transfuse",
@@ -74,7 +82,8 @@
       "description": "A 1.9 MB API client for Mac, Windows and Linux. Imports Postman and Bruno collections. No account. Written in Blood.",
       "language": "Python",
       "category": "Aplikasi & Utilitas",
-      "starred_at": "2026-12-31T07:01:21Z"
+      "starred_at": "2026-12-31T07:01:21Z",
+      "stars": 709
     },
     {
       "full_name": "togg53192-cmd/jailbreaks",
@@ -82,7 +91,8 @@
       "description": "LIST OF ALL MY JAILBREAKS",
       "language": "",
       "category": "Lainnya",
-      "starred_at": "2026-12-31T05:53:34Z"
+      "starred_at": "2026-12-31T05:53:34Z",
+      "stars": 33603
     },
     {
       "full_name": "blader/humanizer",
@@ -90,7 +100,8 @@
       "description": "Agent skill that removes signs of AI-generated writing from text",
       "language": "",
       "category": "Riset & Akademik",
-      "starred_at": "2026-12-31T05:53:05Z"
+      "starred_at": "2026-12-31T05:53:05Z",
+      "stars": 86280
     },
     {
       "full_name": "mattpocock/skills",
@@ -98,7 +109,8 @@
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "language": "Shell",
       "category": "Lainnya",
-      "starred_at": "2026-12-31T05:52:46Z"
+      "starred_at": "2026-12-31T05:52:46Z",
+      "stars": 363447
     },
     {
       "full_name": "Alishahryar1/free-claude-code",
@@ -106,7 +118,8 @@
       "description": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
       "language": "Python",
       "category": "Dev Tool, Library & Desain",
-      "starred_at": "2026-12-31T05:50:28Z"
+      "starred_at": "2026-12-31T05:50:28Z",
+      "stars": 83083
     },
     {
       "full_name": "anomalyco/switchblade",
@@ -114,7 +127,8 @@
       "description": "A native keyboard launcher for macOS, Windows, and Linux, written in Blood.",
       "language": "C",
       "category": "Aplikasi & Utilitas",
-      "starred_at": "2026-12-31T05:46:13Z"
+      "starred_at": "2026-12-31T05:46:13Z",
+      "stars": 1089
     },
     {
       "full_name": "hajir-dev/voicerust",
@@ -122,7 +136,8 @@
       "description": "",
       "language": "Rust",
       "category": "Lainnya",
-      "starred_at": "2026-12-31T05:46:10Z"
+      "starred_at": "2026-12-31T05:46:10Z",
+      "stars": 13
     },
     {
       "full_name": "mosyahi/mydevice",
@@ -130,7 +145,8 @@
       "description": "Lightweight open-source Windows desktop suite for real-time system monitoring, safe storage cleaning, and local security auditing — built with Rust & Tauri v2",
       "language": "TypeScript",
       "category": "Aplikasi & Utilitas",
-      "starred_at": "2026-12-31T05:43:31Z"
+      "starred_at": "2026-12-31T05:43:31Z",
+      "stars": 139
     },
     {
       "full_name": "guillaumemeyer/watermarks-remover",
@@ -138,7 +154,8 @@
       "description": "A privacy-first app that strips AI watermarks from content you own.",
       "language": "Python",
       "category": "Aplikasi & Utilitas",
-      "starred_at": "2026-12-31T05:21:13Z"
+      "starred_at": "2026-12-31T05:21:13Z",
+      "stars": 31570
     },
     {
       "full_name": "hardikpandya/stop-slop",
@@ -146,7 +163,8 @@
       "description": "A skill file for removing AI tells from prose",
       "language": "",
       "category": "Lainnya",
-      "starred_at": "2026-12-31T05:20:42Z"
+      "starred_at": "2026-12-31T05:20:42Z",
+      "stars": 19916
     },
     {
       "full_name": "HKUSTDial/Supervisor-Skills",
@@ -154,7 +172,8 @@
       "description": "将博导十年科研经验炼化为可直接调用的 AI 技能。从 Idea 构思到论文投稿，你的 AI 科研副导师。",
       "language": "Python",
       "category": "Lainnya",
-      "starred_at": "2026-12-31T04:14:17Z"
+      "starred_at": "2026-12-31T04:14:17Z",
+      "stars": 15774
     },
     {
       "full_name": "obra/superpowers",
@@ -162,7 +181,8 @@
       "description": "An agentic skills framework & software development methodology that works.",
       "language": "Shell",
       "category": "AI, Agent & Skill",
-      "starred_at": "2026-12-31T03:42:05Z"
+      "starred_at": "2026-12-31T03:42:05Z",
+      "stars": 346533
     },
     {
       "full_name": "zen-browser/desktop",
@@ -170,7 +190,8 @@
       "description": "Welcome to a calmer internet",
       "language": "C++",
       "category": "Aplikasi & Utilitas",
-      "starred_at": "2026-12-31T03:38:38Z"
+      "starred_at": "2026-12-31T03:38:38Z",
+      "stars": 46688
     },
     {
       "full_name": "ardia-browser/ardia",
@@ -178,7 +199,8 @@
       "description": "Free, open-source Chromium browser with a vertical sidebar, uBlock Origin, and a CLI for your own agents. Mac, Windows, Linux, iOS & Android.",
       "language": "Rust",
       "category": "Dev Tool, Library & Desain",
-      "starred_at": "2026-12-31T03:34:38Z"
+      "starred_at": "2026-12-31T03:34:38Z",
+      "stars": 6424
     },
     {
       "full_name": "crabrowser/cra",
@@ -186,7 +208,8 @@
       "description": "The open-source Arc replacement for macOS, and Arc Search's on iPhone (App Store). Spaces, pinned tabs, split view, Little Windows and Arc's shortcuts on Chromium, with your Arc sidebar imported in one go.",
       "language": "Swift",
       "category": "Aplikasi & Utilitas",
-      "starred_at": "2026-12-31T03:33:25Z"
+      "starred_at": "2026-12-31T03:33:25Z",
+      "stars": 2125
     },
     {
       "full_name": "BetonBertulang/Template-Tesis-Magister",
@@ -194,7 +217,8 @@
       "description": "",
       "language": "TeX",
       "category": "Lainnya",
-      "starred_at": "2026-12-31T03:10:41Z"
+      "starred_at": "2026-12-31T03:10:41Z",
+      "stars": 52
     },
     {
       "full_name": "fuzionix/muse-os",
@@ -202,7 +226,8 @@
       "description": "A desktop-style Muse Space with files, terminal, editor, previews, and live system status.",
       "language": "",
       "category": "AI, Agent & Skill",
-      "starred_at": "2026-12-31T02:45:30Z"
+      "starred_at": "2026-12-31T02:45:30Z",
+      "stars": 460
     },
     {
       "full_name": "WindySha/WinDroid",
@@ -210,7 +235,8 @@
       "description": "Run unmodified Windows 10 Mobile (ARM64) natively on Android, inside an ordinary app. No root, no virtual machine.",
       "language": "C++",
       "category": "Aplikasi & Utilitas",
-      "starred_at": "2026-12-31T02:40:37Z"
+      "starred_at": "2026-12-31T02:40:37Z",
+      "stars": 1263
     },
     {
       "full_name": "anthropics/skills",
@@ -218,7 +244,8 @@
       "description": "Public repository for Agent Skills",
       "language": "Python",
       "category": "AI, Agent & Skill",
-      "starred_at": "2026-12-30T23:48:24Z"
+      "starred_at": "2026-12-30T23:48:24Z",
+      "stars": 214013
     },
     {
       "full_name": "K-Dense-AI/scientific-agent-skills",
@@ -226,7 +253,8 @@
       "description": "Turn any AI agent into an AI Scientist. The #1 Agent Skills library for science, used by 250,000+ scientists worldwide. 177 ready-to-use validated skills plus 100+ scientific databases covering biology, chemistry, medicine, and drug discovery. Compatible with Cursor, Claude Code, Codex, Pi, Antigravity, and the open Agent Skills standard.",
       "language": "Python",
       "category": "AI, Agent & Skill",
-      "starred_at": "2026-12-30T23:10:48Z"
+      "starred_at": "2026-12-30T23:10:48Z",
+      "stars": 62302
     },
     {
       "full_name": "KodekaTeam/superior-skills",
@@ -234,7 +262,8 @@
       "description": "Build smarter. Work superior. An opinionated rule set for AI coding agents to create original interfaces, compelling content, and production-ready code.",
       "language": "PowerShell",
       "category": "AI, Agent & Skill",
-      "starred_at": "2026-12-30T12:26:59Z"
+      "starred_at": "2026-12-30T12:26:59Z",
+      "stars": 128
     },
     {
       "full_name": "dypras666/SigerOS",
@@ -242,7 +271,8 @@
       "description": "Alpha, not for production. A small desktop operating system for ARM64 computers, written in Rust on the Armbian kernel.",
       "language": "Rust",
       "category": "Lainnya",
-      "starred_at": "2026-12-30T12:22:01Z"
+      "starred_at": "2026-12-30T12:22:01Z",
+      "stars": 2
     },
     {
       "full_name": "Larcel09/larcclipper-pro",
@@ -250,7 +280,8 @@
       "description": "AI-powered desktop video clipper that turns long videos into vertical shorts with smart reframing, animated captions, and GPU rendering.",
       "language": "Python",
       "category": "Lainnya",
-      "starred_at": "2026-12-30T12:16:50Z"
+      "starred_at": "2026-12-30T12:16:50Z",
+      "stars": 50
     },
     {
       "full_name": "Rover1218/PixelPerch",
@@ -258,7 +289,8 @@
       "description": "A Dynamic Island and a glass dock (taskbar replacement) for Windows 11 and Windows 10, on x64 and ARM64: music, calendar, file shelf, clipboard and more. One small file, written in Rust.",
       "language": "Rust",
       "category": "Ricing & Desktop UI",
-      "starred_at": "2026-12-30T08:28:20Z"
+      "starred_at": "2026-12-30T08:28:20Z",
+      "stars": 3239
     },
     {
       "full_name": "oentoro/autoclipper",
@@ -266,7 +298,8 @@
       "description": "",
       "language": "TypeScript",
       "category": "Lainnya",
-      "starred_at": "2026-12-30T04:50:18Z"
+      "starred_at": "2026-12-30T04:50:18Z",
+      "stars": 58
     },
     {
       "full_name": "dipqi/warganetizer",
@@ -274,7 +307,8 @@
       "description": "Skill AI untuk menulis ulang teks jadi bahasa warganet Indonesia di Threads, X, Facebook Groups, dan komentar TikTok. Turunan humanizer-indonesia. Untuk Claude, juga ChatGPT, Gemini, dan AI lain.",
       "language": "Python",
       "category": "Riset & Akademik",
-      "starred_at": "2026-12-30T04:50:05Z"
+      "starred_at": "2026-12-30T04:50:05Z",
+      "stars": 71
     },
     {
       "full_name": "yodeput/mused",
@@ -282,7 +316,8 @@
       "description": "Unofficial muse ACP & MCP Server for personal Muse (muse.ai) cloud agents",
       "language": "Rust",
       "category": "AI, Agent & Skill",
-      "starred_at": "2026-12-30T04:49:46Z"
+      "starred_at": "2026-12-30T04:49:46Z",
+      "stars": 34
     },
     {
       "full_name": "lbjlaq/Antigravity-Manager",
@@ -290,7 +325,8 @@
       "description": "Professional Antigravity Account Manager & Switcher. One-click seamless account switching for Antigravity Tools. Built with Tauri v2 + React (Rust).专业的 Antigravity 账号管理与切换工具。为 Antigravity 提供一键无缝账号切换功能。",
       "language": "Rust",
       "category": "Aplikasi & Utilitas",
-      "starred_at": "2026-12-30T04:48:30Z"
+      "starred_at": "2026-12-30T04:48:30Z",
+      "stars": 35969
     },
     {
       "full_name": "masadjie/djie-shell",
@@ -298,7 +334,8 @@
       "description": "SSH client native untuk macOS & Windows",
       "language": "Rust",
       "category": "Jaringan, Server & Keamanan",
-      "starred_at": "2026-12-30T04:48:10Z"
+      "starred_at": "2026-12-30T04:48:10Z",
+      "stars": 77
     },
     {
       "full_name": "zenhosta/9drive",
@@ -306,7 +343,8 @@
       "description": "9Drive is a storage gateway web app for connecting multiple Google Drive accounts into one virtual storage dashboard. Users can connect Google Drive accounts, track quota, upload files, organize files with virtual folders, preview files, and let the backend route uploads to the Drive account with enough free space.",
       "language": "TypeScript",
       "category": "Jaringan, Server & Keamanan",
-      "starred_at": "2026-12-30T04:47:51Z"
+      "starred_at": "2026-12-30T04:47:51Z",
+      "stars": 3350
     },
     {
       "full_name": "OpenHands/OpenHands",
@@ -314,7 +352,8 @@
       "description": "🙌 OpenHands: AI-Driven Development",
       "language": "TypeScript",
       "category": "AI, Agent & Skill",
-      "starred_at": "2026-12-30T04:46:53Z"
+      "starred_at": "2026-12-30T04:46:53Z",
+      "stars": 96784
     },
     {
       "full_name": "pdfarranger/pdfarranger",
@@ -322,7 +361,8 @@
       "description": "Small python-gtk application, which helps the user to merge or split PDF documents and rotate, crop and rearrange their pages using an interactive and intuitive graphical interface.",
       "language": "Python",
       "category": "Aplikasi & Utilitas",
-      "starred_at": "2026-12-30T04:46:13Z"
+      "starred_at": "2026-12-30T04:46:13Z",
+      "stars": 6193
     },
     {
       "full_name": "bitwarden/clients",
@@ -330,7 +370,8 @@
       "description": "Bitwarden client apps (web, browser extension, desktop, and cli).",
       "language": "TypeScript",
       "category": "Dev Tool, Library & Desain",
-      "starred_at": "2026-12-30T04:44:36Z"
+      "starred_at": "2026-12-30T04:44:36Z",
+      "stars": 14585
     },
     {
       "full_name": "ONLYOFFICE/DesktopEditors",
@@ -338,7 +379,8 @@
       "description": "Open-source office suite pack that comprises all the tools you need to work with documents, spreadsheets, presentations, PDFs, and PDF forms on Windows, Linux, and macOS",
       "language": "",
       "category": "Aplikasi & Utilitas",
-      "starred_at": "2026-12-30T04:44:21Z"
+      "starred_at": "2026-12-30T04:44:21Z",
+      "stars": 6105
     },
     {
       "full_name": "Arcie94/PodClip-Releases",
@@ -346,7 +388,8 @@
       "description": "",
       "language": "",
       "category": "Lainnya",
-      "starred_at": "2026-12-30T04:43:27Z"
+      "starred_at": "2026-12-30T04:43:27Z",
+      "stars": 11
     },
     {
       "full_name": "Comfy-Org/ComfyUI",
@@ -354,7 +397,8 @@
       "description": "The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface. The fastest local inference engine in the world.",
       "language": "Python",
       "category": "Lainnya",
-      "starred_at": "2026-12-30T04:39:13Z"
+      "starred_at": "2026-12-30T04:39:13Z",
+      "stars": 154120
     },
     {
       "full_name": "resemble-ai/chatterbox",
@@ -362,7 +406,8 @@
       "description": "SoTA open-source TTS",
       "language": "Python",
       "category": "Lainnya",
-      "starred_at": "2026-12-30T04:38:33Z"
+      "starred_at": "2026-12-30T04:38:33Z",
+      "stars": 29452
     },
     {
       "full_name": "Anjok07/ultimatevocalremovergui",
@@ -370,7 +415,8 @@
       "description": " GUI for a Vocal Remover that uses Deep Neural Networks.",
       "language": "Python",
       "category": "Media, Audio & Streaming",
-      "starred_at": "2026-12-30T04:38:14Z"
+      "starred_at": "2026-12-30T04:38:14Z",
+      "stars": 28452
     },
     {
       "full_name": "chidiwilliams/buzz",
@@ -378,7 +424,8 @@
       "description": "Buzz transcribes and translates audio offline on your personal computer. Powered by OpenAI's Whisper.",
       "language": "Python",
       "category": "Media, Audio & Streaming",
-      "starred_at": "2026-12-30T04:37:55Z"
+      "starred_at": "2026-12-30T04:37:55Z",
+      "stars": 23753
     },
     {
       "full_name": "janhq/jan",
@@ -386,7 +433,8 @@
       "description": "Jan is an open source alternative to ChatGPT that runs 100% offline on your computer.",
       "language": "Rust",
       "category": "AI, Agent & Skill",
-      "starred_at": "2026-12-30T04:37:25Z"
+      "starred_at": "2026-12-30T04:37:25Z",
+      "stars": 46993
     },
     {
       "full_name": "umarsandifajar/rapihin",
@@ -394,7 +442,8 @@
       "description": "Rapihin folder berantakan sekali klik: pilah file per jenis & tanggal, ikut subfolder, deteksi duplikat, drag & drop, Preview & Undo. Windows app, UI soft dark, ID/EN",
       "language": "Python",
       "category": "Aplikasi & Utilitas",
-      "starred_at": "2026-12-30T04:12:37Z"
+      "starred_at": "2026-12-30T04:12:37Z",
+      "stars": 29
     },
     {
       "full_name": "minhdevtry/agy-byom",
@@ -402,7 +451,8 @@
       "description": "Independent open-source plugin for Google Antigravity backed by a local gateway: bring your own API keys, ChatGPT/Kiro subscriptions, or local runtimes into the model picker, Orchestrator/Executor, and /swarm. One-command install, no app patching.",
       "language": "Go",
       "category": "AI, Agent & Skill",
-      "starred_at": "2026-12-30T04:02:35Z"
+      "starred_at": "2026-12-30T04:02:35Z",
+      "stars": 487
     },
     {
       "full_name": "tatv-dev/MoonAGY",
@@ -410,7 +460,8 @@
       "description": "",
       "language": "Go",
       "category": "Lainnya",
-      "starred_at": "2026-12-30T04:02:18Z"
+      "starred_at": "2026-12-30T04:02:18Z",
+      "stars": 38
     },
     {
       "full_name": "XayahSuSuSu/Android-DataBackup",
@@ -418,7 +469,8 @@
       "description": "DataBackup for Android 7.0+",
       "language": "Kotlin",
       "category": "Lainnya",
-      "starred_at": "2026-12-29T23:48:48Z"
+      "starred_at": "2026-12-29T23:48:48Z",
+      "stars": 7755
     },
     {
       "full_name": "NeoApplications/Neo-Backup",
@@ -426,7 +478,8 @@
       "description": "backup manager for android",
       "language": "Kotlin",
       "category": "Aplikasi & Utilitas",
-      "starred_at": "2026-12-29T23:48:46Z"
+      "starred_at": "2026-12-29T23:48:46Z",
+      "stars": 4011
     },
     {
       "full_name": "github/copilot-cli",
@@ -434,7 +487,8 @@
       "description": "GitHub Copilot CLI brings the power of Copilot coding agent directly to your terminal. ",
       "language": "Python",
       "category": "AI, Agent & Skill",
-      "starred_at": "2026-12-29T22:39:08Z"
+      "starred_at": "2026-12-29T22:39:08Z",
+      "stars": 11622
     },
     {
       "full_name": "rokartur/rscode",
@@ -442,7 +496,8 @@
       "description": "Visual Studio Code, rebuilt in Rust",
       "language": "Rust",
       "category": "Dev Tool, Library & Desain",
-      "starred_at": "2026-12-29T22:37:35Z"
+      "starred_at": "2026-12-29T22:37:35Z",
+      "stars": 17275
     },
     {
       "full_name": "Kurohiko-id/Kurodock",
@@ -450,7 +505,8 @@
       "description": "Kuro Dock: OBS plugin with scene organizer, search, notes, toolbar and emergency button",
       "language": "C++",
       "category": "Media, Audio & Streaming",
-      "starred_at": "2026-12-29T21:46:38Z"
+      "starred_at": "2026-12-29T21:46:38Z",
+      "stars": 4
     },
     {
       "full_name": "Kurohiko-id/Waku-Discord-Co-op-Webcam-Isolator-Overlay",
@@ -458,7 +514,8 @@
       "description": "Waku : Discord Co-op Webcam Isolator Overlay",
       "language": "JavaScript",
       "category": "Aplikasi & Utilitas",
-      "starred_at": "2026-12-29T21:46:18Z"
+      "starred_at": "2026-12-29T21:46:18Z",
+      "stars": 13
     },
     {
       "full_name": "zhinea/tinydroid",
@@ -466,7 +523,8 @@
       "description": "An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser.",
       "language": "Rust",
       "category": "Android Root & Mod",
-      "starred_at": "2026-12-29T09:31:32Z"
+      "starred_at": "2026-12-29T09:31:32Z",
+      "stars": 4299
     },
     {
       "full_name": "cameleonnbss/dolphy-enhanced",
@@ -474,7 +532,8 @@
       "description": "Dolphy Enhanced — Android multi-tool for wireless protocol research, NFC/RFID and hardware emulation. 15 languages, card database, streaming wordlists, AI module generator.",
       "language": "Kotlin",
       "category": "Media, Audio & Streaming",
-      "starred_at": "2026-12-29T08:14:58Z"
+      "starred_at": "2026-12-29T08:14:58Z",
+      "stars": 640
     },
     {
       "full_name": "monid-ai/monid",
@@ -482,7 +541,8 @@
       "description": "Monid - OpenRouter for agent tools. Join our community at https://discord.gg/rQzztcgJV8",
       "language": "TypeScript",
       "category": "AI, Agent & Skill",
-      "starred_at": "2026-12-29T06:50:09Z"
+      "starred_at": "2026-12-29T06:50:09Z",
+      "stars": 5657
     },
     {
       "full_name": "ilryz/rfquickshare",
@@ -490,7 +550,8 @@
       "description": "Experimental Quick Share community add-on for RustyFiles on Windows 11 x64",
       "language": "Rust",
       "category": "Aplikasi & Utilitas",
-      "starred_at": "2026-12-29T06:09:30Z"
+      "starred_at": "2026-12-29T06:09:30Z",
+      "stars": 7
     },
     {
       "full_name": "thumanggors/cancut",
@@ -498,7 +559,8 @@
       "description": "Editor video open source untuk Windows dan Android, tanpa watermark | Free video editor in Rust",
       "language": "Rust",
       "category": "Media, Audio & Streaming",
-      "starred_at": "2026-12-29T01:38:23Z"
+      "starred_at": "2026-12-29T01:38:23Z",
+      "stars": 635
     },
     {
       "full_name": "etherka01/platine",
@@ -506,7 +568,8 @@
       "description": "Burn CDs, fill old iPods, copy MP3s and record cassettes, straight from your playlists.",
       "language": "",
       "category": "Media, Audio & Streaming",
-      "starred_at": "2026-12-29T01:09:53Z"
+      "starred_at": "2026-12-29T01:09:53Z",
+      "stars": 66
     },
     {
       "full_name": "end-4/dots-hyprland",
@@ -514,7 +577,8 @@
       "description": "Usability-first dotfiles",
       "language": "QML",
       "category": "Ricing & Desktop UI",
-      "starred_at": "2026-12-29T00:33:01Z"
+      "starred_at": "2026-12-29T00:33:01Z",
+      "stars": 16978
     },
     {
       "full_name": "EL4CTEO/fast-anything",
@@ -522,7 +586,8 @@
       "description": "Find what's slow, test a fix in a private copy and prove the time saved, with the diff and the memory cost. CLI, MCP server and plugin for coding agents.",
       "language": "Rust",
       "category": "AI, Agent & Skill",
-      "starred_at": "2026-12-28T15:37:34Z"
+      "starred_at": "2026-12-28T15:37:34Z",
+      "stars": 8755
     },
     {
       "full_name": "Sujalx77/Rustyrar",
@@ -530,7 +595,8 @@
       "description": "Fast, memory-safe, multi-threaded desktop archive manager built in Rust and Tauri v2",
       "language": "Rust",
       "category": "Aplikasi & Utilitas",
-      "starred_at": "2026-12-28T15:36:33Z"
+      "starred_at": "2026-12-28T15:36:33Z",
+      "stars": 1272
     },
     {
       "full_name": "crmne/zapfast",
@@ -538,7 +604,8 @@
       "description": "ZapFast: a fast, native WhatsApp client in Rust and egui",
       "language": "Rust",
       "category": "Aplikasi & Utilitas",
-      "starred_at": "2026-12-28T15:36:30Z"
+      "starred_at": "2026-12-28T15:36:30Z",
+      "stars": 7001
     },
     {
       "full_name": "erkamyaman/rust-anything",
@@ -546,7 +613,8 @@
       "description": "Rewrite your app in Rust, piece by piece, checked against the original at every step. Claude Code plugin and skill that also works in Codex and Cursor. Ports TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift.",
       "language": "Rust",
       "category": "Dev Tool, Library & Desain",
-      "starred_at": "2026-12-28T15:36:28Z"
+      "starred_at": "2026-12-28T15:36:28Z",
+      "stars": 18991
     },
     {
       "full_name": "VRonGitHub/RustCord",
@@ -554,7 +622,8 @@
       "description": "Lightweight native Discord client for Windows, Linux and macOS, written in Rust. No Electron, no browser engine.",
       "language": "Rust",
       "category": "Aplikasi & Utilitas",
-      "starred_at": "2026-12-28T15:16:04Z"
+      "starred_at": "2026-12-28T15:16:04Z",
+      "stars": 1580
     },
     {
       "full_name": "rustyardorg/rustyard",
@@ -562,7 +631,8 @@
       "description": "Free, open-source app store and package manager for Rust apps. Includes an MCP server for AI agents, a REST API and an open registry.",
       "language": "Rust",
       "category": "AI, Agent & Skill",
-      "starred_at": "2026-12-28T15:13:47Z"
+      "starred_at": "2026-12-28T15:13:47Z",
+      "stars": 2151
     },
     {
       "full_name": "danieldaeschle/rusty-teams",
@@ -570,7 +640,8 @@
       "description": "A fast, native Microsoft Teams chat client.",
       "language": "Rust",
       "category": "Aplikasi & Utilitas",
-      "starred_at": "2026-12-28T15:13:41Z"
+      "starred_at": "2026-12-28T15:13:41Z",
+      "stars": 4198
     },
     {
       "full_name": "nimbra-mail/desktop",
@@ -578,7 +649,8 @@
       "description": "A calm, fast email client for macOS, Windows and Linux. Native, keyboard-first and private by default. Works with Gmail, Microsoft, IMAP and JMAP. Built in Rust.",
       "language": "Rust",
       "category": "Aplikasi & Utilitas",
-      "starred_at": "2026-12-28T15:13:37Z"
+      "starred_at": "2026-12-28T15:13:37Z",
+      "stars": 1745
     },
     {
       "full_name": "beautifulrem/tdl-next",
@@ -586,7 +658,8 @@
       "description": "A fast, resumable Telegram downloader, uploader and exporter, written in Rust. Command-line tool and full-screen TUI.",
       "language": "Rust",
       "category": "Media, Audio & Streaming",
-      "starred_at": "2026-12-28T15:02:05Z"
+      "starred_at": "2026-12-28T15:02:05Z",
+      "stars": 3120
     },
     {
       "full_name": "daboynb/developer-verifier-placeholder",
@@ -594,7 +667,8 @@
       "description": "Empty APK placeholder for Android Developer Verifier (bypass install restrictions)",
       "language": "Shell",
       "category": "Android Root & Mod",
-      "starred_at": "2026-12-28T14:06:44Z"
+      "starred_at": "2026-12-28T14:06:44Z",
+      "stars": 838
     },
     {
       "full_name": "erikz86/telegram-drive",
@@ -602,7 +676,8 @@
       "description": "",
       "language": "JavaScript",
       "category": "Aplikasi & Utilitas",
-      "starred_at": "2026-12-28T07:02:55Z"
+      "starred_at": "2026-12-28T07:02:55Z",
+      "stars": 2
     },
     {
       "full_name": "aliumutidiz/frame-rust",
@@ -610,7 +685,8 @@
       "description": "Lightweight Windows 10/11 live wallpaper engine in Rust — supports Wallpaper Engine scenes, Live2D (Cubism 3/4/5), video, web & apps with low RAM/GPU usage.",
       "language": "Rust",
       "category": "Ricing & Desktop UI",
-      "starred_at": "2026-12-28T07:00:17Z"
+      "starred_at": "2026-12-28T07:00:17Z",
+      "stars": 2869
     },
     {
       "full_name": "qoisyahm/wallpaper-studio",
@@ -618,7 +694,8 @@
       "description": "A light live wallpaper app for Windows 11, written in Rust",
       "language": "Rust",
       "category": "Ricing & Desktop UI",
-      "starred_at": "2026-12-28T06:58:25Z"
+      "starred_at": "2026-12-28T06:58:25Z",
+      "stars": 6
     },
     {
       "full_name": "rlaope/oh-my-hermes",
@@ -626,7 +703,8 @@
       "description": "⚚ The coding agent, memory and desktop built for hermes",
       "language": "Python",
       "category": "AI, Agent & Skill",
-      "starred_at": "2026-12-28T06:47:24Z"
+      "starred_at": "2026-12-28T06:47:24Z",
+      "stars": 6983
     },
     {
       "full_name": "obsidianmd/obsidian-skills",
@@ -634,7 +712,8 @@
       "description": "Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.",
       "language": "Shell",
       "category": "AI, Agent & Skill",
-      "starred_at": "2026-12-28T06:19:05Z"
+      "starred_at": "2026-12-28T06:19:05Z",
+      "stars": 60355
     },
     {
       "full_name": "obsidianmd/obsidian-releases",
@@ -642,7 +721,8 @@
       "description": "Community plugins list, theme list, and releases of Obsidian.",
       "language": "",
       "category": "Aplikasi & Utilitas",
-      "starred_at": "2026-12-28T06:18:55Z"
+      "starred_at": "2026-12-28T06:18:55Z",
+      "stars": 24487
     },
     {
       "full_name": "toeverything/AFFiNE",
@@ -650,7 +730,8 @@
       "description": "There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use. ",
       "language": "TypeScript",
       "category": "Dev Tool, Library & Desain",
-      "starred_at": "2026-12-28T06:17:58Z"
+      "starred_at": "2026-12-28T06:17:58Z",
+      "stars": 83506
     },
     {
       "full_name": "Compass-Browser/Compass",
@@ -658,7 +739,8 @@
       "description": "An open-source Arc alternative built on Chromium",
       "language": "C++",
       "category": "Aplikasi & Utilitas",
-      "starred_at": "2026-12-28T03:53:08Z"
+      "starred_at": "2026-12-28T03:53:08Z",
+      "stars": 54
     },
     {
       "full_name": "storytold/craft-launcher",
@@ -666,7 +748,8 @@
       "description": "The Craft App Launcher",
       "language": "Rust",
       "category": "Aplikasi & Utilitas",
-      "starred_at": "2026-12-28T01:40:40Z"
+      "starred_at": "2026-12-28T01:40:40Z",
+      "stars": 6672
     },
     {
       "full_name": "storytold/artcraft",
@@ -674,7 +757,8 @@
       "description": "ArtCraft is an intentional crafting engine for artists, designers, and filmmakers",
       "language": "Rust",
       "category": "Dev Tool, Library & Desain",
-      "starred_at": "2026-12-28T01:40:08Z"
+      "starred_at": "2026-12-28T01:40:08Z",
+      "stars": 44715
     },
     {
       "full_name": "bayurifkialghifari/cameratranslate",
@@ -682,7 +766,8 @@
       "description": "Offline-first Android live camera & screen translator with in-place currency/unit conversion, vertical manga mode, and anti-flicker AR inpainting.",
       "language": "Kotlin",
       "category": "Aplikasi & Utilitas",
-      "starred_at": "2026-12-28T00:47:18Z"
+      "starred_at": "2026-12-28T00:47:18Z",
+      "stars": 23
     },
     {
       "full_name": "hafidznoor/idn-finlogos",
@@ -690,7 +775,8 @@
       "description": "Indonesian financial logos for banks, e-wallets, payment networks, and more. Optimized SVGs for web and mobile, with ESM imports and CDN access.",
       "language": "JavaScript",
       "category": "Dev Tool, Library & Desain",
-      "starred_at": "2026-12-27T10:28:29Z"
+      "starred_at": "2026-12-27T10:28:29Z",
+      "stars": 175
     },
     {
       "full_name": "jeganxthan/Ferron",
@@ -698,7 +784,8 @@
       "description": "A modern Rust-powered Linux desktop environment focused on performance, simplicity and native Wayland integration.",
       "language": "Rust",
       "category": "Ricing & Desktop UI",
-      "starred_at": "2026-12-27T07:52:21Z"
+      "starred_at": "2026-12-27T07:52:21Z",
+      "stars": 96
     },
     {
       "full_name": "Lernoff/loff-pill",
@@ -706,7 +793,8 @@
       "description": "LOFF: Dynamic Island and taskbar replacement for Windows 10/11. Windows, music, volume mixer, clipboard history and notifications in one island",
       "language": "",
       "category": "Ricing & Desktop UI",
-      "starred_at": "2026-12-27T04:55:23Z"
+      "starred_at": "2026-12-27T04:55:23Z",
+      "stars": 47
     },
     {
       "full_name": "fursonek/smooth",
@@ -714,7 +802,8 @@
       "description": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
       "language": "Rust",
       "category": "Lainnya",
-      "starred_at": "2026-12-26T22:55:38Z"
+      "starred_at": "2026-12-26T22:55:38Z",
+      "stars": 14135
     },
     {
       "full_name": "PabloSoage/Rustify",
@@ -722,7 +811,8 @@
       "description": "Music player for Android, Windows, Linux, macOS, iOS and the web (self-hosted): your Spotify library with audio backends of your choice, over a native Rust core and one Compose Multiplatform interface",
       "language": "Kotlin",
       "category": "Jaringan, Server & Keamanan",
-      "starred_at": "2026-12-26T13:11:09Z"
+      "starred_at": "2026-12-26T13:11:09Z",
+      "stars": 85
     },
     {
       "full_name": "Alnyz/dynamic-island",
@@ -730,7 +820,8 @@
       "description": "A Dynamic Island for KDE Plasma 6 on Wayland: now playing, volume and notification alerts, and a small panel with calendar, weather, timer and tools.",
       "language": "QML",
       "category": "Ricing & Desktop UI",
-      "starred_at": "2026-12-26T11:46:35Z"
+      "starred_at": "2026-12-26T11:46:35Z",
+      "stars": 28
     },
     {
       "full_name": "fxrnands/kisalora-animation",
@@ -738,7 +829,8 @@
       "description": "Skill Claude untuk membuat short animasi kartun 2.5D berbahasa Indonesia: dari ide, naskah, dan storyboard sampai video siap render, lengkap dengan subtitle dan thumbnail.",
       "language": "JavaScript",
       "category": "AI, Agent & Skill",
-      "starred_at": "2026-12-26T07:48:39Z"
+      "starred_at": "2026-12-26T07:48:39Z",
+      "stars": 202
     },
     {
       "full_name": "rizonesoft/Notepad3",
@@ -746,7 +838,8 @@
       "description": "Notepad like text editor based on the Scintilla source code. Notepad3 based on code from Notepad2 and MiniPath on code from metapath. Download Notepad3:",
       "language": "C++",
       "category": "Dev Tool, Library & Desain",
-      "starred_at": "2026-12-26T06:19:51Z"
+      "starred_at": "2026-12-26T06:19:51Z",
+      "stars": 6898
     },
     {
       "full_name": "Graphify-Labs/graphify",
@@ -754,7 +847,8 @@
       "description": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
       "language": "Python",
       "category": "AI, Agent & Skill",
-      "starred_at": "2026-12-25T11:11:16Z"
+      "starred_at": "2026-12-25T11:11:16Z",
+      "stars": 167510
     },
     {
       "full_name": "alpersamur3/asoft-ios",
@@ -762,7 +856,8 @@
       "description": "ASoftware iOS: Apple's iOS 16 in a window on a Windows PC (QEMU, XNU)",
       "language": "PowerShell",
       "category": "OS, Hackintosh & Emulasi",
-      "starred_at": "2026-12-25T10:48:48Z"
+      "starred_at": "2026-12-25T10:48:48Z",
+      "stars": 212
     },
     {
       "full_name": "triwifarma-commits/sitaka-academic-research-suite",
@@ -770,7 +865,8 @@
       "description": "Zero-hallucination academic research suite for researchers & AI agents. Query 25 scholarly databases, verify DOIs, audit citations, draft papers, and export publication-ready DOCX via MCP & CLI.",
       "language": "Python",
       "category": "Riset & Akademik",
-      "starred_at": "2026-12-25T04:13:05Z"
+      "starred_at": "2026-12-25T04:13:05Z",
+      "stars": 144
     },
     {
       "full_name": "bmad-code-org/BMAD-METHOD",
@@ -778,7 +874,8 @@
       "description": "Breakthrough Method for Agile Ai Driven Development",
       "language": "Python",
       "category": "AI, Agent & Skill",
-      "starred_at": "2026-12-25T04:10:25Z"
+      "starred_at": "2026-12-25T04:10:25Z",
+      "stars": 57585
     },
     {
       "full_name": "Fission-AI/OpenSpec",
@@ -786,7 +883,8 @@
       "description": "Spec-driven development (SDD) for AI coding assistants.",
       "language": "TypeScript",
       "category": "AI, Agent & Skill",
-      "starred_at": "2026-12-25T04:10:10Z"
+      "starred_at": "2026-12-25T04:10:10Z",
+      "stars": 78138
     },
     {
       "full_name": "qarmin/czkawka",
@@ -794,7 +892,8 @@
       "description": "Multi functional app to find duplicates, empty folders, similar images etc.",
       "language": "Rust",
       "category": "Media, Audio & Streaming",
-      "starred_at": "2026-12-25T03:01:20Z"
+      "starred_at": "2026-12-25T03:01:20Z",
+      "stars": 36940
     },
     {
       "full_name": "harbroi/Memories",
@@ -802,7 +901,8 @@
       "description": "Automatically back up and sync photos from DCIM/Camera to Telegram using the Telegram API.",
       "language": "Kotlin",
       "category": "Aplikasi & Utilitas",
-      "starred_at": "2026-12-25T01:37:34Z"
+      "starred_at": "2026-12-25T01:37:34Z",
+      "stars": 9
     },
     {
       "full_name": "BhargavPalan/DisableFlagSecureZygisk",
@@ -810,7 +910,8 @@
       "description": "Standalone Zygisk module that enables screenshots and screen recording in FLAG_SECURE apps and blocks screenshot/recording detection. No LSPosed required. Supports Android 12+ on KernelSU, FinaSU, Magisk and APatch",
       "language": "C++",
       "category": "Android Root & Mod",
-      "starred_at": "2026-12-24T09:02:25Z"
+      "starred_at": "2026-12-24T09:02:25Z",
+      "stars": 7
     },
     {
       "full_name": "anlyetim/pebble-shell",
@@ -818,7 +919,8 @@
       "description": "A top bar, workspaces, a window manager and one theme for all of Windows 11, in a single Windhawk mod.",
       "language": "C++",
       "category": "Ricing & Desktop UI",
-      "starred_at": "2026-12-24T00:48:48Z"
+      "starred_at": "2026-12-24T00:48:48Z",
+      "stars": 47
     },
     {
       "full_name": "aalmamunsikder/hackbook",
@@ -826,7 +928,8 @@
       "description": "Hackbook, the hackintosh tool: checks your PC, builds the OpenCore EFI, makes the macOS installer drive, and finds out why macOS did not start. For Windows, Linux and macOS, with a command line and an MCP server for AI agents.",
       "language": "Rust",
       "category": "AI, Agent & Skill",
-      "starred_at": "2026-12-23T22:25:03Z"
+      "starred_at": "2026-12-23T22:25:03Z",
+      "stars": 82
     },
     {
       "full_name": "firdiannugraha-source/File-manager",
@@ -834,7 +937,8 @@
       "description": "",
       "language": "Kotlin",
       "category": "Aplikasi & Utilitas",
-      "starred_at": "2026-12-23T06:24:22Z"
+      "starred_at": "2026-12-23T06:24:22Z",
+      "stars": 4
     },
     {
       "full_name": "VIrage-bench/VIrage",
@@ -842,7 +946,8 @@
       "description": "Reproducible benchmarks for a recently released, widely played retail game, with scripted routes, reference saves, and extensible measurement probes.",
       "language": "Rust",
       "category": "Lainnya",
-      "starred_at": "2026-12-23T01:07:35Z"
+      "starred_at": "2026-12-23T01:07:35Z",
+      "stars": 86
     },
     {
       "full_name": "UnnamedPeople-Chin/zeph",
@@ -850,7 +955,8 @@
       "description": "WhatsApp Web desktop client built with Rust & Tauri v2 — multi-account, Quick-Peek preview, app lock & channel links.",
       "language": "Rust",
       "category": "Aplikasi & Utilitas",
-      "starred_at": "2026-12-23T00:26:11Z"
+      "starred_at": "2026-12-23T00:26:11Z",
+      "stars": 45
     },
     {
       "full_name": "harry0703/MoneyPrinterTurbo",
@@ -858,7 +964,8 @@
       "description": "利用 AI 大模型和自动化工作流，根据主题或关键词一键生成高清短视频。Generate HD short videos from a topic or keyword with an automated AI workflow.",
       "language": "Python",
       "category": "AI, Agent & Skill",
-      "starred_at": "2026-12-22T23:06:14Z"
+      "starred_at": "2026-12-22T23:06:14Z",
+      "stars": 151625
     },
     {
       "full_name": "AppFlowy-IO/AppFlowy",
@@ -866,7 +973,8 @@
       "description": "Bring projects, wikis, and teams together with AI. AppFlowy is the AI collaborative workspace where you achieve more without losing control of your data. The leading open source Notion alternative.",
       "language": "Dart",
       "category": "Aplikasi & Utilitas",
-      "starred_at": "2026-12-22T23:06:11Z"
+      "starred_at": "2026-12-22T23:06:11Z",
+      "stars": 81132
     },
     {
       "full_name": "upscayl/upscayl",
@@ -874,7 +982,8 @@
       "description": "🆙 Upscayl - #1 Free and Open Source AI Image Upscaler for Linux, MacOS and Windows.",
       "language": "TypeScript",
       "category": "AI, Agent & Skill",
-      "starred_at": "2026-12-22T23:06:08Z"
+      "starred_at": "2026-12-22T23:06:08Z",
+      "stars": 55366
     },
     {
       "full_name": "webadderallorg/Recordly",
@@ -882,7 +991,8 @@
       "description": "Create polished demo videos without editing skills. Mac/Windows/Linux",
       "language": "TypeScript",
       "category": "Media, Audio & Streaming",
-      "starred_at": "2026-12-22T23:06:05Z"
+      "starred_at": "2026-12-22T23:06:05Z",
+      "stars": 39099
     },
     {
       "full_name": "Stirling-Tools/Stirling-PDF",
@@ -890,7 +1000,8 @@
       "description": "#1 PDF Application on GitHub that lets you edit PDFs on any device anywhere",
       "language": "TypeScript",
       "category": "Jaringan, Server & Keamanan",
-      "starred_at": "2026-12-22T22:01:33Z"
+      "starred_at": "2026-12-22T22:01:33Z",
+      "stars": 100403
     },
     {
       "full_name": "adileo/squirreldisk",
@@ -898,7 +1009,8 @@
       "description": "Free, open-source disk usage analyzer for macOS, Windows and Linux. See what fills your disk, servers (SSH) and cloud storage in an animated sunburst or treemap, and clean it up safely. A DaisyDisk, WizTree and WinDirStat alternative, in native Rust 🦀",
       "language": "Rust",
       "category": "Jaringan, Server & Keamanan",
-      "starred_at": "2026-12-22T22:01:14Z"
+      "starred_at": "2026-12-22T22:01:14Z",
+      "stars": 2883
     },
     {
       "full_name": "debpalash/VoiceStudio",
@@ -906,7 +1018,8 @@
       "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
       "language": "Python",
       "category": "AI, Agent & Skill",
-      "starred_at": "2026-12-22T22:00:40Z"
+      "starred_at": "2026-12-22T22:00:40Z",
+      "stars": 138752
     },
     {
       "full_name": "rustdesk/rustdesk",
@@ -914,7 +1027,8 @@
       "description": "An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.",
       "language": "Rust",
       "category": "Ricing & Desktop UI",
-      "starred_at": "2026-12-22T21:59:59Z"
+      "starred_at": "2026-12-22T21:59:59Z",
+      "stars": 138919
     },
     {
       "full_name": "AfkarH81/ios-riva",
@@ -922,7 +1036,8 @@
       "description": "iOS 16.7.16 userland + XNU on Redmi 5A (riva)",
       "language": "Python",
       "category": "OS, Hackintosh & Emulasi",
-      "starred_at": "2026-12-22T13:09:05Z"
+      "starred_at": "2026-12-22T13:09:05Z",
+      "stars": 1
     },
     {
       "full_name": "madriztra/Madify",
@@ -930,7 +1045,8 @@
       "description": "Lightweight web browser for Windows 10 and 11, written in Rust. About 1 MB, with 12 themes, encrypted DNS, ad blocking, and self-closing private tabs.",
       "language": "",
       "category": "Aplikasi & Utilitas",
-      "starred_at": "2026-12-21T22:22:26Z"
+      "starred_at": "2026-12-21T22:22:26Z",
+      "stars": 924
     },
     {
       "full_name": "Ray-lea/Argus",
@@ -938,7 +1054,8 @@
       "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
       "language": "Rust",
       "category": "Aplikasi & Utilitas",
-      "starred_at": "2026-12-21T14:27:04Z"
+      "starred_at": "2026-12-21T14:27:04Z",
+      "stars": 46445
     },
     {
       "full_name": "wongsxs/hp-bekas-jadi-cloud",
@@ -946,7 +1063,8 @@
       "description": "Sulap HP bekas jadi Cloud Pribadi 24 jam pakai Termux + Python + Cloudflare Tunnel",
       "language": "Python",
       "category": "Jaringan, Server & Keamanan",
-      "starred_at": "2026-12-21T13:12:23Z"
+      "starred_at": "2026-12-21T13:12:23Z",
+      "stars": 11
     },
     {
       "full_name": "lazlanrafar/temuku",
@@ -954,7 +1072,8 @@
       "description": "A light monitor and deployer for your Linux servers.",
       "language": "Rust",
       "category": "Jaringan, Server & Keamanan",
-      "starred_at": "2026-12-21T12:45:51Z"
+      "starred_at": "2026-12-21T12:45:51Z",
+      "stars": 18
     },
     {
       "full_name": "cheipstudio-cmyk/cheip-os",
@@ -962,7 +1081,8 @@
       "description": "Recycle your old phone. An OS in Rust on mainline Linux and postmarketOS for phones and tablets that stopped getting updates.",
       "language": "Rust",
       "category": "OS, Hackintosh & Emulasi",
-      "starred_at": "2026-12-21T11:35:24Z"
+      "starred_at": "2026-12-21T11:35:24Z",
+      "stars": 1675
     },
     {
       "full_name": "Immortal-Protocols/VioletOS",
@@ -970,7 +1090,8 @@
       "description": "A mobile OS built from the kernel up",
       "language": "Rust",
       "category": "OS, Hackintosh & Emulasi",
-      "starred_at": "2026-12-21T11:15:53Z"
+      "starred_at": "2026-12-21T11:15:53Z",
+      "stars": 430
     },
     {
       "full_name": "ncholis/muse-workspace",
@@ -978,7 +1099,8 @@
       "description": "Kelola akun Muse, pantau kuota, dan lanjutkan obrolan dari laptop Windows atau HP.",
       "language": "Rust",
       "category": "AI, Agent & Skill",
-      "starred_at": "2026-12-20T23:54:54Z"
+      "starred_at": "2026-12-20T23:54:54Z",
+      "stars": 98
     },
     {
       "full_name": "neo56coid-pixel/NEO56---Musemu",
@@ -986,7 +1108,8 @@
       "description": "",
       "language": "",
       "category": "AI, Agent & Skill",
-      "starred_at": "2026-12-20T23:54:14Z"
+      "starred_at": "2026-12-20T23:54:14Z",
+      "stars": 12
     },
     {
       "full_name": "sherlock-project/sherlock",
@@ -994,7 +1117,8 @@
       "description": "Hunt down social media accounts by username across social networks",
       "language": "Python",
       "category": "Jaringan, Server & Keamanan",
-      "starred_at": "2026-12-20T14:37:13Z"
+      "starred_at": "2026-12-20T14:37:13Z",
+      "stars": 124858
     },
     {
       "full_name": "imribiy/XOS",
@@ -1002,7 +1126,8 @@
       "description": "XOS: a Windows optimization suite for gaming and privacy. Source, releases, installation guide and FAQ.",
       "language": "Rust",
       "category": "Android Root & Mod",
-      "starred_at": "2026-12-20T14:29:26Z"
+      "starred_at": "2026-12-20T14:29:26Z",
+      "stars": 159
     },
     {
       "full_name": "bayurifkialghifari/cameratransfer",
@@ -1010,7 +1135,8 @@
       "description": "Strictly offline Android screen-to-camera file transfer using Fountain Codes, color calibration, and real-time perspective homography.",
       "language": "Kotlin",
       "category": "Aplikasi & Utilitas",
-      "starred_at": "2026-12-20T11:02:45Z"
+      "starred_at": "2026-12-20T11:02:45Z",
+      "stars": 8
     },
     {
       "full_name": "timeworn/revivalside-launcher",
@@ -1018,7 +1144,8 @@
       "description": "",
       "language": "TypeScript",
       "category": "Lainnya",
-      "starred_at": "2026-12-20T11:00:06Z"
+      "starred_at": "2026-12-20T11:00:06Z",
+      "stars": 8
     },
     {
       "full_name": "rizonesoft/impossible-os",
@@ -1026,7 +1153,8 @@
       "description": "A 64-bit operating system built from scratch for modern x86-64 hardware: UEFI boot, a compositing desktop, and a native Win32 API.",
       "language": "C",
       "category": "OS, Hackintosh & Emulasi",
-      "starred_at": "2026-12-20T04:57:03Z"
+      "starred_at": "2026-12-20T04:57:03Z",
+      "stars": 1632
     },
     {
       "full_name": "Vendicated/DiscordPhoenixPatcher",
@@ -1034,7 +1162,8 @@
       "description": "Downloads and unlocks official Discord Phoenix builds on Desktop and Android",
       "language": "TypeScript",
       "category": "Android Root & Mod",
-      "starred_at": "2026-12-20T02:26:16Z"
+      "starred_at": "2026-12-20T02:26:16Z",
+      "stars": 1403
     },
     {
       "full_name": "Synergy-Tweaks/SynergyOS",
@@ -1042,7 +1171,8 @@
       "description": "Simple Lightweight Playbook designed to enhance your Windows experience with performance optimizations and privacy improvements.",
       "language": "PowerShell",
       "category": "OS, Hackintosh & Emulasi",
-      "starred_at": "2026-12-20T01:34:59Z"
+      "starred_at": "2026-12-20T01:34:59Z",
+      "stars": 63
     },
     {
       "full_name": "wangzan101/Mika",
@@ -1050,7 +1180,8 @@
       "description": "An on-device AI agent for Android that operates apps and the web to get things done for you.",
       "language": "Kotlin",
       "category": "AI, Agent & Skill",
-      "starred_at": "2026-12-20T01:13:47Z"
+      "starred_at": "2026-12-20T01:13:47Z",
+      "stars": 12393
     },
     {
       "full_name": "Bndrwe/bob",
@@ -1058,7 +1189,8 @@
       "description": "A 3D modeling, lighting and rendering engine for AI agents. One small file, no dependencies.",
       "language": "Python",
       "category": "AI, Agent & Skill",
-      "starred_at": "2026-12-20T00:28:48Z"
+      "starred_at": "2026-12-20T00:28:48Z",
+      "stars": 5414
     },
     {
       "full_name": "fandiplay/Makalah-Builder",
@@ -1066,7 +1198,8 @@
       "description": "Aplikasi web sederhana untuk menyusun makalah sekolah (SMA) dan perguruan tinggi langsung dari browser, dengan format dokumen yang konsisten dan pratinjau sebelum diekspor.",
       "language": "JavaScript",
       "category": "Riset & Akademik",
-      "starred_at": "2026-12-19T12:54:51Z"
+      "starred_at": "2026-12-19T12:54:51Z",
+      "stars": 25
     },
     {
       "full_name": "mzyui/proxy-list",
@@ -1074,7 +1207,8 @@
       "description": "Free HTTP, SOCKS4 & SOCKS5 proxy lists — 560k+ proxies aggregated from 11 sources, refreshed every 3 hours. Download as txt, JSON or CSV.",
       "language": "Rust",
       "category": "Jaringan, Server & Keamanan",
-      "starred_at": "2026-12-19T10:12:45Z"
+      "starred_at": "2026-12-19T10:12:45Z",
+      "stars": 210
     },
     {
       "full_name": "daijro/camoucat",
@@ -1082,7 +1216,8 @@
       "description": "🐱 Anti-detect browser based on Mozilla's Firefox",
       "language": "C",
       "category": "Jaringan, Server & Keamanan",
-      "starred_at": "2026-12-19T07:43:20Z"
+      "starred_at": "2026-12-19T07:43:20Z",
+      "stars": 15395
     },
     {
       "full_name": "homieyangg/muse-auto-approve",
@@ -1090,7 +1225,8 @@
       "description": "Chrome extension that clicks Allow on muse.ai approval cards for you. Unofficial and not affiliated with Meta.",
       "language": "JavaScript",
       "category": "AI, Agent & Skill",
-      "starred_at": "2026-12-19T06:59:52Z"
+      "starred_at": "2026-12-19T06:59:52Z",
+      "stars": 207
     },
     {
       "full_name": "aldiabvi/kdm",
@@ -1098,7 +1234,8 @@
       "description": "KDM (Kencang Download Manager) — browser dan pengunduh Android yang ringan, cepat, dan stabil untuk Android 7.0 ke atas.",
       "language": "",
       "category": "Media, Audio & Streaming",
-      "starred_at": "2026-12-19T02:30:29Z"
+      "starred_at": "2026-12-19T02:30:29Z",
+      "stars": 9
     },
     {
       "full_name": "wildorigins/wildos",
@@ -1106,7 +1243,8 @@
       "description": "A hardened Linux desktop, rebuilt and optimised, with your Windows apps built in. Free and open source.",
       "language": "C++",
       "category": "OS, Hackintosh & Emulasi",
-      "starred_at": "2026-12-18T16:35:55Z"
+      "starred_at": "2026-12-18T16:35:55Z",
+      "stars": 612
     },
     {
       "full_name": "Waenhancer-Dev/WaEnhancer",
@@ -1114,7 +1252,8 @@
       "description": "WhatsApp tools for Android",
       "language": "Kotlin",
       "category": "Android Root & Mod",
-      "starred_at": "2026-12-18T11:13:01Z"
+      "starred_at": "2026-12-18T11:13:01Z",
+      "stars": 2026
     },
     {
       "full_name": "lunar-os/coloros17-gboard-patches",
@@ -1122,7 +1261,8 @@
       "description": "Patches that turn Gboard into ColorOS 17's China ROM exclusive Breeno Keybaord. ",
       "language": "Java",
       "category": "Android Root & Mod",
-      "starred_at": "2026-12-18T03:01:45Z"
+      "starred_at": "2026-12-18T03:01:45Z",
+      "stars": 34
     },
     {
       "full_name": "nxn94/AutoMorpheBuilder",
@@ -1130,7 +1270,8 @@
       "description": "GitHub Actions pipeline that builds patched Android APKs with Morphe patches, morphe-desktop, and APKEditor. Outputs are signed, per-app versioned, and ready for Obtainium.",
       "language": "JavaScript",
       "category": "Android Root & Mod",
-      "starred_at": "2026-12-18T01:10:00Z"
+      "starred_at": "2026-12-18T01:10:00Z",
+      "stars": 103
     },
     {
       "full_name": "xNabil/Telegram-Save-Restricted-Content",
@@ -1138,7 +1279,8 @@
       "description": "An asynchronous Telegram cloner to transfer messages and media between chats, channels, or forum topics using message ID ranges. It intelligently handles albums and can bypass forwarding restrictions by automatically downloading and re-uploading content.",
       "language": "Python",
       "category": "Media, Audio & Streaming",
-      "starred_at": "2026-12-18T00:28:36Z"
+      "starred_at": "2026-12-18T00:28:36Z",
+      "stars": 11
     },
     {
       "full_name": "TashiDevs/Snowbreak-AntiAmend",
@@ -1146,7 +1288,8 @@
       "description": "尘白禁区反和谐模组 Snowbreak: Containment Zone Anti Amend / Censorship Mod",
       "language": "Python",
       "category": "Android Root & Mod",
-      "starred_at": "2026-12-18T00:17:57Z"
+      "starred_at": "2026-12-18T00:17:57Z",
+      "stars": 15
     },
     {
       "full_name": "Juliusgtr/nada",
@@ -1154,7 +1297,8 @@
       "description": "Nada♪ Pemutar musik ringan 185 KB, Android 7+, bersama Airis-chan",
       "language": "HTML",
       "category": "Media, Audio & Streaming",
-      "starred_at": "2026-12-17T09:38:23Z"
+      "starred_at": "2026-12-17T09:38:23Z",
+      "stars": 6
     },
     {
       "full_name": "b00t0x/WhateverXe",
@@ -1162,7 +1306,8 @@
       "description": "Various patches necessary for certain Intel Xe iGPUs",
       "language": "C++",
       "category": "OS, Hackintosh & Emulasi",
-      "starred_at": "2026-12-16T22:36:09Z"
+      "starred_at": "2026-12-16T22:36:09Z",
+      "stars": 551
     },
     {
       "full_name": "PopostAI/popost",
@@ -1170,7 +1315,8 @@
       "description": "Remake viral videos and image posts with AI agents. Turn links from 10+ platforms, including TikTok, Instagram, and YouTube, into editable projects. 200+ templates and support for 20+ agents including Codex and Claude Code. Free to run locally.",
       "language": "TypeScript",
       "category": "AI, Agent & Skill",
-      "starred_at": "2026-12-16T22:06:11Z"
+      "starred_at": "2026-12-16T22:06:11Z",
+      "stars": 14019
     },
     {
       "full_name": "linx-systems/clamui",
@@ -1178,7 +1324,8 @@
       "description": "ClamAV Desktop application ( GUI )",
       "language": "Rust",
       "category": "Aplikasi & Utilitas",
-      "starred_at": "2026-12-16T21:50:32Z"
+      "starred_at": "2026-12-16T21:50:32Z",
+      "stars": 434
     },
     {
       "full_name": "shuo4476-ship-it/muse-active-learning",
@@ -1186,7 +1333,8 @@
       "description": "Muse 主动学习 skill：让 Muse 遇到不会的事主动去 GitHub 学习、经用户确认后使用，并沉淀为记忆和技能",
       "language": "",
       "category": "AI, Agent & Skill",
-      "starred_at": "2026-12-16T13:07:03Z"
+      "starred_at": "2026-12-16T13:07:03Z",
+      "stars": 908
     },
     {
       "full_name": "aicodedecode/awesome-muse-skills",
@@ -1194,7 +1342,8 @@
       "description": "3,485 agent awesome skills for Muse & other AI agents — 950 originals + 2,535 curated in SKILL.md. Works with Muse, Claude, ChatGPT, Grok, Antigravity. Safety-reviewed & free, by Abhit Tomar · museaicodes.com",
       "language": "Python",
       "category": "AI, Agent & Skill",
-      "starred_at": "2026-12-16T13:06:43Z"
+      "starred_at": "2026-12-16T13:06:43Z",
+      "stars": 1247
     },
     {
       "full_name": "vercel-labs/skills",
@@ -1202,7 +1351,8 @@
       "description": "The open agent skills tool - npx skills",
       "language": "TypeScript",
       "category": "AI, Agent & Skill",
-      "starred_at": "2026-12-16T13:04:00Z"
+      "starred_at": "2026-12-16T13:04:00Z",
+      "stars": 45950
     },
     {
       "full_name": "dreamhunter2333/cloudflare_temp_email",
@@ -1210,7 +1360,8 @@
       "description": "Self-host temporary email on your own domain with Cloudflare Workers. Send and receive mail with attachments and use SMTP, IMAP, or Telegram. | 基于 Cloudflare Workers 自建域名临时邮箱，支持收发邮件、附件、SMTP、IMAP 和 Telegram。",
       "language": "TypeScript",
       "category": "Jaringan, Server & Keamanan",
-      "starred_at": "2026-12-16T10:40:08Z"
+      "starred_at": "2026-12-16T10:40:08Z",
+      "stars": 12338
     },
     {
       "full_name": "tiann/iDroid",
@@ -1218,7 +1369,8 @@
       "description": "Run unmodified iOS natively on Android, in an ordinary app. Also iPadOS, macOS, watchOS and tvOS. No root, no emulation.",
       "language": "C++",
       "category": "OS, Hackintosh & Emulasi",
-      "starred_at": "2026-12-16T01:49:40Z"
+      "starred_at": "2026-12-16T01:49:40Z",
+      "stars": 24782
     },
     {
       "full_name": "gka/chroma.js",
@@ -1226,7 +1378,8 @@
       "description": "JavaScript library for all kinds of color manipulations",
       "language": "JavaScript",
       "category": "Dev Tool, Library & Desain",
-      "starred_at": "2026-12-15T22:03:22Z"
+      "starred_at": "2026-12-15T22:03:22Z",
+      "stars": 10679
     },
     {
       "full_name": "shadcn-ui/ui",
@@ -1234,7 +1387,8 @@
       "description": "Composable, accessible components with thoughtful defaults. Build your own component library with code you can customize, extend, and make your own.",
       "language": "TypeScript",
       "category": "Dev Tool, Library & Desain",
-      "starred_at": "2026-12-15T22:03:09Z"
+      "starred_at": "2026-12-15T22:03:09Z",
+      "stars": 132158
     },
     {
       "full_name": "VoltAgent/awesome-design-md",
@@ -1242,7 +1396,8 @@
       "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
       "language": "",
       "category": "AI, Agent & Skill",
-      "starred_at": "2026-12-15T22:02:59Z"
+      "starred_at": "2026-12-15T22:02:59Z",
+      "stars": 149838
     },
     {
       "full_name": "dembrandt/dembrandt",
@@ -1250,7 +1405,8 @@
       "description": "Extract any website's design system in one command: DESIGN.md, design tokens, shadcn/ui and Tailwind themes. CLI and MCP server.",
       "language": "TypeScript",
       "category": "AI, Agent & Skill",
-      "starred_at": "2026-12-15T22:02:50Z"
+      "starred_at": "2026-12-15T22:02:50Z",
+      "stars": 4397
     },
     {
       "full_name": "Mahmud0808/PixelLauncherEnhanced",
@@ -1258,7 +1414,8 @@
       "description": "An Xposed module to unleash the full potential of your launcher!",
       "language": "Kotlin",
       "category": "Android Root & Mod",
-      "starred_at": "2026-12-15T17:02:22Z"
+      "starred_at": "2026-12-15T17:02:22Z",
+      "stars": 671
     },
     {
       "full_name": "CATCHINGL/O.status",
@@ -1266,7 +1423,8 @@
       "description": "A clean and minimal Android status indicator for cellular, Wi-Fi and battery status.",
       "language": "Kotlin",
       "category": "Ricing & Desktop UI",
-      "starred_at": "2026-12-15T12:41:48Z"
+      "starred_at": "2026-12-15T12:41:48Z",
+      "stars": 281
     },
     {
       "full_name": "dimzfrantic/Tele2Drive",
@@ -1274,7 +1432,8 @@
       "description": "Use Telegram as an unlimited drive on Windows - English fork of Xerife TeleDisco",
       "language": "JavaScript",
       "category": "Aplikasi & Utilitas",
-      "starred_at": "2026-12-15T02:44:42Z"
+      "starred_at": "2026-12-15T02:44:42Z",
+      "stars": 911
     },
     {
       "full_name": "Pancau021/Trebuchet-Mod",
@@ -1282,7 +1441,8 @@
       "description": "Modified Trebuchet Launcher with SpringBoard UI and additional features.",
       "language": "",
       "category": "Android Root & Mod",
-      "starred_at": "2026-12-14T21:38:16Z"
+      "starred_at": "2026-12-14T21:38:16Z",
+      "stars": 1
     },
     {
       "full_name": "C70246247/AOSPStackingRecent",
@@ -1290,7 +1450,8 @@
       "description": "A Xposed module that brings the elegant iOS-style card stacking recents (multi-tasking) effect to AOSP Launcher3 and Pixel Launcher.",
       "language": "Java",
       "category": "Android Root & Mod",
-      "starred_at": "2026-12-14T08:17:56Z"
+      "starred_at": "2026-12-14T08:17:56Z",
+      "stars": 47
     },
     {
       "full_name": "budicuy/dolphin-launcher",
@@ -1298,7 +1459,8 @@
       "description": "Dolphin Launcher is a native desktop game launcher for Linux written in Rust and GPUI. It lets you download, update, repair, and run Windows PC games directly through Dolphin Launcher without installing each game's official launcher.",
       "language": "Rust",
       "category": "Aplikasi & Utilitas",
-      "starred_at": "2026-12-14T07:52:31Z"
+      "starred_at": "2026-12-14T07:52:31Z",
+      "stars": 13
     },
     {
       "full_name": "IzumiSenaSora/Generic_X86_64",
@@ -1306,7 +1468,8 @@
       "description": "",
       "language": "",
       "category": "OS, Hackintosh & Emulasi",
-      "starred_at": "2026-12-14T07:27:48Z"
+      "starred_at": "2026-12-14T07:27:48Z",
+      "stars": 16
     },
     {
       "full_name": "me-cafebabe-aosp-mainline/android_agents",
@@ -1314,7 +1477,8 @@
       "description": "Makes your agent behave like experienced retired LineageOS maintainers. Contributions are welcome.",
       "language": "Python",
       "category": "AI, Agent & Skill",
-      "starred_at": "2026-12-14T01:32:28Z"
+      "starred_at": "2026-12-14T01:32:28Z",
+      "stars": 31
     },
     {
       "full_name": "ArtefactApp/Artefact",
@@ -1322,7 +1486,8 @@
       "description": "Free open-source PDF editor and reader for Android. Edit PDF, Word, Excel and PowerPoint (docx, xlsx, pptx) offline. Sign, annotate, scan and take notes in a fluid liquid-glass UI. No ads, no account, no internet. Formerly ClearPDF.",
       "language": "Rust",
       "category": "Dev Tool, Library & Desain",
-      "starred_at": "2026-12-13T20:46:08Z"
+      "starred_at": "2026-12-13T20:46:08Z",
+      "stars": 1214
     },
     {
       "full_name": "andrew-babo/muse4ai",
@@ -1330,7 +1495,8 @@
       "description": "Muse4AI — open-source desktop app that gives your Muse accounts lasting AI employees (identity, memory, skills) and lets Claude, ChatGPT, Cursor and other agents brief them over MCP, REST or CLI. Local-first. Windows + experimental Linux. Not affiliated with Meta.",
       "language": "TypeScript",
       "category": "AI, Agent & Skill",
-      "starred_at": "2026-12-13T01:02:26Z"
+      "starred_at": "2026-12-13T01:02:26Z",
+      "stars": 2977
     },
     {
       "full_name": "omacom/omarchy",
@@ -1338,7 +1504,8 @@
       "description": "Beautiful, Modern & Opinionated Linux",
       "language": "Shell",
       "category": "OS, Hackintosh & Emulasi",
-      "starred_at": "2026-12-12T14:36:13Z"
+      "starred_at": "2026-12-12T14:36:13Z",
+      "stars": 49265
     },
     {
       "full_name": "southstar21dev/southstar21-patches",
@@ -1346,7 +1513,8 @@
       "description": "The most customizable patches on Morphe: Material3E, Liquid Glass, ad blocking, doomscroll blocking and more for Instagram, YouTube (+Music), Reddit, Pinterest, X. ",
       "language": "Java",
       "category": "Android Root & Mod",
-      "starred_at": "2026-12-12T13:51:49Z"
+      "starred_at": "2026-12-12T13:51:49Z",
+      "stars": 112
     },
     {
       "full_name": "Mahmud0808/TeleDrive",
@@ -1354,7 +1522,8 @@
       "description": "Turn a private Telegram channel into your personal cloud drive. Android, Windows, Linux and macOS, auto backup, optional E2E encryption, built-in file manager and player.",
       "language": "Kotlin",
       "category": "Media, Audio & Streaming",
-      "starred_at": "2026-12-12T10:41:50Z"
+      "starred_at": "2026-12-12T10:41:50Z",
+      "stars": 1473
     },
     {
       "full_name": "glzr-io/glazewm",
@@ -1362,7 +1531,8 @@
       "description": "GlazeWM is a tiling window manager for macOS and Windows inspired by i3wm.",
       "language": "Rust",
       "category": "Ricing & Desktop UI",
-      "starred_at": "2026-12-12T08:22:24Z"
+      "starred_at": "2026-12-12T08:22:24Z",
+      "stars": 13218
     },
     {
       "full_name": "amnweb/yasb",
@@ -1370,7 +1540,8 @@
       "description": "A highly configurable Windows status bar written in Python. ",
       "language": "Python",
       "category": "Ricing & Desktop UI",
-      "starred_at": "2026-12-12T08:22:19Z"
+      "starred_at": "2026-12-12T08:22:19Z",
+      "stars": 6006
     },
     {
       "full_name": "SleepyCatHey/Ultimate-Win11-Setup",
@@ -1378,7 +1549,8 @@
       "description": "My full Windows 11 rice, from YASB bar to tiny tweaks. Fonts, mods, configs, and guides, all in one repo.",
       "language": "CSS",
       "category": "Ricing & Desktop UI",
-      "starred_at": "2026-12-12T08:22:10Z"
+      "starred_at": "2026-12-12T08:22:10Z",
+      "stars": 1116
     },
     {
       "full_name": "caelestia-dots/shell",
@@ -1386,7 +1558,8 @@
       "description": "A fluid, morphing shell for your Linux desktop",
       "language": "QML",
       "category": "Ricing & Desktop UI",
-      "starred_at": "2026-12-12T07:27:41Z"
+      "starred_at": "2026-12-12T07:27:41Z",
+      "stars": 13957
     },
     {
       "full_name": "pctrade/end4-pC",
@@ -1394,7 +1567,8 @@
       "description": "Custom end4",
       "language": "QML",
       "category": "Ricing & Desktop UI",
-      "starred_at": "2026-12-12T07:11:56Z"
+      "starred_at": "2026-12-12T07:11:56Z",
+      "stars": 4116
     },
     {
       "full_name": "fallahibagaskara/muse-switcher",
@@ -1402,7 +1576,8 @@
       "description": "Muse Switcher — native macOS, Windows, iOS & Android client for Meta Muse (muse.ai): isolated multi-account switching, quota dashboard, group chat",
       "language": "Swift",
       "category": "AI, Agent & Skill",
-      "starred_at": "2026-12-12T06:21:11Z"
+      "starred_at": "2026-12-12T06:21:11Z",
+      "stars": 25
     },
     {
       "full_name": "lucaisgrowing/muse-switcher",
@@ -1410,7 +1585,8 @@
       "description": "Ultra-light native desktop client (macOS & Windows) for Meta Muse (muse.ai): isolated multi-account switching, live quota handoff, E2EE mobile sync, group chat & SKILL/MCP management",
       "language": "TypeScript",
       "category": "AI, Agent & Skill",
-      "starred_at": "2026-12-12T06:20:39Z"
+      "starred_at": "2026-12-12T06:20:39Z",
+      "stars": 364
     },
     {
       "full_name": "ENDFI3LD/RevivalSide",
@@ -1418,7 +1594,8 @@
       "description": "Revival:Side is a private server implementation project for Counter:Side",
       "language": "JavaScript",
       "category": "Lainnya",
-      "starred_at": "2026-12-12T06:12:49Z"
+      "starred_at": "2026-12-12T06:12:49Z",
+      "stars": 23
     },
     {
       "full_name": "h4ckf0r0day/obscura",
@@ -1426,7 +1603,8 @@
       "description": "The headless browser for AI agents and web scraping",
       "language": "Rust",
       "category": "AI, Agent & Skill",
-      "starred_at": "2026-12-12T01:03:44Z"
+      "starred_at": "2026-12-12T01:03:44Z",
+      "stars": 47238
     },
     {
       "full_name": "LiberNT/LiberNT",
@@ -1434,7 +1612,8 @@
       "description": "A free Windows-compatible Operating System",
       "language": "C",
       "category": "OS, Hackintosh & Emulasi",
-      "starred_at": "2026-12-11T22:03:12Z"
+      "starred_at": "2026-12-11T22:03:12Z",
+      "stars": 3612
     },
     {
       "full_name": "AsInsideOut/miunlocktool",
@@ -1442,7 +1621,8 @@
       "description": "Universal tool for bootloader unlocking on Xiaomi devices",
       "language": "Python",
       "category": "Android Root & Mod",
-      "starred_at": "2026-12-11T09:48:52Z"
+      "starred_at": "2026-12-11T09:48:52Z",
+      "stars": 360
     },
     {
       "full_name": "MetrolistGroup/Metrolist",
@@ -1450,7 +1630,8 @@
       "description": "Material Design YouTube Music client for Android, iOS and desktop",
       "language": "Kotlin",
       "category": "Media, Audio & Streaming",
-      "starred_at": "2026-12-10T23:33:51Z"
+      "starred_at": "2026-12-10T23:33:51Z",
+      "stars": 16984
     },
     {
       "full_name": "libre-tube/LibreTube",
@@ -1458,7 +1639,8 @@
       "description": "An alternative frontend for YouTube, for Android.",
       "language": "Kotlin",
       "category": "Lainnya",
-      "starred_at": "2026-12-10T23:32:07Z"
+      "starred_at": "2026-12-10T23:32:07Z",
+      "stars": 13269
     },
     {
       "full_name": "InfinityLoop1308/PipePipe",
@@ -1466,7 +1648,8 @@
       "description": "An open-source Android streaming client for YouTube, BiliBili, NicoNico and more, with powerful customization, content filtering and plugin support.",
       "language": "Shell",
       "category": "Media, Audio & Streaming",
-      "starred_at": "2026-12-10T23:31:32Z"
+      "starred_at": "2026-12-10T23:31:32Z",
+      "stars": 7624
     },
     {
       "full_name": "AdAway/AdAway",
@@ -1474,7 +1657,8 @@
       "description": "AdAway is a free and open source ad blocker for Android. ",
       "language": "C",
       "category": "Jaringan, Server & Keamanan",
-      "starred_at": "2026-12-10T23:20:03Z"
+      "starred_at": "2026-12-10T23:20:03Z",
+      "stars": 9802
     },
     {
       "full_name": "VR-25/acc",
@@ -1482,7 +1666,8 @@
       "description": "Advanced Charging Controller",
       "language": "Shell",
       "category": "Android Root & Mod",
-      "starred_at": "2026-12-10T22:53:27Z"
+      "starred_at": "2026-12-10T22:53:27Z",
+      "stars": 2515
     },
     {
       "full_name": "kinginu/PixelMask",
@@ -1490,7 +1675,8 @@
       "description": "LSPosed / Vector module that spoofs a Pixel device profile inside Google Photos to unlock Pixel-only perks on any rooted Android phone.",
       "language": "Kotlin",
       "category": "Android Root & Mod",
-      "starred_at": "2026-12-10T22:40:07Z"
+      "starred_at": "2026-12-10T22:40:07Z",
+      "stars": 122
     },
     {
       "full_name": "SukiSU-Nova/SukiSU-Nova",
@@ -1498,7 +1684,8 @@
       "description": "Kernel-based Android Root Solution & KPM",
       "language": "Kotlin",
       "category": "Android Root & Mod",
-      "starred_at": "2026-12-10T22:11:43Z"
+      "starred_at": "2026-12-10T22:11:43Z",
+      "stars": 8136
     },
     {
       "full_name": "REAndroid/APKEditor",
@@ -1506,7 +1693,8 @@
       "description": "Powerful android apk editor - aapt/aapt2 independent",
       "language": "Java",
       "category": "Android Root & Mod",
-      "starred_at": "2026-12-10T22:09:23Z"
+      "starred_at": "2026-12-10T22:09:23Z",
+      "stars": 2506
     },
     {
       "full_name": "fnatyx/musenatix",
@@ -1514,7 +1702,8 @@
       "description": "Musenatix, semua akun Muse dalam satu tempat",
       "language": "",
       "category": "AI, Agent & Skill",
-      "starred_at": "2026-12-10T10:47:21Z"
+      "starred_at": "2026-12-10T10:47:21Z",
+      "stars": 51
     },
     {
       "full_name": "muse-skill-collection/muse-skills-collection",
@@ -1522,7 +1711,8 @@
       "description": "The Muse Skill Collection: 293 publicly available agent skills converted to Muse format, in 10 installable group archives. Free release.",
       "language": "",
       "category": "AI, Agent & Skill",
-      "starred_at": "2026-12-10T08:50:37Z"
+      "starred_at": "2026-12-10T08:50:37Z",
+      "stars": 142
     },
     {
       "full_name": "grapedjuice/aeri",
@@ -1530,7 +1720,8 @@
       "description": "Fast, native YouTube Music desktop app for Windows, macOS and Linux, built in Rust. No Electron, synced karaoke lyrics, 30 themes.",
       "language": "Rust",
       "category": "Media, Audio & Streaming",
-      "starred_at": "2026-12-10T06:44:03Z"
+      "starred_at": "2026-12-10T06:44:03Z",
+      "stars": 7245
     },
     {
       "full_name": "alpersamur3/asoft-ios-android",
@@ -1538,7 +1729,8 @@
       "description": "Run iOS 27, macOS and watchOS on an Android phone, on its own chip. No PC, no root.",
       "language": "Java",
       "category": "OS, Hackintosh & Emulasi",
-      "starred_at": "2026-12-10T03:05:12Z"
+      "starred_at": "2026-12-10T03:05:12Z",
+      "stars": 1276
     },
     {
       "full_name": "25Dark25/Tinycorder",
@@ -1546,7 +1738,8 @@
       "description": "Tinycorder: lightweight screen recorder for Windows and Linux. Hardware H.264 to MP4, desktop audio and mic, replay buffer, global hotkeys. Free and open source.",
       "language": "Rust",
       "category": "Ricing & Desktop UI",
-      "starred_at": "2026-12-09T21:53:11Z"
+      "starred_at": "2026-12-09T21:53:11Z",
+      "stars": 988
     },
     {
       "full_name": "a-ghorbani/pocketpal-ai",
@@ -1554,7 +1747,8 @@
       "description": "An app that brings language models directly to your phone.",
       "language": "TypeScript",
       "category": "AI, Agent & Skill",
-      "starred_at": "2026-12-09T04:02:13Z"
+      "starred_at": "2026-12-09T04:02:13Z",
+      "stars": 10913
     },
     {
       "full_name": "Kutuyyy/Gemini-Pro",
@@ -1562,7 +1756,8 @@
       "description": "",
       "language": "Python",
       "category": "AI, Agent & Skill",
-      "starred_at": "2026-12-08T21:51:49Z"
+      "starred_at": "2026-12-08T21:51:49Z",
+      "stars": 183
     },
     {
       "full_name": "mxhm11cr/WSM",
@@ -1570,7 +1765,8 @@
       "description": "Run Mac apps across Windows monitors or use Mac mode. Choose shared folders, clipboard and keyboard behavior. Generally stable with macOS Tahoe; macOS 27 is experimental. Download only from the official repository: https://github.com/mxhm11cr/WSM/releases",
       "language": "C++",
       "category": "OS, Hackintosh & Emulasi",
-      "starred_at": "2026-12-08T21:43:09Z"
+      "starred_at": "2026-12-08T21:43:09Z",
+      "stars": 9026
     },
     {
       "full_name": "peraja/fast-explorer",
@@ -1578,7 +1774,8 @@
       "description": "Fast, GPU-accelerated Windows file explorer written in Rust with native icons, Quick Look, and Everything-style search.",
       "language": "Rust",
       "category": "Aplikasi & Utilitas",
-      "starred_at": "2026-12-08T21:42:44Z"
+      "starred_at": "2026-12-08T21:42:44Z",
+      "stars": 12
     },
     {
       "full_name": "slayedkaito/smoothcam-web",
@@ -1586,7 +1783,8 @@
       "description": "",
       "language": "TypeScript",
       "category": "Media, Audio & Streaming",
-      "starred_at": "2026-12-08T11:47:58Z"
+      "starred_at": "2026-12-08T11:47:58Z",
+      "stars": 18
     },
     {
       "full_name": "sa2kiryo/Keshin2D-Unlimited",
@@ -1594,7 +1792,8 @@
       "description": "Keshin2D Unlimited: full-body, soft-motion 2D avatar (based on rotejin/Keshin2D)",
       "language": "Python",
       "category": "Aplikasi & Utilitas",
-      "starred_at": "2026-12-08T01:41:43Z"
+      "starred_at": "2026-12-08T01:41:43Z",
+      "stars": 223
     },
     {
       "full_name": "waydroid-helper/waydroid-helper",
@@ -1602,7 +1801,8 @@
       "description": "",
       "language": "Python",
       "category": "OS, Hackintosh & Emulasi",
-      "starred_at": "2026-12-07T07:16:12Z"
+      "starred_at": "2026-12-07T07:16:12Z",
+      "stars": 545
     },
     {
       "full_name": "atomsprout/vphone-windows",
@@ -1610,7 +1810,8 @@
       "description": "Run full iOS as a windowed app on x86-64 Windows: an emulated virtual iPhone on QEMU, GPU-rendered through Vulkan.",
       "language": "Swift",
       "category": "OS, Hackintosh & Emulasi",
-      "starred_at": "2026-12-07T07:12:13Z"
+      "starred_at": "2026-12-07T07:12:13Z",
+      "stars": 2812
     },
     {
       "full_name": "sudiptacmd/homedroid",
@@ -1618,7 +1819,8 @@
       "description": "Turn an old Android phone into a home server: SSH, web hosting, Jellyfin with hardware transcoding, Immich, qBittorrent, Home Assistant and a web dashboard. No root.",
       "language": "Kotlin",
       "category": "Jaringan, Server & Keamanan",
-      "starred_at": "2026-12-07T02:51:00Z"
+      "starred_at": "2026-12-07T02:51:00Z",
+      "stars": 5629
     },
     {
       "full_name": "agnogad/ohmyrust",
@@ -1626,7 +1828,8 @@
       "description": "AI coding agent skill & zero-dep CLI toolkit for Rust build caching, fast iteration, strict Clippy lints, GPU GUI (rune), and verified porting.",
       "language": "Rust",
       "category": "AI, Agent & Skill",
-      "starred_at": "2026-12-07T00:00:34Z"
+      "starred_at": "2026-12-07T00:00:34Z",
+      "stars": 589
     },
     {
       "full_name": "RookieEnough/Orion-Store",
@@ -1634,7 +1837,8 @@
       "description": "The ultimate home for Open Source and Cleaned apps. OrionStore offers instant access to handpicked FOSS apps by the community, and essential open-source tools without the clutter. No servers, no tracking, just a beautiful, modern gateway to the apps you love.",
       "language": "Kotlin",
       "category": "Android Root & Mod",
-      "starred_at": "2026-12-06T21:55:38Z"
+      "starred_at": "2026-12-06T21:55:38Z",
+      "stars": 5164
     },
     {
       "full_name": "ravindu644/Droidspaces-OSS",
@@ -1642,7 +1846,8 @@
       "description": "A lightweight, LXC-like container runtime for Android and Linux. Run full Linux distributions natively with zero performance penalty",
       "language": "Kotlin",
       "category": "Android Root & Mod",
-      "starred_at": "2026-12-05T23:08:49Z"
+      "starred_at": "2026-12-05T23:08:49Z",
+      "stars": 3885
     },
     {
       "full_name": "Jakeschincariol/replica-skill",
@@ -1650,7 +1855,8 @@
       "description": "Eleven free Claude skills that clone any app: reverse-engineer it, rebuild it, test it for bugs, then fix what its users hate. Free, MIT.",
       "language": "Python",
       "category": "AI, Agent & Skill",
-      "starred_at": "2026-12-05T06:03:18Z"
+      "starred_at": "2026-12-05T06:03:18Z",
+      "stars": 13395
     },
     {
       "full_name": "wesmar/wsa-next",
@@ -1658,7 +1864,8 @@
       "description": "WSA-Next: Android 15 for WSA on Windows 11, Windows 10 and ARM64, built from AOSP with Google Play and Linux 6.18. C++23 installer, Bluetooth, NFC, USB devices, Windows Hello fingerprint, SIM/SMS/MMS, root via Windows Hello, Magisk or KernelSU-Next, Vulkan, OpenGL ES 3.1, keymapper, files both ways, ARM translation. Free, MIT, Certum-signed.",
       "language": "C++",
       "category": "Android Root & Mod",
-      "starred_at": "2026-12-04T22:46:02Z"
+      "starred_at": "2026-12-04T22:46:02Z",
+      "stars": 2759
     },
     {
       "full_name": "hafizhlf/lintas-vpn",
@@ -1666,7 +1873,8 @@
       "description": "",
       "language": "Kotlin",
       "category": "Jaringan, Server & Keamanan",
-      "starred_at": "2026-12-04T13:22:26Z"
+      "starred_at": "2026-12-04T13:22:26Z",
+      "stars": 23
     },
     {
       "full_name": "ldjx7/multi-agent-account-manager",
@@ -1674,7 +1882,8 @@
       "description": "",
       "language": "Rust",
       "category": "AI, Agent & Skill",
-      "starred_at": "2026-12-04T12:49:31Z"
+      "starred_at": "2026-12-04T12:49:31Z",
+      "stars": 2642
     },
     {
       "full_name": "aksell1800/LocalServers",
@@ -1682,7 +1891,8 @@
       "description": "",
       "language": "HTML",
       "category": "Jaringan, Server & Keamanan",
-      "starred_at": "2026-12-04T02:58:04Z"
+      "starred_at": "2026-12-04T02:58:04Z",
+      "stars": 3
     },
     {
       "full_name": "artemnovitckii/claude-animation-skills",
@@ -1690,7 +1900,8 @@
       "description": "Sixteen Claude Code skills that make animations for reels, no footage needed: PS2, Sims, Roblox, Anthropic, Vox, low-poly, Minecraft, Kurzgesagt and more. Type a skill name and your idea.",
       "language": "HTML",
       "category": "AI, Agent & Skill",
-      "starred_at": "2026-12-03T09:04:39Z"
+      "starred_at": "2026-12-03T09:04:39Z",
+      "stars": 4744
     },
     {
       "full_name": "WargaSlowy/slowy-env",
@@ -1698,7 +1909,8 @@
       "description": "wayland dotfiles with quickshell intended for warga slowy community dotfiles",
       "language": "QML",
       "category": "Ricing & Desktop UI",
-      "starred_at": "2026-12-03T07:14:50Z"
+      "starred_at": "2026-12-03T07:14:50Z",
+      "stars": 16
     },
     {
       "full_name": "realidkroo/Mochy-Music",
@@ -1706,7 +1918,8 @@
       "description": "A modern, cool, sleek music player. made with <3",
       "language": "Kotlin",
       "category": "Media, Audio & Streaming",
-      "starred_at": "2026-12-03T02:23:04Z"
+      "starred_at": "2026-12-03T02:23:04Z",
+      "stars": 12680
     },
     {
       "full_name": "AKARandy/oh-my-monev",
@@ -1714,7 +1927,8 @@
       "description": "Aplikasi Android anti-lupa absen MagangHub Monev. Lupa isi laporan? Alarm otomatis bakal ngingetin sesuai hari kerjamu. Masih kelewat juga? Tenang, aplikasi bisa ngisi dan kirim laporan absen sendiri secara otomatis",
       "language": "Kotlin",
       "category": "Aplikasi & Utilitas",
-      "starred_at": "2026-12-03T01:39:45Z"
+      "starred_at": "2026-12-03T01:39:45Z",
+      "stars": 7
     },
     {
       "full_name": "aindranto/Sodium",
@@ -1722,7 +1936,8 @@
       "description": "Sodium (Na) - all your social & messaging services in one place, the light way. A lightweight, clean-room rebuild of the Ferdium concept with Tauri 2.",
       "language": "JavaScript",
       "category": "Aplikasi & Utilitas",
-      "starred_at": "2026-12-03T01:29:01Z"
+      "starred_at": "2026-12-03T01:29:01Z",
+      "stars": 36
     },
     {
       "full_name": "karem505/whatRust",
@@ -1730,7 +1945,8 @@
       "description": "whatRust — a lightweight, open-source WhatsApp Web desktop client built with Rust + Tauri. A low-RAM alternative to the official WhatsApp Desktop for Linux, Windows, and macOS.",
       "language": "Rust",
       "category": "Aplikasi & Utilitas",
-      "starred_at": "2026-12-03T01:14:31Z"
+      "starred_at": "2026-12-03T01:14:31Z",
+      "stars": 562
     },
     {
       "full_name": "AFK-surf/xnulinux",
@@ -1738,7 +1954,8 @@
       "description": "XNU as a loadable kernel module inside Linux (macOS personality for arm64 Linux)",
       "language": "C",
       "category": "OS, Hackintosh & Emulasi",
-      "starred_at": "2026-12-02T23:54:55Z"
+      "starred_at": "2026-12-02T23:54:55Z",
+      "stars": 7065
     },
     {
       "full_name": "Inhishonor/awesome-linux-desktop",
@@ -1746,7 +1963,8 @@
       "description": "An awesome list of the best desktop environments for Linux.",
       "language": "",
       "category": "Lainnya",
-      "starred_at": "2026-12-01T07:55:19Z"
+      "starred_at": "2026-12-01T07:55:19Z",
+      "stars": 10
     },
     {
       "full_name": "anomalyco/rune",
@@ -1754,7 +1972,8 @@
       "description": "Rune: Native UI framework",
       "language": "Rust",
       "category": "Dev Tool, Library & Desain",
-      "starred_at": "2026-12-01T07:22:33Z"
+      "starred_at": "2026-12-01T07:22:33Z",
+      "stars": 15600
     },
     {
       "full_name": "Koimsurai/Arke",
@@ -1762,7 +1981,8 @@
       "description": "A fast, beautiful file explorer for Windows that never makes you wait. Built with Rust and GPUI.",
       "language": "Rust",
       "category": "Aplikasi & Utilitas",
-      "starred_at": "2026-12-01T06:58:30Z"
+      "starred_at": "2026-12-01T06:58:30Z",
+      "stars": 33696
     },
     {
       "full_name": "gelenmedya/rustyfiles",
@@ -1770,7 +1990,8 @@
       "description": "A fast file manager for Windows and macOS that never freezes: tabs, dual panes, archives as folders, Quick Look-style previews. A File Explorer and Finder alternative written in Rust.",
       "language": "Rust",
       "category": "Aplikasi & Utilitas",
-      "starred_at": "2026-12-01T06:58:26Z"
+      "starred_at": "2026-12-01T06:58:26Z",
+      "stars": 28262
     },
     {
       "full_name": "rushiranpise/Shizuku-Next",
@@ -1778,7 +1999,8 @@
       "description": "A feature-rich Shizuku fork with improved setup, reliability, UI, and additional start methods.",
       "language": "Kotlin",
       "category": "Android Root & Mod",
-      "starred_at": "2026-12-01T02:58:01Z"
+      "starred_at": "2026-12-01T02:58:01Z",
+      "stars": 4615
     },
     {
       "full_name": "staryone/motlab",
@@ -1786,7 +2008,8 @@
       "description": "Video as code: canvas scenes rendered with WebCodecs in headless Chrome, a review viewer, and agent skills that build the video from your references.",
       "language": "JavaScript",
       "category": "AI, Agent & Skill",
-      "starred_at": "2026-11-30T22:48:09Z"
+      "starred_at": "2026-11-30T22:48:09Z",
+      "stars": 842
     },
     {
       "full_name": "magnetite-browser/magnetite",
@@ -1794,7 +2017,8 @@
       "description": "Open-source browser built in Rust on CEF. Sidebar, spaces, split view, end-to-end encrypted sync, no telemetry, no account. EUPL-1.2.",
       "language": "Rust",
       "category": "Aplikasi & Utilitas",
-      "starred_at": "2026-11-30T22:47:33Z"
+      "starred_at": "2026-11-30T22:47:33Z",
+      "stars": 113
     },
     {
       "full_name": "rushiranpise/helper-for-morphe",
@@ -1802,7 +2026,8 @@
       "description": "Standalone APK download helper for Morphe Manager",
       "language": "Kotlin",
       "category": "Android Root & Mod",
-      "starred_at": "2026-11-30T12:46:27Z"
+      "starred_at": "2026-11-30T12:46:27Z",
+      "stars": 778
     },
     {
       "full_name": "zenvyzenshiro/zenlink",
@@ -1810,7 +2035,8 @@
       "description": "ZenLink — Native iPhone, iPad & Android screen mirroring for Windows. 60fps on iPhone/iPad, up to 120fps on Android, H.264/H.265 hardware decode, full mouse & keyboard control, synced audio, OBS-ready capture, OCR copy (Alt+C), stealth dim. USB or Wi-Fi, no app on Android.",
       "language": "Rust",
       "category": "Media, Audio & Streaming",
-      "starred_at": "2026-11-30T01:40:18Z"
+      "starred_at": "2026-11-30T01:40:18Z",
+      "stars": 902
     },
     {
       "full_name": "verssache/qris-dinamis",
@@ -1818,7 +2044,8 @@
       "description": "Convert static QRIS to dynamic — parse, validate, and generate QR codes for the Indonesian payment system.",
       "language": "TypeScript",
       "category": "Dev Tool, Library & Desain",
-      "starred_at": "2026-11-30T01:40:02Z"
+      "starred_at": "2026-11-30T01:40:02Z",
+      "stars": 653
     },
     {
       "full_name": "mehedieh/paperink",
@@ -1826,7 +2053,8 @@
       "description": "I built PAPER: a calm, paper-like reader for PDF & EPUB 📖  • Proper Bangla typography (যুক্তাক্ষর done right) • Highlights, notes, search, focus mode • Offline. No ads. No account. ",
       "language": "JavaScript",
       "category": "Aplikasi & Utilitas",
-      "starred_at": "2026-11-30T00:14:51Z"
+      "starred_at": "2026-11-30T00:14:51Z",
+      "stars": 3
     },
     {
       "full_name": "bjzhou/PhotonCamera",
@@ -1834,7 +2062,8 @@
       "description": "Open-source Android camera application focused on static photography",
       "language": "Kotlin",
       "category": "Lainnya",
-      "starred_at": "2026-11-29T22:18:54Z"
+      "starred_at": "2026-11-29T22:18:54Z",
+      "stars": 848
     },
     {
       "full_name": "likelikeslike/ViPERFX_RE",
@@ -1842,7 +2071,8 @@
       "description": "Reverse Engineering of ViPER4Android FX",
       "language": "C",
       "category": "Dev Tool, Library & Desain",
-      "starred_at": "2026-11-27T14:53:51Z"
+      "starred_at": "2026-11-27T14:53:51Z",
+      "stars": 468
     },
     {
       "full_name": "AlirezaParsi/COPG",
@@ -1850,7 +2080,8 @@
       "description": "Advanced Android Customization & Spoofing: per-app device, CPU, GPU, Android ID, IMEI, SIM and GPS spoofing, 120 FPS unlocker. Zygisk module for KernelSU, Magisk and APatch.",
       "language": "JavaScript",
       "category": "Android Root & Mod",
-      "starred_at": "2026-11-27T12:11:10Z"
+      "starred_at": "2026-11-27T12:11:10Z",
+      "stars": 462
     },
     {
       "full_name": "acidanthera/OpenCorePkg",
@@ -1858,7 +2089,8 @@
       "description": "OpenCore bootloader",
       "language": "C",
       "category": "Android Root & Mod",
-      "starred_at": "2026-11-27T09:11:56Z"
+      "starred_at": "2026-11-27T09:11:56Z",
+      "stars": 15763
     },
     {
       "full_name": "hoangsvit/google-ai",
@@ -1866,7 +2098,8 @@
       "description": "A terminal toolkit for Windows and macOS to inspect Google AI Pro offers through Android, ADB, Frida and Google Play. The shared Textual dashboard uses a PowerShell/Python launcher on Windows and a native Python adapter on macOS.",
       "language": "Python",
       "category": "AI, Agent & Skill",
-      "starred_at": "2026-11-27T08:36:44Z"
+      "starred_at": "2026-11-27T08:36:44Z",
+      "stars": 1374
     },
     {
       "full_name": "kuloryan1/dell-7210-hackintosh",
@@ -1874,7 +2107,8 @@
       "description": "OpenCore EFI, dokumentasi pengujian, dan panduan lengkap Hackintosh untuk Dell Latitude 7210 2-in-1 (macOS Sonoma & Sequoia)",
       "language": "ASL",
       "category": "OS, Hackintosh & Emulasi",
-      "starred_at": "2026-11-27T00:40:15Z"
+      "starred_at": "2026-11-27T00:40:15Z",
+      "stars": 1
     },
     {
       "full_name": "HuhDept/WinRust",
@@ -1882,7 +2116,8 @@
       "description": "Windows shell replacement in Rust: taskbar, file manager, NTFS search, task manager, disk cleaner. One installer exe.",
       "language": "Rust",
       "category": "Ricing & Desktop UI",
-      "starred_at": "2026-11-26T22:19:43Z"
+      "starred_at": "2026-11-26T22:19:43Z",
+      "stars": 21756
     },
     {
       "full_name": "alesha-pro/llm.asm",
@@ -1890,7 +2125,8 @@
       "description": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/s, 64K ctx in 22 GB VRAM, Tiny C + hot-reload).",
       "language": "Assembly",
       "category": "AI, Agent & Skill",
-      "starred_at": "2026-11-26T15:38:33Z"
+      "starred_at": "2026-11-26T15:38:33Z",
+      "stars": 10003
     },
     {
       "full_name": "finktheartist/sakuga-vfx",
@@ -1898,7 +2134,8 @@
       "description": "Thirty-one ordinary UI controls that react like anime. One file each, no dependencies.",
       "language": "JavaScript",
       "category": "Dev Tool, Library & Desain",
-      "starred_at": "2026-11-26T15:32:38Z"
+      "starred_at": "2026-11-26T15:32:38Z",
+      "stars": 1776
     },
     {
       "full_name": "7wp81x/NRSuite",
@@ -1906,7 +2143,8 @@
       "description": "NRSuite a wireless security testing toolkit for Android with no root required. Uses a $3 ESP32 over USB to add Wi-Fi packet capture, WPA2/PMKID handshake grabbing, BLE HID keyboard injection, USB mass storage, and BadUSB payloads to any Android phone through Termux.",
       "language": "C++",
       "category": "Jaringan, Server & Keamanan",
-      "starred_at": "2026-11-26T13:32:27Z"
+      "starred_at": "2026-11-26T13:32:27Z",
+      "stars": 89
     },
     {
       "full_name": "craxid/kt-flasher",
@@ -1914,7 +2152,8 @@
       "description": "",
       "language": "Kotlin",
       "category": "Android Root & Mod",
-      "starred_at": "2026-11-26T11:51:30Z"
+      "starred_at": "2026-11-26T11:51:30Z",
+      "stars": 5
     },
     {
       "full_name": "craxid/mousike",
@@ -1922,7 +2161,8 @@
       "description": "",
       "language": "Kotlin",
       "category": "Media, Audio & Streaming",
-      "starred_at": "2026-11-26T11:51:13Z"
+      "starred_at": "2026-11-26T11:51:13Z",
+      "stars": 12
     },
     {
       "full_name": "craxid/gooshe-kun",
@@ -1930,7 +2170,8 @@
       "description": "Google Shell VPS Lifetime",
       "language": "Shell",
       "category": "Jaringan, Server & Keamanan",
-      "starred_at": "2026-11-26T11:50:23Z"
+      "starred_at": "2026-11-26T11:50:23Z",
+      "stars": 10
     },
     {
       "full_name": "james34602/JamesDSPManager",
@@ -1938,7 +2179,8 @@
       "description": "Audio DSP effects build on Android system framework layer. This is a repository contains a pack of high quality DSP algorithms specialized for audio processing.",
       "language": "C",
       "category": "Media, Audio & Streaming",
-      "starred_at": "2026-11-26T03:56:35Z"
+      "starred_at": "2026-11-26T03:56:35Z",
+      "stars": 1036
     },
     {
       "full_name": "likelikeslike/ViPERDSP",
@@ -1946,7 +2188,8 @@
       "description": "",
       "language": "C",
       "category": "Android Root & Mod",
-      "starred_at": "2026-11-26T03:44:32Z"
+      "starred_at": "2026-11-26T03:44:32Z",
+      "stars": 25
     },
     {
       "full_name": "4osme/QuickSwitch",
@@ -1954,7 +2197,8 @@
       "description": "",
       "language": "",
       "category": "Android Root & Mod",
-      "starred_at": "2026-11-26T03:40:33Z"
+      "starred_at": "2026-11-26T03:40:33Z",
+      "stars": 139
     },
     {
       "full_name": "skittles9823/QuickSwitch",
@@ -1962,7 +2206,8 @@
       "description": "",
       "language": "Shell",
       "category": "Android Root & Mod",
-      "starred_at": "2026-11-26T03:37:11Z"
+      "starred_at": "2026-11-26T03:37:11Z",
+      "stars": 1077
     },
     {
       "full_name": "timschneeb/RootlessJamesDSP",
@@ -1970,7 +2215,8 @@
       "description": "An implementation of the system-wide JamesDSP audio processing engine for non-rooted Android devices",
       "language": "C",
       "category": "Media, Audio & Streaming",
-      "starred_at": "2026-11-26T01:29:28Z"
+      "starred_at": "2026-11-26T01:29:28Z",
+      "stars": 1804
     },
     {
       "full_name": "rudrakshchatterjee3-creator/Jadoo-DSP",
@@ -1978,7 +2224,8 @@
       "description": "JadOO DSP — Android audio processing app with parametric EQ, Analog Bass, HDR Dynamics, Surround+, and more",
       "language": "Kotlin",
       "category": "Media, Audio & Streaming",
-      "starred_at": "2026-11-26T01:25:56Z"
+      "starred_at": "2026-11-26T01:25:56Z",
+      "stars": 95
     },
     {
       "full_name": "cyb3rl00m/prune-debloater",
@@ -1986,7 +2233,8 @@
       "description": "An opensource tool for Android devices to debloat and optimize them. Enhancing speed and privacy.",
       "language": "Kotlin",
       "category": "Android Root & Mod",
-      "starred_at": "2026-11-25T12:43:00Z"
+      "starred_at": "2026-11-25T12:43:00Z",
+      "stars": 510
     },
     {
       "full_name": "storytold/craft-anything",
@@ -1994,7 +2242,8 @@
       "description": "Craft Anything: understand how any software works, and craft your own.",
       "language": "Rust",
       "category": "Dev Tool, Library & Desain",
-      "starred_at": "2026-11-24T11:47:25Z"
+      "starred_at": "2026-11-24T11:47:25Z",
+      "stars": 57830
     },
     {
       "full_name": "KhanhNguyen9872/GLTools_mod_Xposed",
@@ -2002,7 +2251,8 @@
       "description": "Unlock Premium features for GLTools. With Xposed or without Xposed",
       "language": "Java",
       "category": "Android Root & Mod",
-      "starred_at": "2026-11-24T02:21:56Z"
+      "starred_at": "2026-11-24T02:21:56Z",
+      "stars": 25
     },
     {
       "full_name": "Ryuta290/VOID_ADB",
@@ -2010,7 +2260,8 @@
       "description": "Otimizador via Shizuku.",
       "language": "",
       "category": "Android Root & Mod",
-      "starred_at": "2026-11-24T02:21:38Z"
+      "starred_at": "2026-11-24T02:21:38Z",
+      "stars": 31
     },
     {
       "full_name": "7Mohan/mohalaboptimazation",
@@ -2018,7 +2269,8 @@
       "description": "⚡ Moha Lab Optimization — real Android gaming tweaks. Free, no ads. Download the APK from Releases.",
       "language": "",
       "category": "Android Root & Mod",
-      "starred_at": "2026-11-24T02:21:26Z"
+      "starred_at": "2026-11-24T02:21:26Z",
+      "stars": 40
     },
     {
       "full_name": "Zusyaku/Module-Magisk",
@@ -2026,7 +2278,8 @@
       "description": "For Root Android",
       "language": "Shell",
       "category": "Android Root & Mod",
-      "starred_at": "2026-11-24T02:21:14Z"
+      "starred_at": "2026-11-24T02:21:14Z",
+      "stars": 23
     },
     {
       "full_name": "Parivallalin/downloads",
@@ -2034,7 +2287,8 @@
       "description": "",
       "language": "HTML",
       "category": "Lainnya",
-      "starred_at": "2026-11-22T10:17:07Z"
+      "starred_at": "2026-11-22T10:17:07Z",
+      "stars": 11
     },
     {
       "full_name": "PerformanC/ReZygisk",
@@ -2042,7 +2296,8 @@
       "description": "Transparent implementation of Zygisk.",
       "language": "C",
       "category": "Android Root & Mod",
-      "starred_at": "2026-11-21T05:58:29Z"
+      "starred_at": "2026-11-21T05:58:29Z",
+      "stars": 4274
     },
     {
       "full_name": "Dr-TSNG/ZygiskNext",
@@ -2050,7 +2305,8 @@
       "description": "Standalone implementation of Zygisk",
       "language": "C",
       "category": "Android Root & Mod",
-      "starred_at": "2026-11-21T05:58:02Z"
+      "starred_at": "2026-11-21T05:58:02Z",
+      "stars": 11939
     },
     {
       "full_name": "Zackriya-Solutions/meetily",
@@ -2058,7 +2314,8 @@
       "description": "Privacy-first AI meeting note taker for Windows, macOS and Linux. Free, open source (MIT). On-device Whisper/Parakeet transcription and speaker diarization, no meeting bot. Open-source alternative to Granola, Otter and Fireflies. https://meetily.ai",
       "language": "Rust",
       "category": "AI, Agent & Skill",
-      "starred_at": "2026-11-20T02:22:32Z"
+      "starred_at": "2026-11-20T02:22:32Z",
+      "stars": 33887
     },
     {
       "full_name": "WaEnhancerX/WaEnhancer",
@@ -2066,7 +2323,8 @@
       "description": "WhatsApp tools for Android",
       "language": "Kotlin",
       "category": "Android Root & Mod",
-      "starred_at": "2026-11-20T01:17:17Z"
+      "starred_at": "2026-11-20T01:17:17Z",
+      "stars": 720
     },
     {
       "full_name": "holdmysocks/latitude-7320-detachable-hackintosh",
@@ -2074,7 +2332,8 @@
       "description": "macOS 26 Tahoe on the Dell Latitude 7320 Detachable (Tiger Lake, OpenCore 1.0.7) - plus a controlled negative result on Iris Xe 9A40 acceleration",
       "language": "C",
       "category": "OS, Hackintosh & Emulasi",
-      "starred_at": "2026-11-18T03:09:47Z"
+      "starred_at": "2026-11-18T03:09:47Z",
+      "stars": 5
     },
     {
       "full_name": "RoutineMiku/apkstart",
@@ -2082,7 +2341,8 @@
       "description": "Windows 上的安卓应用运行器：双击 APK 即装，应用以独立窗口与桌面图标运行，自持 QEMU 运行时",
       "language": "JavaScript",
       "category": "OS, Hackintosh & Emulasi",
-      "starred_at": "2026-11-17T19:11:16Z"
+      "starred_at": "2026-11-17T19:11:16Z",
+      "stars": 14182
     },
     {
       "full_name": "anefzaoui/misterdownloadmanager",
@@ -2090,7 +2350,8 @@
       "description": "misterdownloadmanager: The ultimate open-source, clean-room download manager written from scratch in pure Rust for Windows, Mac, and Linux",
       "language": "Rust",
       "category": "Media, Audio & Streaming",
-      "starred_at": "2026-11-12T01:56:34Z"
+      "starred_at": "2026-11-12T01:56:34Z",
+      "stars": 28560
     },
     {
       "full_name": "morluto/rea",
@@ -2098,7 +2359,8 @@
       "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
       "language": "TypeScript",
       "category": "Dev Tool, Library & Desain",
-      "starred_at": "2026-11-10T07:56:29Z"
+      "starred_at": "2026-11-10T07:56:29Z",
+      "stars": 518232
     },
     {
       "full_name": "FRCHN-GSTN/MenulisCep4t",
@@ -2106,7 +2368,8 @@
       "description": "Engine dokumen akademik Indonesia untuk AI Agents: preset kampus build Typst+Pandoc, penyunting EYD V/KBBI, deteksi pola AI, cek rujukan OpenAlex/Crossref, MCP server. Gabungan dari github.com/muadzhdz/laporan-generator + github.com/nothinx/naskah-id + github.com/blader/humanizer (MIT).",
       "language": "Python",
       "category": "Riset & Akademik",
-      "starred_at": "2026-11-10T07:52:02Z"
+      "starred_at": "2026-11-10T07:52:02Z",
+      "stars": 116
     },
     {
       "full_name": "Imbad0202/academic-research-skills",
@@ -2114,7 +2377,8 @@
       "description": "Academic Research Skills for Claude Code: research → write → review → revise → finalize",
       "language": "Python",
       "category": "Riset & Akademik",
-      "starred_at": "2026-11-10T07:50:54Z"
+      "starred_at": "2026-11-10T07:50:54Z",
+      "stars": 62292
     },
     {
       "full_name": "apissaj/humanizer-id",
@@ -2122,7 +2386,8 @@
       "description": "Editorial guide for Indonesian academic writing: reduce cliches, clarify structure, and preserve meaning",
       "language": "Python",
       "category": "Riset & Akademik",
-      "starred_at": "2026-11-10T07:50:06Z"
+      "starred_at": "2026-11-10T07:50:06Z",
+      "stars": 304
     },
     {
       "full_name": "amarashaff/LiquidMac",
@@ -2130,7 +2395,8 @@
       "description": "Menu bar, Dynamic Island, Dock & Launchpad gaya macOS (Liquid Glass) untuk Windows 11",
       "language": "C#",
       "category": "Ricing & Desktop UI",
-      "starred_at": "2026-11-10T07:48:50Z"
+      "starred_at": "2026-11-10T07:48:50Z",
+      "stars": 10
     },
     {
       "full_name": "ade1256/google-ai-pro-farming-2-years",
@@ -2138,7 +2404,8 @@
       "description": "",
       "language": "Python",
       "category": "AI, Agent & Skill",
-      "starred_at": "2026-11-08T02:56:06Z"
+      "starred_at": "2026-11-08T02:56:06Z",
+      "stars": 177
     },
     {
       "full_name": "TeamBitChord/BitChord",
@@ -2146,7 +2413,8 @@
       "description": "BitChord - A modern YouTube music client with clean aesthetics inspired from Apple Music",
       "language": "Kotlin",
       "category": "Media, Audio & Streaming",
-      "starred_at": "2026-11-07T02:55:43Z"
+      "starred_at": "2026-11-07T02:55:43Z",
+      "stars": 9560
     },
     {
       "full_name": "lzhoang2801/OpCore-Simplify",
@@ -2154,7 +2422,8 @@
       "description": "A tool designed to simplify the creation of OpenCore EFI",
       "language": "Python",
       "category": "OS, Hackintosh & Emulasi",
-      "starred_at": "2026-11-06T22:41:40Z"
+      "starred_at": "2026-11-06T22:41:40Z",
+      "stars": 7997
     },
     {
       "full_name": "thtbee/nectarlink",
@@ -2162,7 +2431,8 @@
       "description": "Your Android phone and your PC, working as one. Windows, Mac and Linux. Local-first, end-to-end encrypted, no account.",
       "language": "Rust",
       "category": "Aplikasi & Utilitas",
-      "starred_at": "2026-11-02T10:11:46Z"
+      "starred_at": "2026-11-02T10:11:46Z",
+      "stars": 11562
     },
     {
       "full_name": "sp00nznet/recomp-launcher",
@@ -2170,7 +2440,8 @@
       "description": "The installer for a sp00nznet recomp: here's my game, Build, here's my recomp. One per game, built from its launcher.json; Windows, Linux, macOS.",
       "language": "Go",
       "category": "Lainnya",
-      "starred_at": "2026-11-01T21:53:50Z"
+      "starred_at": "2026-11-01T21:53:50Z",
+      "stars": 222
     },
     {
       "full_name": "Yujonpradhananga/Persona-Quickshell",
@@ -2178,7 +2449,8 @@
       "description": "Persona 3 Reload Quickshell theme for Hyprland",
       "language": "QML",
       "category": "Ricing & Desktop UI",
-      "starred_at": "2026-11-01T06:08:28Z"
+      "starred_at": "2026-11-01T06:08:28Z",
+      "stars": 1246
     },
     {
       "full_name": "palincat/gama",
@@ -2186,7 +2458,8 @@
       "description": "Graphics API Manager for Android (GAMA)",
       "language": "Kotlin",
       "category": "Android Root & Mod",
-      "starred_at": "2026-10-30T14:48:40Z"
+      "starred_at": "2026-10-30T14:48:40Z",
+      "stars": 503
     },
     {
       "full_name": "FortoGraphy/prism-download-manager",
@@ -2194,7 +2467,8 @@
       "description": "Free, open-source IDM alternative for Windows, macOS and Linux — up to 32 connections, browser integration, video & MP3 downloads, torrents, crash-safe resume.",
       "language": "Rust",
       "category": "Media, Audio & Streaming",
-      "starred_at": "2026-10-29T23:35:29Z"
+      "starred_at": "2026-10-29T23:35:29Z",
+      "stars": 8547
     },
     {
       "full_name": "net-merge/net-merge",
@@ -2202,7 +2476,8 @@
       "description": "Use all your internet connections at once on Windows, macOS, Linux and Android: per-connection load balancing over Wi-Fi, Ethernet, mobile data and phone tethers",
       "language": "Go",
       "category": "Jaringan, Server & Keamanan",
-      "starred_at": "2026-10-27T06:29:52Z"
+      "starred_at": "2026-10-27T06:29:52Z",
+      "stars": 5427
     },
     {
       "full_name": "DEVIROYrus/gatefold-foobar2000",
@@ -2210,7 +2485,8 @@
       "description": "Turns foobar2000 into a modern, full-featured music player.",
       "language": "",
       "category": "Media, Audio & Streaming",
-      "starred_at": "2026-10-23T03:06:49Z"
+      "starred_at": "2026-10-23T03:06:49Z",
+      "stars": 216
     },
     {
       "full_name": "megabitsenmzq/OSWarp",
@@ -2218,7 +2494,8 @@
       "description": "Reboot into another OS with one click. Especially useful for Win/Linux dual-boot.",
       "language": "Python",
       "category": "OS, Hackintosh & Emulasi",
-      "starred_at": "2026-10-15T02:53:24Z"
+      "starred_at": "2026-10-15T02:53:24Z",
+      "stars": 108
     },
     {
       "full_name": "ntdevlabs/nano11",
@@ -2226,7 +2503,8 @@
       "description": "Script to build possibly the most trimmed-down Windows 11 experience.",
       "language": "PowerShell",
       "category": "OS, Hackintosh & Emulasi",
-      "starred_at": "2026-10-12T00:26:22Z"
+      "starred_at": "2026-10-12T00:26:22Z",
+      "stars": 1863
     },
     {
       "full_name": "ntdevlabs/tiny11builder",
@@ -2234,7 +2512,8 @@
       "description": "WinUI app for building smaller, customized Windows 11 images.",
       "language": "C#",
       "category": "Aplikasi & Utilitas",
-      "starred_at": "2026-10-12T00:26:17Z"
+      "starred_at": "2026-10-12T00:26:17Z",
+      "stars": 23360
     },
     {
       "full_name": "storytold/photocraft",
@@ -2242,7 +2521,8 @@
       "description": "PhotoCraft: An open-source photo editor written from scratch in pure Rust",
       "language": "Rust",
       "category": "Media, Audio & Streaming",
-      "starred_at": "2026-10-10T01:47:16Z"
+      "starred_at": "2026-10-10T01:47:16Z",
+      "stars": 87149
     },
     {
       "full_name": "zeroa234/ryza-ai-revive",
@@ -2250,7 +2530,8 @@
       "description": "Ryza AI companion. Bring your own LLM/TTS. 莱莎 AI 陪伴，自填大模型与语音。",
       "language": "JavaScript",
       "category": "AI, Agent & Skill",
-      "starred_at": "2026-10-06T23:30:09Z"
+      "starred_at": "2026-10-06T23:30:09Z",
+      "stars": 229
     },
     {
       "full_name": "mrk9091/SmartBypass",
@@ -2258,7 +2539,8 @@
       "description": "",
       "language": "Shell",
       "category": "Jaringan, Server & Keamanan",
-      "starred_at": "2026-10-06T06:58:02Z"
+      "starred_at": "2026-10-06T06:58:02Z",
+      "stars": 16
     },
     {
       "full_name": "jms830/VivaldiMods",
@@ -2266,7 +2548,8 @@
       "description": "Arc-style theming for Vivaldi Browser with web configurator",
       "language": "JavaScript",
       "category": "Ricing & Desktop UI",
-      "starred_at": "2026-10-05T13:17:33Z"
+      "starred_at": "2026-10-05T13:17:33Z",
+      "stars": 3
     },
     {
       "full_name": "PaRr0tBoY/Awesome-Vivaldi",
@@ -2274,7 +2557,8 @@
       "description": "The hands-down best Vivaldi modpack to recreate the Zen/Arc browser Vibe.",
       "language": "JavaScript",
       "category": "Ricing & Desktop UI",
-      "starred_at": "2026-10-05T13:17:28Z"
+      "starred_at": "2026-10-05T13:17:28Z",
+      "stars": 302
     },
     {
       "full_name": "R0STEFAN/Vivaldi-Tree-Style-Tabs",
@@ -2282,7 +2566,8 @@
       "description": "Full custom vertical tab sidebar rendered directly inside Vivaldi UI, Tree tabs with parent/child relationships",
       "language": "JavaScript",
       "category": "Ricing & Desktop UI",
-      "starred_at": "2026-10-05T13:17:24Z"
+      "starred_at": "2026-10-05T13:17:24Z",
+      "stars": 87
     },
     {
       "full_name": "LSPosed/LSPrivilege",
@@ -2290,7 +2575,8 @@
       "description": "Modular kernel privilege-escalation app for Android",
       "language": "C++",
       "category": "Android Root & Mod",
-      "starred_at": "2026-10-05T10:36:43Z"
+      "starred_at": "2026-10-05T10:36:43Z",
+      "stars": 3709
     },
     {
       "full_name": "awesome-android-root/awesome-android-root",
@@ -2298,7 +2584,8 @@
       "description": "Discover best root apps, Magisk, KernelSu & LSPosed(xposed) modules & rooting guides",
       "language": "TypeScript",
       "category": "Android Root & Mod",
-      "starred_at": "2026-10-05T10:29:34Z"
+      "starred_at": "2026-10-05T10:29:34Z",
+      "stars": 7118
     },
     {
       "full_name": "Rev4N1/GPhotosUnlimited",
@@ -2306,7 +2593,8 @@
       "description": "Unlimited Google Photos Magisk Module works with Zygisk",
       "language": "C++",
       "category": "Android Root & Mod",
-      "starred_at": "2026-10-04T16:14:32Z"
+      "starred_at": "2026-10-04T16:14:32Z",
+      "stars": 514
     },
     {
       "full_name": "maeldotdev/palwyn",
@@ -2314,7 +2602,8 @@
       "description": "Your Android phone on your Windows PC. Local-first: no cloud, no account. Calls, messages, notifications, photos, files, clipboard and more.",
       "language": "C#",
       "category": "Aplikasi & Utilitas",
-      "starred_at": "2026-10-01T10:34:50Z"
+      "starred_at": "2026-10-01T10:34:50Z",
+      "stars": 5
     },
     {
       "full_name": "vianziro/Whatsapp-Dekstop",
@@ -2322,7 +2611,8 @@
       "description": "WhatsApp Desk is a fast, ultra-lightweight, privacy-respecting desktop client for WhatsApp Web. Built with native operating system web engines — WebKit on macOS, WebView2 on Windows, and WebKitGTK on Linux. Zero Electron bloat • Zero telemetry • Zero message relay servers • Complete local privacy.",
       "language": "Go",
       "category": "Aplikasi & Utilitas",
-      "starred_at": "2026-09-28T04:15:27Z"
+      "starred_at": "2026-09-28T04:15:27Z",
+      "stars": 241
     },
     {
       "full_name": "xdreizein666/getcontact-cli",
@@ -2330,7 +2620,8 @@
       "description": "GetContact CLI adalah project Python untuk melakukan lookup nomor telepon lewat API GetContact, tanpa aplikasi Android dan tanpa browser.",
       "language": "Python",
       "category": "Jaringan, Server & Keamanan",
-      "starred_at": "2026-09-28T04:15:15Z"
+      "starred_at": "2026-09-28T04:15:15Z",
+      "stars": 838
     },
     {
       "full_name": "Kotatsu-Redo/Kotatsu-Redo",
@@ -2338,7 +2629,8 @@
       "description": "Manga reader for Android",
       "language": "Kotlin",
       "category": "Aplikasi & Utilitas",
-      "starred_at": "2026-09-28T03:59:11Z"
+      "starred_at": "2026-09-28T03:59:11Z",
+      "stars": 1195
     },
     {
       "full_name": "miqdadbadjuber/anti-slop",
@@ -2346,7 +2638,8 @@
       "description": "Rules for an AI coding agent to filter out generic AI-generated UI designs, text, and code.",
       "language": "Python",
       "category": "AI, Agent & Skill",
-      "starred_at": "2026-09-28T02:31:07Z"
+      "starred_at": "2026-09-28T02:31:07Z",
+      "stars": 12161
     },
     {
       "full_name": "Adytm404/whatsapp-web.view",
@@ -2354,7 +2647,8 @@
       "description": "Lightweight Windows desktop wrapper for WhatsApp Web, built with Go and Microsoft Edge WebView2.",
       "language": "Go",
       "category": "Aplikasi & Utilitas",
-      "starred_at": "2026-09-28T01:47:02Z"
+      "starred_at": "2026-09-28T01:47:02Z",
+      "stars": 105
     },
     {
       "full_name": "j-hc/revanced-magisk-module",
@@ -2362,7 +2656,8 @@
       "description": "Extensive ReVanced builder. Builds both modules and APKs. Updated daily.",
       "language": "Shell",
       "category": "Android Root & Mod",
-      "starred_at": "2026-09-25T04:01:07Z"
+      "starred_at": "2026-09-25T04:01:07Z",
+      "stars": 7818
     },
     {
       "full_name": "bilawalsidhu/gods-eye-view",
@@ -2370,7 +2665,8 @@
       "description": "God's Eye View: a spy satellite simulator in your browser, except the data is real. Live open source spatial intelligence on a photorealistic 3D globe. Official site: godseyeview.ai",
       "language": "JavaScript",
       "category": "Dev Tool, Library & Desain",
-      "starred_at": "2026-09-06T00:51:44Z"
+      "starred_at": "2026-09-06T00:51:44Z",
+      "stars": 70893
     },
     {
       "full_name": "Universal-Debloater-Alliance/universal-android-debloater-next-generation",
@@ -2378,7 +2674,8 @@
       "description": "Cross-platform GUI written in Rust using ADB to debloat non-rooted Android devices. Improve your privacy, the security and battery life of your device.",
       "language": "Rust",
       "category": "Android Root & Mod",
-      "starred_at": "2026-08-04T06:30:54Z"
+      "starred_at": "2026-08-04T06:30:54Z",
+      "stars": 11030
     },
     {
       "full_name": "Automattic/harper",
@@ -2386,7 +2683,8 @@
       "description": "Offline, privacy-first grammar checker. Fast, open-source, Rust-powered",
       "language": "Rust",
       "category": "Dev Tool, Library & Desain",
-      "starred_at": "2026-07-23T22:21:28Z"
+      "starred_at": "2026-07-23T22:21:28Z",
+      "stars": 18747
     },
     {
       "full_name": "mornyeapp/Mornye",
@@ -2394,7 +2692,8 @@
       "description": "Mobile music utility built with Flutter and Rust. High-quality audio management for your personal library. open source, no ads, no subscription.",
       "language": "Dart",
       "category": "Media, Audio & Streaming",
-      "starred_at": "2026-07-20T04:18:34Z"
+      "starred_at": "2026-07-20T04:18:34Z",
+      "stars": 9150
     },
     {
       "full_name": "Kurohiko-id/Kurohiko-Stream-kit-AIO",
@@ -2402,7 +2701,8 @@
       "description": "Aplikasi Sounboard, Video Meme untuk Streamer.",
       "language": "HTML",
       "category": "Media, Audio & Streaming",
-      "starred_at": "2026-03-05T06:56:40Z"
+      "starred_at": "2026-03-05T06:56:40Z",
+      "stars": 15
     }
   ]
 }
