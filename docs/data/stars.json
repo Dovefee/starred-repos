@@ -1,9 +1,137 @@
 {
   "metadata": {
-    "total_repositories": 284,
-    "last_updated": "2026-12-31T05:23:15.028931Z"
+    "total_repositories": 300,
+    "last_updated": "2026-12-31T18:39:34.355806Z"
   },
   "repositories": [
+    {
+      "full_name": "Rivervisual/mini-os-mobile",
+      "url": "https://github.com/Rivervisual/mini-os-mobile",
+      "description": "Mini OS Mobile — native Rust mobile OS, pure-Rust DockDroid Android runtime, and device/SoC porting definitions",
+      "language": "Rust",
+      "category": "Dev Tool, Library & Desain",
+      "starred_at": "2026-12-31T18:25:49Z"
+    },
+    {
+      "full_name": "MorpheApp/morphe-patcher",
+      "url": "https://github.com/MorpheApp/morphe-patcher",
+      "description": "Patcher for Morphe",
+      "language": "Kotlin",
+      "category": "Android Root & Mod",
+      "starred_at": "2026-12-31T10:16:31Z"
+    },
+    {
+      "full_name": "MorpheApp/morphe-desktop",
+      "url": "https://github.com/MorpheApp/morphe-desktop",
+      "description": "Morphe desktop patching tool",
+      "language": "Kotlin",
+      "category": "Android Root & Mod",
+      "starred_at": "2026-12-31T10:16:23Z"
+    },
+    {
+      "full_name": "MorpheApp/morphe-manager",
+      "url": "https://github.com/MorpheApp/morphe-manager",
+      "description": "Morphe app patcher for Android",
+      "language": "Kotlin",
+      "category": "Android Root & Mod",
+      "starred_at": "2026-12-31T10:16:15Z"
+    },
+    {
+      "full_name": "MorpheApp/morphe-patches",
+      "url": "https://github.com/MorpheApp/morphe-patches",
+      "description": "Morphe Patches",
+      "language": "Java",
+      "category": "Android Root & Mod",
+      "starred_at": "2026-12-31T10:16:07Z"
+    },
+    {
+      "full_name": "MorpheApp/morphe-microg",
+      "url": "https://github.com/MorpheApp/morphe-microg",
+      "description": "GmsCore fork for Morphe patched apps",
+      "language": "Java",
+      "category": "Android Root & Mod",
+      "starred_at": "2026-12-31T10:15:59Z"
+    },
+    {
+      "full_name": "BxiiDN/iDroMac",
+      "url": "https://github.com/BxiiDN/iDroMac",
+      "description": "",
+      "language": "Rust",
+      "category": "Lainnya",
+      "starred_at": "2026-12-31T09:29:54Z"
+    },
+    {
+      "full_name": "HeyPuter/everything",
+      "url": "https://github.com/HeyPuter/everything",
+      "description": "We're rebuilding and open-sourcing the world’s software from scratch.",
+      "language": "JavaScript",
+      "category": "Lainnya",
+      "starred_at": "2026-12-31T07:43:46Z"
+    },
+    {
+      "full_name": "s-kris/transfuse",
+      "url": "https://github.com/s-kris/transfuse",
+      "description": "A 1.9 MB API client for Mac, Windows and Linux. Imports Postman and Bruno collections. No account. Written in Blood.",
+      "language": "Python",
+      "category": "Aplikasi & Utilitas",
+      "starred_at": "2026-12-31T07:01:21Z"
+    },
+    {
+      "full_name": "togg53192-cmd/jailbreaks",
+      "url": "https://github.com/togg53192-cmd/jailbreaks",
+      "description": "LIST OF ALL MY JAILBREAKS",
+      "language": "",
+      "category": "Lainnya",
+      "starred_at": "2026-12-31T05:53:34Z"
+    },
+    {
+      "full_name": "blader/humanizer",
+      "url": "https://github.com/blader/humanizer",
+      "description": "Agent skill that removes signs of AI-generated writing from text",
+      "language": "",
+      "category": "Riset & Akademik",
+      "starred_at": "2026-12-31T05:53:05Z"
+    },
+    {
+      "full_name": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "language": "Shell",
+      "category": "Lainnya",
+      "starred_at": "2026-12-31T05:52:46Z"
+    },
+    {
+      "full_name": "Alishahryar1/free-claude-code",
+      "url": "https://github.com/Alishahryar1/free-claude-code",
+      "description": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
+      "language": "Python",
+      "category": "Dev Tool, Library & Desain",
+      "starred_at": "2026-12-31T05:50:28Z"
+    },
+    {
+      "full_name": "anomalyco/switchblade",
+      "url": "https://github.com/anomalyco/switchblade",
+      "description": "A native keyboard launcher for macOS, Windows, and Linux, written in Blood.",
+      "language": "C",
+      "category": "Aplikasi & Utilitas",
+      "starred_at": "2026-12-31T05:46:13Z"
+    },
+    {
+      "full_name": "hajir-dev/voicerust",
+      "url": "https://github.com/hajir-dev/voicerust",
+      "description": "",
+      "language": "Rust",
+      "category": "Lainnya",
+      "starred_at": "2026-12-31T05:46:10Z"
+    },
+    {
+      "full_name": "mosyahi/mydevice",
+      "url": "https://github.com/mosyahi/mydevice",
+      "description": "Lightweight open-source Windows desktop suite for real-time system monitoring, safe storage cleaning, and local security auditing — built with Rust & Tauri v2",
+      "language": "TypeScript",
+      "category": "Aplikasi & Utilitas",
+      "starred_at": "2026-12-31T05:43:31Z"
+    },
     {
       "full_name": "guillaumemeyer/watermarks-remover",
       "url": "https://github.com/guillaumemeyer/watermarks-remover",
@@ -1439,7 +1567,7 @@
     {
       "full_name": "mxhm11cr/WSM",
       "url": "https://github.com/mxhm11cr/WSM",
-      "description": "Run Mac apps on Windows in separate windows or use the full desktop in Mac mode. Generally stable with macOS Tahoe; macOS 27 remains experimental. Download only from the official repository: https://github.com/mxhm11cr/WSM/releases",
+      "description": "Run Mac apps across Windows monitors or use Mac mode. Choose shared folders, clipboard and keyboard behavior. Generally stable with macOS Tahoe; macOS 27 is experimental. Download only from the official repository: https://github.com/mxhm11cr/WSM/releases",
       "language": "C++",
       "category": "OS, Hackintosh & Emulasi",
       "starred_at": "2026-12-08T21:43:09Z"

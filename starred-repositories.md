@@ -1,47 +1,48 @@
 # Starred repositories
 
 Automatically synced from [@Dovefee's public GitHub stars](https://github.com/Dovefee?tab=stars).
-Total: **284** repositories · Latest star: **2026-12-31** (UTC) · Ordered from newest star to oldest.
+Total: **300** repositories · Latest star: **2026-12-31** (UTC) · Ordered from newest star to oldest.
 
 ## Ringkasan kategori
 
 | Kategori | Jumlah |
 | --- | ---: |
-| [Riset & Akademik](#riset-akademik) | 6 |
+| [Riset & Akademik](#riset-akademik) | 7 |
 | [AI, Agent & Skill](#ai-agent-skill) | 54 |
-| [Android Root & Mod](#android-root-mod) | 43 |
+| [Android Root & Mod](#android-root-mod) | 48 |
 | [OS, Hackintosh & Emulasi](#os-hackintosh-emulasi) | 23 |
 | [Ricing & Desktop UI](#ricing-desktop-ui) | 23 |
 | [Jaringan, Server & Keamanan](#jaringan-server-keamanan) | 20 |
 | [Media, Audio & Streaming](#media-audio-streaming) | 30 |
-| [Dev Tool, Library & Desain](#dev-tool-library-desain) | 19 |
-| [Aplikasi & Utilitas](#aplikasi-utilitas) | 46 |
-| [Lainnya](#lainnya) | 20 |
+| [Dev Tool, Library & Desain](#dev-tool-library-desain) | 21 |
+| [Aplikasi & Utilitas](#aplikasi-utilitas) | 49 |
+| [Lainnya](#lainnya) | 25 |
 
 ## Baru Di-star (15 Terbaru)
 
 | Repository | Description | Language | Starred (UTC) |
 | --- | --- | --- | --- |
-| [guillaumemeyer/watermarks-remover](https://github.com/guillaumemeyer/watermarks-remover) | A privacy-first app that strips AI watermarks from content you own. | Python | 2026-12-31 |
-| [hardikpandya/stop-slop](https://github.com/hardikpandya/stop-slop) | A skill file for removing AI tells from prose | — | 2026-12-31 |
-| [HKUSTDial/Supervisor-Skills](https://github.com/HKUSTDial/Supervisor-Skills) | 将博导十年科研经验炼化为可直接调用的 AI 技能。从 Idea 构思到论文投稿，你的 AI 科研副导师。 | Python | 2026-12-31 |
-| [obra/superpowers](https://github.com/obra/superpowers) | An agentic skills framework & software development methodology that works. | Shell | 2026-12-31 |
-| [zen-browser/desktop](https://github.com/zen-browser/desktop) | Welcome to a calmer internet | C++ | 2026-12-31 |
-| [ardia-browser/ardia](https://github.com/ardia-browser/ardia) | Free, open-source Chromium browser with a vertical sidebar, uBlock Origin, and a CLI for your own agents. Mac, Windows, Linux, iOS & Android. | Rust | 2026-12-31 |
-| [crabrowser/cra](https://github.com/crabrowser/cra) | The open-source Arc replacement for macOS, and Arc Search's on iPhone (App Store). Spaces, pinned tabs, split view, Little Windows and Arc's shortcuts on Chromium, with your Arc sidebar imported in one go. | Swift | 2026-12-31 |
-| [BetonBertulang/Template-Tesis-Magister](https://github.com/BetonBertulang/Template-Tesis-Magister) | — | TeX | 2026-12-31 |
-| [fuzionix/muse-os](https://github.com/fuzionix/muse-os) | A desktop-style Muse Space with files, terminal, editor, previews, and live system status. | — | 2026-12-31 |
-| [WindySha/WinDroid](https://github.com/WindySha/WinDroid) | Run unmodified Windows 10 Mobile (ARM64) natively on Android, inside an ordinary app. No root, no virtual machine. | C++ | 2026-12-31 |
-| [anthropics/skills](https://github.com/anthropics/skills) | Public repository for Agent Skills | Python | 2026-12-30 |
-| [K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | Turn any AI agent into an AI Scientist. The #1 Agent Skills library for science, used by 250,000+ scientists worldwide. 177 ready-to-use validated skills plus 100+ scientific databases covering biology, chemistry, medicine, and drug discovery. Compatible with Cursor, Claude Code, Codex, Pi, Antigravity, and the open Agent Skills standard. | Python | 2026-12-30 |
-| [KodekaTeam/superior-skills](https://github.com/KodekaTeam/superior-skills) | Build smarter. Work superior. An opinionated rule set for AI coding agents to create original interfaces, compelling content, and production-ready code. | PowerShell | 2026-12-30 |
-| [dypras666/SigerOS](https://github.com/dypras666/SigerOS) | Alpha, not for production. A small desktop operating system for ARM64 computers, written in Rust on the Armbian kernel. | Rust | 2026-12-30 |
-| [Larcel09/larcclipper-pro](https://github.com/Larcel09/larcclipper-pro) | AI-powered desktop video clipper that turns long videos into vertical shorts with smart reframing, animated captions, and GPU rendering. | Python | 2026-12-30 |
+| [Rivervisual/mini-os-mobile](https://github.com/Rivervisual/mini-os-mobile) | Mini OS Mobile — native Rust mobile OS, pure-Rust DockDroid Android runtime, and device/SoC porting definitions | Rust | 2026-12-31 |
+| [MorpheApp/morphe-patcher](https://github.com/MorpheApp/morphe-patcher) | Patcher for Morphe | Kotlin | 2026-12-31 |
+| [MorpheApp/morphe-desktop](https://github.com/MorpheApp/morphe-desktop) | Morphe desktop patching tool | Kotlin | 2026-12-31 |
+| [MorpheApp/morphe-manager](https://github.com/MorpheApp/morphe-manager) | Morphe app patcher for Android | Kotlin | 2026-12-31 |
+| [MorpheApp/morphe-patches](https://github.com/MorpheApp/morphe-patches) | Morphe Patches | Java | 2026-12-31 |
+| [MorpheApp/morphe-microg](https://github.com/MorpheApp/morphe-microg) | GmsCore fork for Morphe patched apps | Java | 2026-12-31 |
+| [BxiiDN/iDroMac](https://github.com/BxiiDN/iDroMac) | — | Rust | 2026-12-31 |
+| [HeyPuter/everything](https://github.com/HeyPuter/everything) | We're rebuilding and open-sourcing the world’s software from scratch. | JavaScript | 2026-12-31 |
+| [s-kris/transfuse](https://github.com/s-kris/transfuse) | A 1.9 MB API client for Mac, Windows and Linux. Imports Postman and Bruno collections. No account. Written in Blood. | Python | 2026-12-31 |
+| [togg53192-cmd/jailbreaks](https://github.com/togg53192-cmd/jailbreaks) | LIST OF ALL MY JAILBREAKS | — | 2026-12-31 |
+| [blader/humanizer](https://github.com/blader/humanizer) | Agent skill that removes signs of AI-generated writing from text | — | 2026-12-31 |
+| [mattpocock/skills](https://github.com/mattpocock/skills) | Skills for Real Engineers. Straight from my .agents directory. | Shell | 2026-12-31 |
+| [Alishahryar1/free-claude-code](https://github.com/Alishahryar1/free-claude-code) | Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly) | Python | 2026-12-31 |
+| [anomalyco/switchblade](https://github.com/anomalyco/switchblade) | A native keyboard launcher for macOS, Windows, and Linux, written in Blood. | C | 2026-12-31 |
+| [hajir-dev/voicerust](https://github.com/hajir-dev/voicerust) | — | Rust | 2026-12-31 |
 
 ## Riset & Akademik
 
 | Repository | Description | Language | Starred (UTC) |
 | --- | --- | --- | --- |
+| [blader/humanizer](https://github.com/blader/humanizer) | Agent skill that removes signs of AI-generated writing from text | — | 2026-12-31 |
 | [dipqi/warganetizer](https://github.com/dipqi/warganetizer) | Skill AI untuk menulis ulang teks jadi bahasa warganet Indonesia di Threads, X, Facebook Groups, dan komentar TikTok. Turunan humanizer-indonesia. Untuk Claude, juga ChatGPT, Gemini, dan AI lain. | Python | 2026-12-30 |
 | [triwifarma-commits/sitaka-academic-research-suite](https://github.com/triwifarma-commits/sitaka-academic-research-suite) | Zero-hallucination academic research suite for researchers & AI agents. Query 25 scholarly databases, verify DOIs, audit citations, draft papers, and export publication-ready DOCX via MCP & CLI. | Python | 2026-12-25 |
 | [fandiplay/Makalah-Builder](https://github.com/fandiplay/Makalah-Builder) | Aplikasi web sederhana untuk menyusun makalah sekolah (SMA) dan perguruan tinggi langsung dari browser, dengan format dokumen yang konsisten dan pratinjau sebelum diekspor. | JavaScript | 2026-12-19 |
@@ -116,6 +117,11 @@ Total: **284** repositories · Latest star: **2026-12-31** (UTC) · Ordered from
 
 | Repository | Description | Language | Starred (UTC) |
 | --- | --- | --- | --- |
+| [MorpheApp/morphe-patcher](https://github.com/MorpheApp/morphe-patcher) | Patcher for Morphe | Kotlin | 2026-12-31 |
+| [MorpheApp/morphe-desktop](https://github.com/MorpheApp/morphe-desktop) | Morphe desktop patching tool | Kotlin | 2026-12-31 |
+| [MorpheApp/morphe-manager](https://github.com/MorpheApp/morphe-manager) | Morphe app patcher for Android | Kotlin | 2026-12-31 |
+| [MorpheApp/morphe-patches](https://github.com/MorpheApp/morphe-patches) | Morphe Patches | Java | 2026-12-31 |
+| [MorpheApp/morphe-microg](https://github.com/MorpheApp/morphe-microg) | GmsCore fork for Morphe patched apps | Java | 2026-12-31 |
 | [zhinea/tinydroid](https://github.com/zhinea/tinydroid) | An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser. | Rust | 2026-12-29 |
 | [daboynb/developer-verifier-placeholder](https://github.com/daboynb/developer-verifier-placeholder) | Empty APK placeholder for Android Developer Verifier (bypass install restrictions) | Shell | 2026-12-28 |
 | [BhargavPalan/DisableFlagSecureZygisk](https://github.com/BhargavPalan/DisableFlagSecureZygisk) | Standalone Zygisk module that enables screenshots and screen recording in FLAG_SECURE apps and blocks screenshot/recording detection. No LSPosed required. Supports Android 12+ on KernelSU, FinaSU, Magisk and APatch | C++ | 2026-12-24 |
@@ -179,7 +185,7 @@ Total: **284** repositories · Latest star: **2026-12-31** (UTC) · Ordered from
 | [omacom/omarchy](https://github.com/omacom/omarchy) | Beautiful, Modern & Opinionated Linux | Shell | 2026-12-12 |
 | [LiberNT/LiberNT](https://github.com/LiberNT/LiberNT) | A free Windows-compatible Operating System | C | 2026-12-11 |
 | [alpersamur3/asoft-ios-android](https://github.com/alpersamur3/asoft-ios-android) | Run iOS 27, macOS and watchOS on an Android phone, on its own chip. No PC, no root. | Java | 2026-12-10 |
-| [mxhm11cr/WSM](https://github.com/mxhm11cr/WSM) | Run Mac apps on Windows in separate windows or use the full desktop in Mac mode. Generally stable with macOS Tahoe; macOS 27 remains experimental. Download only from the official repository: https://github.com/mxhm11cr/WSM/releases | C++ | 2026-12-08 |
+| [mxhm11cr/WSM](https://github.com/mxhm11cr/WSM) | Run Mac apps across Windows monitors or use Mac mode. Choose shared folders, clipboard and keyboard behavior. Generally stable with macOS Tahoe; macOS 27 is experimental. Download only from the official repository: https://github.com/mxhm11cr/WSM/releases | C++ | 2026-12-08 |
 | [waydroid-helper/waydroid-helper](https://github.com/waydroid-helper/waydroid-helper) | — | Python | 2026-12-07 |
 | [atomsprout/vphone-windows](https://github.com/atomsprout/vphone-windows) | Run full iOS as a windowed app on x86-64 Windows: an emulated virtual iPhone on QEMU, GPU-rendered through Vulkan. | Swift | 2026-12-07 |
 | [AFK-surf/xnulinux](https://github.com/AFK-surf/xnulinux) | XNU as a loadable kernel module inside Linux (macOS personality for arm64 Linux) | C | 2026-12-02 |
@@ -290,6 +296,8 @@ Total: **284** repositories · Latest star: **2026-12-31** (UTC) · Ordered from
 
 | Repository | Description | Language | Starred (UTC) |
 | --- | --- | --- | --- |
+| [Rivervisual/mini-os-mobile](https://github.com/Rivervisual/mini-os-mobile) | Mini OS Mobile — native Rust mobile OS, pure-Rust DockDroid Android runtime, and device/SoC porting definitions | Rust | 2026-12-31 |
+| [Alishahryar1/free-claude-code](https://github.com/Alishahryar1/free-claude-code) | Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly) | Python | 2026-12-31 |
 | [ardia-browser/ardia](https://github.com/ardia-browser/ardia) | Free, open-source Chromium browser with a vertical sidebar, uBlock Origin, and a CLI for your own agents. Mac, Windows, Linux, iOS & Android. | Rust | 2026-12-31 |
 | [bitwarden/clients](https://github.com/bitwarden/clients) | Bitwarden client apps (web, browser extension, desktop, and cli). | TypeScript | 2026-12-30 |
 | [rokartur/rscode](https://github.com/rokartur/rscode) | Visual Studio Code, rebuilt in Rust | Rust | 2026-12-29 |
@@ -316,6 +324,9 @@ Total: **284** repositories · Latest star: **2026-12-31** (UTC) · Ordered from
 
 | Repository | Description | Language | Starred (UTC) |
 | --- | --- | --- | --- |
+| [s-kris/transfuse](https://github.com/s-kris/transfuse) | A 1.9 MB API client for Mac, Windows and Linux. Imports Postman and Bruno collections. No account. Written in Blood. | Python | 2026-12-31 |
+| [anomalyco/switchblade](https://github.com/anomalyco/switchblade) | A native keyboard launcher for macOS, Windows, and Linux, written in Blood. | C | 2026-12-31 |
+| [mosyahi/mydevice](https://github.com/mosyahi/mydevice) | Lightweight open-source Windows desktop suite for real-time system monitoring, safe storage cleaning, and local security auditing — built with Rust & Tauri v2 | TypeScript | 2026-12-31 |
 | [guillaumemeyer/watermarks-remover](https://github.com/guillaumemeyer/watermarks-remover) | A privacy-first app that strips AI watermarks from content you own. | Python | 2026-12-31 |
 | [zen-browser/desktop](https://github.com/zen-browser/desktop) | Welcome to a calmer internet | C++ | 2026-12-31 |
 | [crabrowser/cra](https://github.com/crabrowser/cra) | The open-source Arc replacement for macOS, and Arc Search's on iPhone (App Store). Spaces, pinned tabs, split view, Little Windows and Arc's shortcuts on Chromium, with your Arc sidebar imported in one go. | Swift | 2026-12-31 |
@@ -369,6 +380,11 @@ Total: **284** repositories · Latest star: **2026-12-31** (UTC) · Ordered from
 
 | Repository | Description | Language | Starred (UTC) |
 | --- | --- | --- | --- |
+| [BxiiDN/iDroMac](https://github.com/BxiiDN/iDroMac) | — | Rust | 2026-12-31 |
+| [HeyPuter/everything](https://github.com/HeyPuter/everything) | We're rebuilding and open-sourcing the world’s software from scratch. | JavaScript | 2026-12-31 |
+| [togg53192-cmd/jailbreaks](https://github.com/togg53192-cmd/jailbreaks) | LIST OF ALL MY JAILBREAKS | — | 2026-12-31 |
+| [mattpocock/skills](https://github.com/mattpocock/skills) | Skills for Real Engineers. Straight from my .agents directory. | Shell | 2026-12-31 |
+| [hajir-dev/voicerust](https://github.com/hajir-dev/voicerust) | — | Rust | 2026-12-31 |
 | [hardikpandya/stop-slop](https://github.com/hardikpandya/stop-slop) | A skill file for removing AI tells from prose | — | 2026-12-31 |
 | [HKUSTDial/Supervisor-Skills](https://github.com/HKUSTDial/Supervisor-Skills) | 将博导十年科研经验炼化为可直接调用的 AI 技能。从 Idea 构思到论文投稿，你的 AI 科研副导师。 | Python | 2026-12-31 |
 | [BetonBertulang/Template-Tesis-Magister](https://github.com/BetonBertulang/Template-Tesis-Magister) | — | TeX | 2026-12-31 |
