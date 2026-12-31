@@ -1,9 +1,17 @@
 {
   "metadata": {
-    "total_repositories": 281,
-    "last_updated": "2026-12-31T04:03:09.586503Z"
+    "total_repositories": 282,
+    "last_updated": "2026-12-31T04:16:17.844082Z"
   },
   "repositories": [
+    {
+      "full_name": "HKUSTDial/Supervisor-Skills",
+      "url": "https://github.com/HKUSTDial/Supervisor-Skills",
+      "description": "将博导十年科研经验炼化为可直接调用的 AI 技能。从 Idea 构思到论文投稿，你的 AI 科研副导师。",
+      "language": "Python",
+      "category": "Lainnya",
+      "starred_at": "2026-12-31T04:14:17Z"
+    },
     {
       "full_name": "obra/superpowers",
       "url": "https://github.com/obra/superpowers",
@@ -471,7 +479,7 @@
     {
       "full_name": "rlaope/oh-my-hermes",
       "url": "https://github.com/rlaope/oh-my-hermes",
-      "description": "⚚ The engineering intelligence packages built for hermes-agent",
+      "description": "⚚ The coding intelligence packages built for you",
       "language": "Python",
       "category": "AI, Agent & Skill",
       "starred_at": "2026-12-28T06:47:24Z"
