@@ -1,9 +1,25 @@
 {
   "metadata": {
-    "total_repositories": 282,
-    "last_updated": "2026-12-31T04:16:17.844082Z"
+    "total_repositories": 284,
+    "last_updated": "2026-12-31T05:23:15.028931Z"
   },
   "repositories": [
+    {
+      "full_name": "guillaumemeyer/watermarks-remover",
+      "url": "https://github.com/guillaumemeyer/watermarks-remover",
+      "description": "A privacy-first app that strips AI watermarks from content you own.",
+      "language": "Python",
+      "category": "Aplikasi & Utilitas",
+      "starred_at": "2026-12-31T05:21:13Z"
+    },
+    {
+      "full_name": "hardikpandya/stop-slop",
+      "url": "https://github.com/hardikpandya/stop-slop",
+      "description": "A skill file for removing AI tells from prose",
+      "language": "",
+      "category": "Lainnya",
+      "starred_at": "2026-12-31T05:20:42Z"
+    },
     {
       "full_name": "HKUSTDial/Supervisor-Skills",
       "url": "https://github.com/HKUSTDial/Supervisor-Skills",
@@ -479,7 +495,7 @@
     {
       "full_name": "rlaope/oh-my-hermes",
       "url": "https://github.com/rlaope/oh-my-hermes",
-      "description": "⚚ The coding intelligence packages built for you",
+      "description": "⚚ The coding agent, memory and desktop built for hermes",
       "language": "Python",
       "category": "AI, Agent & Skill",
       "starred_at": "2026-12-28T06:47:24Z"

@@ -1,7 +1,7 @@
 # Starred repositories
 
 Automatically synced from [@Dovefee's public GitHub stars](https://github.com/Dovefee?tab=stars).
-Total: **282** repositories · Latest star: **2026-12-31** (UTC) · Ordered from newest star to oldest.
+Total: **284** repositories · Latest star: **2026-12-31** (UTC) · Ordered from newest star to oldest.
 
 ## Ringkasan kategori
 
@@ -15,13 +15,15 @@ Total: **282** repositories · Latest star: **2026-12-31** (UTC) · Ordered from
 | [Jaringan, Server & Keamanan](#jaringan-server-keamanan) | 20 |
 | [Media, Audio & Streaming](#media-audio-streaming) | 30 |
 | [Dev Tool, Library & Desain](#dev-tool-library-desain) | 19 |
-| [Aplikasi & Utilitas](#aplikasi-utilitas) | 45 |
-| [Lainnya](#lainnya) | 19 |
+| [Aplikasi & Utilitas](#aplikasi-utilitas) | 46 |
+| [Lainnya](#lainnya) | 20 |
 
 ## Baru Di-star (15 Terbaru)
 
 | Repository | Description | Language | Starred (UTC) |
 | --- | --- | --- | --- |
+| [guillaumemeyer/watermarks-remover](https://github.com/guillaumemeyer/watermarks-remover) | A privacy-first app that strips AI watermarks from content you own. | Python | 2026-12-31 |
+| [hardikpandya/stop-slop](https://github.com/hardikpandya/stop-slop) | A skill file for removing AI tells from prose | — | 2026-12-31 |
 | [HKUSTDial/Supervisor-Skills](https://github.com/HKUSTDial/Supervisor-Skills) | 将博导十年科研经验炼化为可直接调用的 AI 技能。从 Idea 构思到论文投稿，你的 AI 科研副导师。 | Python | 2026-12-31 |
 | [obra/superpowers](https://github.com/obra/superpowers) | An agentic skills framework & software development methodology that works. | Shell | 2026-12-31 |
 | [zen-browser/desktop](https://github.com/zen-browser/desktop) | Welcome to a calmer internet | C++ | 2026-12-31 |
@@ -35,8 +37,6 @@ Total: **282** repositories · Latest star: **2026-12-31** (UTC) · Ordered from
 | [KodekaTeam/superior-skills](https://github.com/KodekaTeam/superior-skills) | Build smarter. Work superior. An opinionated rule set for AI coding agents to create original interfaces, compelling content, and production-ready code. | PowerShell | 2026-12-30 |
 | [dypras666/SigerOS](https://github.com/dypras666/SigerOS) | Alpha, not for production. A small desktop operating system for ARM64 computers, written in Rust on the Armbian kernel. | Rust | 2026-12-30 |
 | [Larcel09/larcclipper-pro](https://github.com/Larcel09/larcclipper-pro) | AI-powered desktop video clipper that turns long videos into vertical shorts with smart reframing, animated captions, and GPU rendering. | Python | 2026-12-30 |
-| [Rover1218/PixelPerch](https://github.com/Rover1218/PixelPerch) | A Dynamic Island and a glass dock (taskbar replacement) for Windows 11 and Windows 10, on x64 and ARM64: music, calendar, file shelf, clipboard and more. One small file, written in Rust. | Rust | 2026-12-30 |
-| [oentoro/autoclipper](https://github.com/oentoro/autoclipper) | — | TypeScript | 2026-12-30 |
 
 ## Riset & Akademik
 
@@ -68,7 +68,7 @@ Total: **282** repositories · Latest star: **2026-12-31** (UTC) · Ordered from
 | [monid-ai/monid](https://github.com/monid-ai/monid) | Monid - OpenRouter for agent tools. Join our community at https://discord.gg/rQzztcgJV8 | TypeScript | 2026-12-29 |
 | [EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything) | Find what's slow, test a fix in a private copy and prove the time saved, with the diff and the memory cost. CLI, MCP server and plugin for coding agents. | Rust | 2026-12-28 |
 | [rustyardorg/rustyard](https://github.com/rustyardorg/rustyard) | Free, open-source app store and package manager for Rust apps. Includes an MCP server for AI agents, a REST API and an open registry. | Rust | 2026-12-28 |
-| [rlaope/oh-my-hermes](https://github.com/rlaope/oh-my-hermes) | ⚚ The coding intelligence packages built for you | Python | 2026-12-28 |
+| [rlaope/oh-my-hermes](https://github.com/rlaope/oh-my-hermes) | ⚚ The coding agent, memory and desktop built for hermes | Python | 2026-12-28 |
 | [obsidianmd/obsidian-skills](https://github.com/obsidianmd/obsidian-skills) | Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas. | Shell | 2026-12-28 |
 | [fxrnands/kisalora-animation](https://github.com/fxrnands/kisalora-animation) | Skill Claude untuk membuat short animasi kartun 2.5D berbahasa Indonesia: dari ide, naskah, dan storyboard sampai video siap render, lengkap dengan subtitle dan thumbnail. | JavaScript | 2026-12-26 |
 | [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) | Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store. | Python | 2026-12-25 |
@@ -316,6 +316,7 @@ Total: **282** repositories · Latest star: **2026-12-31** (UTC) · Ordered from
 
 | Repository | Description | Language | Starred (UTC) |
 | --- | --- | --- | --- |
+| [guillaumemeyer/watermarks-remover](https://github.com/guillaumemeyer/watermarks-remover) | A privacy-first app that strips AI watermarks from content you own. | Python | 2026-12-31 |
 | [zen-browser/desktop](https://github.com/zen-browser/desktop) | Welcome to a calmer internet | C++ | 2026-12-31 |
 | [crabrowser/cra](https://github.com/crabrowser/cra) | The open-source Arc replacement for macOS, and Arc Search's on iPhone (App Store). Spaces, pinned tabs, split view, Little Windows and Arc's shortcuts on Chromium, with your Arc sidebar imported in one go. | Swift | 2026-12-31 |
 | [WindySha/WinDroid](https://github.com/WindySha/WinDroid) | Run unmodified Windows 10 Mobile (ARM64) natively on Android, inside an ordinary app. No root, no virtual machine. | C++ | 2026-12-31 |
@@ -368,6 +369,7 @@ Total: **282** repositories · Latest star: **2026-12-31** (UTC) · Ordered from
 
 | Repository | Description | Language | Starred (UTC) |
 | --- | --- | --- | --- |
+| [hardikpandya/stop-slop](https://github.com/hardikpandya/stop-slop) | A skill file for removing AI tells from prose | — | 2026-12-31 |
 | [HKUSTDial/Supervisor-Skills](https://github.com/HKUSTDial/Supervisor-Skills) | 将博导十年科研经验炼化为可直接调用的 AI 技能。从 Idea 构思到论文投稿，你的 AI 科研副导师。 | Python | 2026-12-31 |
 | [BetonBertulang/Template-Tesis-Magister](https://github.com/BetonBertulang/Template-Tesis-Magister) | — | TeX | 2026-12-31 |
 | [dypras666/SigerOS](https://github.com/dypras666/SigerOS) | Alpha, not for production. A small desktop operating system for ARM64 computers, written in Rust on the Armbian kernel. | Rust | 2026-12-30 |
