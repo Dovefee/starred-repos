@@ -9,6 +9,8 @@ const elements = {
   sort: document.querySelector("#sort-select"),
   chips: document.querySelector("#category-chips"),
   pinnedToggle: document.querySelector("#pinned-toggle"),
+  gridView: document.querySelector("#grid-view"),
+  listView: document.querySelector("#list-view"),
   results: document.querySelector("#results-count"),
   saveStatus: document.querySelector("#save-status"),
   grid: document.querySelector("#repo-grid"),
@@ -24,6 +26,7 @@ const elements = {
 let repositories = [];
 let selectedCategory = "";
 let showPinnedOnly = false;
+let viewMode = "grid";
 let savedState = loadSavedState();
 let saveTimer;
 
@@ -91,7 +94,13 @@ function renderFilters() {
     if (repo.language) languages.add(repo.language);
   }
 
-  elements.chips.replaceChildren(elements.chips.querySelector("[data-category='']"));
+  const allChip = elements.chips.querySelector("[data-category='']");
+  allChip.textContent = `Semua · ${repositories.length}`;
+  allChip.addEventListener("click", () => {
+    selectedCategory = "";
+    render();
+  });
+  elements.chips.replaceChildren(allChip);
   for (const [category, count] of [...categories.entries()].sort(([a], [b]) => a.localeCompare(b, "id"))) {
     elements.chips.append(buildChip(category, count));
   }
@@ -133,8 +142,28 @@ function createRepoCard(repo) {
   link.target = "_blank";
   link.rel = "noreferrer";
   link.textContent = repo.full_name;
+
+  const actions = document.createElement("div");
+  actions.className = "repo-actions";
+  const copy = document.createElement("button");
+  copy.className = "repo-action";
+  copy.type = "button";
+  copy.textContent = "⧉";
+  copy.title = "Copy URL";
+  copy.setAttribute("aria-label", `Copy URL ${repo.full_name}`);
+  copy.addEventListener("click", async () => {
+    try {
+      await navigator.clipboard.writeText(repo.url);
+      elements.saveStatus.textContent = "URL berhasil disalin";
+      clearTimeout(saveTimer);
+      saveTimer = setTimeout(() => { elements.saveStatus.textContent = ""; }, 1800);
+    } catch (error) {
+      console.error("URL tidak dapat disalin:", error);
+      elements.saveStatus.textContent = "Gagal menyalin URL";
+    }
+  });
   const pin = document.createElement("button");
-  pin.className = "pin-button";
+  pin.className = "repo-action";
   pin.type = "button";
   pin.setAttribute("aria-label", `${isPinned(repo.full_name) ? "Lepas pin" : "Pin"} ${repo.full_name}`);
   pin.setAttribute("aria-pressed", String(isPinned(repo.full_name)));
@@ -147,7 +176,8 @@ function createRepoCard(repo) {
     persistSavedState();
     render();
   });
-  head.append(link, pin);
+  actions.append(copy, pin);
+  head.append(link, actions);
   card.append(head);
 
   const description = document.createElement("p");
@@ -158,12 +188,21 @@ function createRepoCard(repo) {
 
   const meta = document.createElement("div");
   meta.className = "repo-meta";
-  for (const value of [repo.category, repo.language].filter(Boolean)) {
-    const tag = document.createElement("span");
-    tag.className = "repo-tag";
-    tag.textContent = value;
-    meta.append(tag);
+  if (repo.language) {
+    const language = document.createElement("span");
+    language.className = "language";
+    const dot = document.createElement("span");
+    dot.className = "language-dot";
+    dot.style.setProperty("--language-color", languageColor(repo.language));
+    const label = document.createElement("span");
+    label.textContent = repo.language;
+    language.append(dot, label);
+    meta.append(language);
   }
+  const category = document.createElement("span");
+  category.className = "repo-tag";
+  category.textContent = repo.category;
+  meta.append(category);
   const date = document.createElement("span");
   date.className = "repo-date";
   date.textContent = formatDate(repo.starred_at);
@@ -171,32 +210,74 @@ function createRepoCard(repo) {
   card.append(meta);
 
   const noteWrap = document.createElement("div");
-  noteWrap.className = "note-wrap";
-  const noteLabel = document.createElement("label");
-  noteLabel.className = "note-label";
-  noteLabel.textContent = "Catatan pribadi";
+  noteWrap.className = "note-row";
+  const noteToggle = document.createElement("button");
+  noteToggle.className = "note-toggle";
+  noteToggle.type = "button";
+  noteToggle.setAttribute("aria-expanded", "false");
+  noteToggle.textContent = savedState.notes[repo.full_name] ? "Catatan tersimpan" : "Catatan";
+  if (savedState.notes[repo.full_name]) {
+    noteToggle.classList.add("has-note");
+    const indicator = document.createElement("span");
+    indicator.className = "note-indicator";
+    indicator.setAttribute("aria-label", "Memiliki catatan");
+    noteToggle.prepend(indicator);
+  }
   const note = document.createElement("textarea");
   note.className = "repo-note";
   note.rows = 1;
   note.maxLength = 500;
   note.placeholder = "Tambahkan catatan singkat...";
   note.setAttribute("aria-label", `Catatan untuk ${repo.full_name}`);
+  note.hidden = true;
   note.value = savedState.notes[repo.full_name] || "";
-  noteLabel.htmlFor = `note-${encodeURIComponent(repo.full_name)}`;
-  note.id = noteLabel.htmlFor;
+  noteToggle.addEventListener("click", () => {
+    note.hidden = !note.hidden;
+    noteToggle.setAttribute("aria-expanded", String(!note.hidden));
+    if (!note.hidden) note.focus();
+  });
   note.addEventListener("input", () => {
     if (note.value.trim()) savedState.notes[repo.full_name] = note.value;
     else delete savedState.notes[repo.full_name];
+    noteToggle.replaceChildren();
+    if (note.value.trim()) {
+      const indicator = document.createElement("span");
+      indicator.className = "note-indicator";
+      indicator.setAttribute("aria-label", "Memiliki catatan");
+      noteToggle.append(indicator, document.createTextNode("Catatan tersimpan"));
+      noteToggle.classList.add("has-note");
+    } else {
+      noteToggle.textContent = "Catatan";
+      noteToggle.classList.remove("has-note");
+    }
     persistSavedState();
   });
-  noteWrap.append(noteLabel, note);
+  noteWrap.append(noteToggle, note);
   card.append(noteWrap);
   return card;
+}
+
+function languageColor(language) {
+  const known = {
+    JavaScript: "#f1e05a", TypeScript: "#3178c6", Python: "#3572a5",
+    Rust: "#dea584", Go: "#00add8", Java: "#b07219", Kotlin: "#a97bff",
+    "C++": "#f34b7d", C: "#555555", HTML: "#e34c26", CSS: "#663399",
+    Shell: "#89e051", Swift: "#f05138", Ruby: "#701516", PHP: "#4f5d95",
+  };
+  if (known[language]) return known[language];
+  let hash = 0;
+  for (const character of language) hash = (hash * 31 + character.charCodeAt(0)) | 0;
+  return `hsl(${Math.abs(hash) % 360} 55% 62%)`;
 }
 
 function render() {
   const visible = visibleRepositories();
   elements.grid.replaceChildren(...visible.map(createRepoCard));
+  elements.grid.classList.toggle("is-list", viewMode === "list");
+  elements.gridView.classList.toggle("is-active", viewMode === "grid");
+  elements.listView.classList.toggle("is-active", viewMode === "list");
+  elements.gridView.setAttribute("aria-pressed", String(viewMode === "grid"));
+  elements.listView.setAttribute("aria-pressed", String(viewMode === "list"));
   elements.results.textContent = `Menampilkan ${visible.length} dari ${repositories.length} repositori`;
   elements.empty.hidden = visible.length > 0;
   elements.grid.hidden = visible.length === 0;
@@ -279,6 +360,14 @@ elements.language.addEventListener("change", render);
 elements.sort.addEventListener("change", render);
 elements.pinnedToggle.addEventListener("click", () => {
   showPinnedOnly = !showPinnedOnly;
+  render();
+});
+elements.gridView.addEventListener("click", () => {
+  viewMode = "grid";
+  render();
+});
+elements.listView.addEventListener("click", () => {
+  viewMode = "list";
   render();
 });
 elements.clear.addEventListener("click", () => {
