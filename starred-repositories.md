@@ -1,42 +1,42 @@
 # Starred repositories
 
 Automatically synced from [@Dovefee's public GitHub stars](https://github.com/Dovefee?tab=stars).
-Total: **300** repositories · Latest star: **2026-12-31** (UTC) · Ordered from newest star to oldest.
+Total: **310** repositories · Latest star: **2027-01-01** (UTC) · Ordered from newest star to oldest.
 
 ## Ringkasan kategori
 
 | Kategori | Jumlah |
 | --- | ---: |
 | [Riset & Akademik](#riset-akademik) | 7 |
-| [AI, Agent & Skill](#ai-agent-skill) | 54 |
+| [AI, Agent & Skill](#ai-agent-skill) | 58 |
 | [Android Root & Mod](#android-root-mod) | 48 |
 | [OS, Hackintosh & Emulasi](#os-hackintosh-emulasi) | 23 |
 | [Ricing & Desktop UI](#ricing-desktop-ui) | 23 |
-| [Jaringan, Server & Keamanan](#jaringan-server-keamanan) | 20 |
+| [Jaringan, Server & Keamanan](#jaringan-server-keamanan) | 21 |
 | [Media, Audio & Streaming](#media-audio-streaming) | 30 |
 | [Dev Tool, Library & Desain](#dev-tool-library-desain) | 21 |
 | [Aplikasi & Utilitas](#aplikasi-utilitas) | 49 |
-| [Lainnya](#lainnya) | 25 |
+| [Lainnya](#lainnya) | 30 |
 
 ## Baru Di-star (15 Terbaru)
 
 | Repository | Description | Language | Starred (UTC) |
 | --- | --- | --- | --- |
+| [PandhuWibowo/asia-3d-assets](https://github.com/PandhuWibowo/asia-3d-assets) | Free 3D assets of everyday Indonesia: ojol riders, motorbikes, market stalls, and more. Game-ready GLB for Godot, Unity, Unreal, and Blender. | Python | 2027-01-01 |
+| [Silent-Protocol-Inc/SilentFiles](https://github.com/Silent-Protocol-Inc/SilentFiles) | A self-hosted file manager with a retro CRT interface. Browse, edit, and share files from your own machine. | JavaScript | 2026-12-31 |
+| [chalidade/character-3d](https://github.com/chalidade/character-3d) | — | Python | 2026-12-31 |
+| [mmuhammadmaulana/pawpal](https://github.com/mmuhammadmaulana/pawpal) | A tiny animated pet that follows your cursor anywhere on Windows. 10 cute pets, toys, snacks and sounds. Free, lightweight and offline. Built with Rust. | Rust | 2026-12-31 |
+| [sagara-ds/ui-skill](https://github.com/sagara-ds/ui-skill) | AI agent skill that eliminates generic 'AI-generated' UI using 6 core UX principles: hierarchy, spacing, type scale, semantic color, thumb zone, and micro-interactions. | — | 2026-12-31 |
+| [oktin-labs/oktin](https://github.com/oktin-labs/oktin) | Ultra-lightweight pure-Rust headless AI inference engine with native GPU kernels — direct SafeTensors, zero-conversion, private by default. | Rust | 2026-12-31 |
+| [emilkowalski/skills](https://github.com/emilkowalski/skills) | Skills for Designers and Engineers. | Markdown | 2026-12-31 |
+| [pbakaus/impeccable](https://github.com/pbakaus/impeccable) | The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships. | Rust | 2026-12-31 |
+| [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) | Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages | JavaScript | 2026-12-31 |
+| [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | An AI skill that provides design intelligence for building professional UI/UX across multiple platforms. | Python | 2026-12-31 |
 | [Rivervisual/mini-os-mobile](https://github.com/Rivervisual/mini-os-mobile) | Mini OS Mobile — native Rust mobile OS, pure-Rust DockDroid Android runtime, and device/SoC porting definitions | Rust | 2026-12-31 |
 | [MorpheApp/morphe-patcher](https://github.com/MorpheApp/morphe-patcher) | Patcher for Morphe | Kotlin | 2026-12-31 |
 | [MorpheApp/morphe-desktop](https://github.com/MorpheApp/morphe-desktop) | Morphe desktop patching tool | Kotlin | 2026-12-31 |
 | [MorpheApp/morphe-manager](https://github.com/MorpheApp/morphe-manager) | Morphe app patcher for Android | Kotlin | 2026-12-31 |
 | [MorpheApp/morphe-patches](https://github.com/MorpheApp/morphe-patches) | Morphe Patches | Java | 2026-12-31 |
-| [MorpheApp/morphe-microg](https://github.com/MorpheApp/morphe-microg) | GmsCore fork for Morphe patched apps | Java | 2026-12-31 |
-| [BxiiDN/iDroMac](https://github.com/BxiiDN/iDroMac) | — | Rust | 2026-12-31 |
-| [HeyPuter/everything](https://github.com/HeyPuter/everything) | We're rebuilding and open-sourcing the world’s software from scratch. | JavaScript | 2026-12-31 |
-| [s-kris/transfuse](https://github.com/s-kris/transfuse) | A 1.9 MB API client for Mac, Windows and Linux. Imports Postman and Bruno collections. No account. Written in Blood. | Python | 2026-12-31 |
-| [togg53192-cmd/jailbreaks](https://github.com/togg53192-cmd/jailbreaks) | LIST OF ALL MY JAILBREAKS | — | 2026-12-31 |
-| [blader/humanizer](https://github.com/blader/humanizer) | Agent skill that removes signs of AI-generated writing from text | — | 2026-12-31 |
-| [mattpocock/skills](https://github.com/mattpocock/skills) | Skills for Real Engineers. Straight from my .agents directory. | Shell | 2026-12-31 |
-| [Alishahryar1/free-claude-code](https://github.com/Alishahryar1/free-claude-code) | Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly) | Python | 2026-12-31 |
-| [anomalyco/switchblade](https://github.com/anomalyco/switchblade) | A native keyboard launcher for macOS, Windows, and Linux, written in Blood. | C | 2026-12-31 |
-| [hajir-dev/voicerust](https://github.com/hajir-dev/voicerust) | — | Rust | 2026-12-31 |
 
 ## Riset & Akademik
 
@@ -56,6 +56,10 @@ Total: **300** repositories · Latest star: **2026-12-31** (UTC) · Ordered from
 
 | Repository | Description | Language | Starred (UTC) |
 | --- | --- | --- | --- |
+| [sagara-ds/ui-skill](https://github.com/sagara-ds/ui-skill) | AI agent skill that eliminates generic 'AI-generated' UI using 6 core UX principles: hierarchy, spacing, type scale, semantic color, thumb zone, and micro-interactions. | — | 2026-12-31 |
+| [oktin-labs/oktin](https://github.com/oktin-labs/oktin) | Ultra-lightweight pure-Rust headless AI inference engine with native GPU kernels — direct SafeTensors, zero-conversion, private by default. | Rust | 2026-12-31 |
+| [pbakaus/impeccable](https://github.com/pbakaus/impeccable) | The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships. | Rust | 2026-12-31 |
+| [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) | Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages | JavaScript | 2026-12-31 |
 | [obra/superpowers](https://github.com/obra/superpowers) | An agentic skills framework & software development methodology that works. | Shell | 2026-12-31 |
 | [fuzionix/muse-os](https://github.com/fuzionix/muse-os) | A desktop-style Muse Space with files, terminal, editor, previews, and live system status. | — | 2026-12-31 |
 | [anthropics/skills](https://github.com/anthropics/skills) | Public repository for Agent Skills | Python | 2026-12-30 |
@@ -67,7 +71,7 @@ Total: **300** repositories · Latest star: **2026-12-31** (UTC) · Ordered from
 | [minhdevtry/agy-byom](https://github.com/minhdevtry/agy-byom) | Independent open-source plugin for Google Antigravity backed by a local gateway: bring your own API keys, ChatGPT/Kiro subscriptions, or local runtimes into the model picker, Orchestrator/Executor, and /swarm. One-command install, no app patching. | Go | 2026-12-30 |
 | [github/copilot-cli](https://github.com/github/copilot-cli) | GitHub Copilot CLI brings the power of Copilot coding agent directly to your terminal. | Python | 2026-12-29 |
 | [monid-ai/monid](https://github.com/monid-ai/monid) | Monid - OpenRouter for agent tools. Join our community at https://discord.gg/rQzztcgJV8 | TypeScript | 2026-12-29 |
-| [EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything) | Find what's slow, test a fix in a private copy and prove the time saved, with the diff and the memory cost. CLI, MCP server and plugin for coding agents. | Rust | 2026-12-28 |
+| [EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything) | Fast Anything is an open-source profiler and code optimizer for developers and AI coding agents. | Rust | 2026-12-28 |
 | [rustyardorg/rustyard](https://github.com/rustyardorg/rustyard) | Free, open-source app store and package manager for Rust apps. Includes an MCP server for AI agents, a REST API and an open registry. | Rust | 2026-12-28 |
 | [rlaope/oh-my-hermes](https://github.com/rlaope/oh-my-hermes) | ⚚ The coding agent, memory and desktop built for hermes | Python | 2026-12-28 |
 | [obsidianmd/obsidian-skills](https://github.com/obsidianmd/obsidian-skills) | Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas. | Shell | 2026-12-28 |
@@ -232,6 +236,7 @@ Total: **300** repositories · Latest star: **2026-12-31** (UTC) · Ordered from
 
 | Repository | Description | Language | Starred (UTC) |
 | --- | --- | --- | --- |
+| [Silent-Protocol-Inc/SilentFiles](https://github.com/Silent-Protocol-Inc/SilentFiles) | A self-hosted file manager with a retro CRT interface. Browse, edit, and share files from your own machine. | JavaScript | 2026-12-31 |
 | [masadjie/djie-shell](https://github.com/masadjie/djie-shell) | SSH client native untuk macOS & Windows | Rust | 2026-12-30 |
 | [zenhosta/9drive](https://github.com/zenhosta/9drive) | 9Drive is a storage gateway web app for connecting multiple Google Drive accounts into one virtual storage dashboard. Users can connect Google Drive accounts, track quota, upload files, organize files with virtual folders, preview files, and let the backend route uploads to the Drive account with enough free space. | TypeScript | 2026-12-30 |
 | [PabloSoage/Rustify](https://github.com/PabloSoage/Rustify) | Music player for Android, Windows, Linux, macOS, iOS and the web (self-hosted): your Spotify library with audio backends of your choice, over a native Rust core and one Compose Multiplatform interface | Kotlin | 2026-12-26 |
@@ -276,7 +281,7 @@ Total: **300** repositories · Latest star: **2026-12-31** (UTC) · Ordered from
 | [InfinityLoop1308/PipePipe](https://github.com/InfinityLoop1308/PipePipe) | An open-source Android streaming client for YouTube, BiliBili, NicoNico and more, with powerful customization, content filtering and plugin support. | Shell | 2026-12-10 |
 | [grapedjuice/aeri](https://github.com/grapedjuice/aeri) | Fast, native YouTube Music desktop app for Windows, macOS and Linux, built in Rust. No Electron, synced karaoke lyrics, 30 themes. | Rust | 2026-12-10 |
 | [slayedkaito/smoothcam-web](https://github.com/slayedkaito/smoothcam-web) | — | TypeScript | 2026-12-08 |
-| [realidkroo/Mochy-Music](https://github.com/realidkroo/Mochy-Music) | A modern, cool, sleek music player. made with <3 | Kotlin | 2026-12-03 |
+| [The-Mochy-Projects/Mochy-Music](https://github.com/The-Mochy-Projects/Mochy-Music) | A modern, cool, sleek music player. made with <3 | Kotlin | 2026-12-03 |
 | [zenvyzenshiro/zenlink](https://github.com/zenvyzenshiro/zenlink) | ZenLink — Native iPhone, iPad & Android screen mirroring for Windows. 60fps on iPhone/iPad, up to 120fps on Android, H.264/H.265 hardware decode, full mouse & keyboard control, synced audio, OBS-ready capture, OCR copy (Alt+C), stealth dim. USB or Wi-Fi, no app on Android. | Rust | 2026-11-30 |
 | [craxid/mousike](https://github.com/craxid/mousike) | — | Kotlin | 2026-11-26 |
 | [james34602/JamesDSPManager](https://github.com/james34602/JamesDSPManager) | Audio DSP effects build on Android system framework layer. This is a repository contains a pack of high quality DSP algorithms specialized for audio processing. | C | 2026-11-26 |
@@ -380,6 +385,11 @@ Total: **300** repositories · Latest star: **2026-12-31** (UTC) · Ordered from
 
 | Repository | Description | Language | Starred (UTC) |
 | --- | --- | --- | --- |
+| [PandhuWibowo/asia-3d-assets](https://github.com/PandhuWibowo/asia-3d-assets) | Free 3D assets of everyday Indonesia: ojol riders, motorbikes, market stalls, and more. Game-ready GLB for Godot, Unity, Unreal, and Blender. | Python | 2027-01-01 |
+| [chalidade/character-3d](https://github.com/chalidade/character-3d) | — | Python | 2026-12-31 |
+| [mmuhammadmaulana/pawpal](https://github.com/mmuhammadmaulana/pawpal) | A tiny animated pet that follows your cursor anywhere on Windows. 10 cute pets, toys, snacks and sounds. Free, lightweight and offline. Built with Rust. | Rust | 2026-12-31 |
+| [emilkowalski/skills](https://github.com/emilkowalski/skills) | Skills for Designers and Engineers. | Markdown | 2026-12-31 |
+| [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | An AI skill that provides design intelligence for building professional UI/UX across multiple platforms. | Python | 2026-12-31 |
 | [BxiiDN/iDroMac](https://github.com/BxiiDN/iDroMac) | — | Rust | 2026-12-31 |
 | [HeyPuter/everything](https://github.com/HeyPuter/everything) | We're rebuilding and open-sourcing the world’s software from scratch. | JavaScript | 2026-12-31 |
 | [togg53192-cmd/jailbreaks](https://github.com/togg53192-cmd/jailbreaks) | LIST OF ALL MY JAILBREAKS | — | 2026-12-31 |
