@@ -1,42 +1,42 @@
 # Starred repositories
 
 Automatically synced from [@Dovefee's public GitHub stars](https://github.com/Dovefee?tab=stars).
-Total: **310** repositories · Latest star: **2027-01-01** (UTC) · Ordered from newest star to oldest.
+Total: **328** repositories · Latest star: **2027-01-02** (UTC) · Ordered from newest star to oldest.
 
 ## Ringkasan kategori
 
 | Kategori | Jumlah |
 | --- | ---: |
 | [Riset & Akademik](#riset-akademik) | 7 |
-| [AI, Agent & Skill](#ai-agent-skill) | 58 |
+| [AI, Agent & Skill](#ai-agent-skill) | 63 |
 | [Android Root & Mod](#android-root-mod) | 48 |
-| [OS, Hackintosh & Emulasi](#os-hackintosh-emulasi) | 23 |
+| [OS, Hackintosh & Emulasi](#os-hackintosh-emulasi) | 24 |
 | [Ricing & Desktop UI](#ricing-desktop-ui) | 23 |
-| [Jaringan, Server & Keamanan](#jaringan-server-keamanan) | 21 |
+| [Jaringan, Server & Keamanan](#jaringan-server-keamanan) | 22 |
 | [Media, Audio & Streaming](#media-audio-streaming) | 30 |
-| [Dev Tool, Library & Desain](#dev-tool-library-desain) | 21 |
-| [Aplikasi & Utilitas](#aplikasi-utilitas) | 49 |
-| [Lainnya](#lainnya) | 30 |
+| [Dev Tool, Library & Desain](#dev-tool-library-desain) | 24 |
+| [Aplikasi & Utilitas](#aplikasi-utilitas) | 52 |
+| [Lainnya](#lainnya) | 35 |
 
 ## Baru Di-star (15 Terbaru)
 
 | Repository | Description | Language | Starred (UTC) |
 | --- | --- | --- | --- |
-| [PandhuWibowo/asia-3d-assets](https://github.com/PandhuWibowo/asia-3d-assets) | Free 3D assets of everyday Indonesia: ojol riders, motorbikes, market stalls, and more. Game-ready GLB for Godot, Unity, Unreal, and Blender. | Python | 2027-01-01 |
-| [Silent-Protocol-Inc/SilentFiles](https://github.com/Silent-Protocol-Inc/SilentFiles) | A self-hosted file manager with a retro CRT interface. Browse, edit, and share files from your own machine. | JavaScript | 2026-12-31 |
-| [chalidade/character-3d](https://github.com/chalidade/character-3d) | — | Python | 2026-12-31 |
-| [mmuhammadmaulana/pawpal](https://github.com/mmuhammadmaulana/pawpal) | A tiny animated pet that follows your cursor anywhere on Windows. 10 cute pets, toys, snacks and sounds. Free, lightweight and offline. Built with Rust. | Rust | 2026-12-31 |
-| [sagara-ds/ui-skill](https://github.com/sagara-ds/ui-skill) | AI agent skill that eliminates generic 'AI-generated' UI using 6 core UX principles: hierarchy, spacing, type scale, semantic color, thumb zone, and micro-interactions. | — | 2026-12-31 |
-| [oktin-labs/oktin](https://github.com/oktin-labs/oktin) | Ultra-lightweight pure-Rust headless AI inference engine with native GPU kernels — direct SafeTensors, zero-conversion, private by default. | Rust | 2026-12-31 |
-| [emilkowalski/skills](https://github.com/emilkowalski/skills) | Skills for Designers and Engineers. | Markdown | 2026-12-31 |
-| [pbakaus/impeccable](https://github.com/pbakaus/impeccable) | The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships. | Rust | 2026-12-31 |
-| [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) | Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages | JavaScript | 2026-12-31 |
-| [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | An AI skill that provides design intelligence for building professional UI/UX across multiple platforms. | Python | 2026-12-31 |
-| [Rivervisual/mini-os-mobile](https://github.com/Rivervisual/mini-os-mobile) | Mini OS Mobile — native Rust mobile OS, pure-Rust DockDroid Android runtime, and device/SoC porting definitions | Rust | 2026-12-31 |
-| [MorpheApp/morphe-patcher](https://github.com/MorpheApp/morphe-patcher) | Patcher for Morphe | Kotlin | 2026-12-31 |
-| [MorpheApp/morphe-desktop](https://github.com/MorpheApp/morphe-desktop) | Morphe desktop patching tool | Kotlin | 2026-12-31 |
-| [MorpheApp/morphe-manager](https://github.com/MorpheApp/morphe-manager) | Morphe app patcher for Android | Kotlin | 2026-12-31 |
-| [MorpheApp/morphe-patches](https://github.com/MorpheApp/morphe-patches) | Morphe Patches | Java | 2026-12-31 |
+| [MarcelinoBudiman/make-disney-animation](https://github.com/MarcelinoBudiman/make-disney-animation) | AI agent skill for cinematic procedural 3D/2D animation (Disney 12 Principles, GLSL VFX, 7-stem stereo sound) in Remotion & Three.js | HTML | 2027-01-02 |
+| [Khizarshah01/cloche](https://github.com/Khizarshah01/cloche) | Your whole menu bar, under glass. A free Mac app. | Swift | 2027-01-01 |
+| [crafter-station/Muelle](https://github.com/crafter-station/Muelle) | A lightweight, macOS-style dock for Windows 11, with glass visuals, smooth magnification, and Genie effect. | Rust | 2027-01-01 |
+| [openindo/openindo.com](https://github.com/openindo/openindo.com) | Free developer domains (.indo.dev), Anycast DNS, Custom NS, RDAP/WHOIS, MCP for AI agents & 259+ free tiers. Powered by indo.domains. | JavaScript | 2027-01-01 |
+| [mhtfqq/winverdict](https://github.com/mhtfqq/winverdict) | Find out why Windows 11 is slow, with proof. Offline, read-only performance auditor in pure Rust, with instant file search and a duplicate finder. | Rust | 2027-01-01 |
+| [kotlalipopus/Expressive-Keyboard](https://github.com/kotlalipopus/Expressive-Keyboard) | Material 3 Expressive keyboard for Android: glide typing, themes, and JavaScript plugins | Kotlin | 2027-01-01 |
+| [fajarghifar/md-preview](https://github.com/fajarghifar/md-preview) | A lightweight, distraction-free Markdown editor, live preview, and sharing app built with Laravel, Tailwind CSS v4, and Alpine.js. | Blade | 2027-01-01 |
+| [cloudflare/computer](https://github.com/cloudflare/computer) | Give your agent a computer 👾 | TypeScript | 2027-01-01 |
+| [Spidermonkey1234/gleam-os](https://github.com/Spidermonkey1234/gleam-os) | GleamOS by Gleam Studios — 350 MB RAM Liquid Glass OS (Debian 13 + Wayland) that revives old PCs and runs Windows .EXE, Android .APK, macOS .DMG & Linux apps. 100% Free & Open Source. | C | 2027-01-01 |
+| [inui-ai/filedeck-inui](https://github.com/inui-ai/filedeck-inui) | FileDeck is a Windows desktop file manager, Google Drive sync dashboard and organize local files automatically. | TypeScript | 2027-01-01 |
+| [simply-aksan/NSFWAIGEN-PC-Release](https://github.com/simply-aksan/NSFWAIGEN-PC-Release) | AI-powered image generator for creating adult-oriented digital artwork. Customize prompts, explore artistic styles, and bring creative ideas to life. | — | 2027-01-01 |
+| [PurpleDoubleD/locally-uncensored](https://github.com/PurpleDoubleD/locally-uncensored) | The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required. | TypeScript | 2027-01-01 |
+| [adetxt/bloodmark](https://github.com/adetxt/bloodmark) | A notes app for the Mac that weighs less than a song. 6.7 MB, native, works on plain Markdown files and opens Obsidian vaults as they are. | JavaScript | 2027-01-01 |
+| [asgeirtj/system_prompts_leaks](https://github.com/asgeirtj/system_prompts_leaks) | Leaked system prompts of ChatGPT, Claude, Gemini and more. The hidden system prompt of every popular chatbot, in full, every version since May 2025. Also Anthropic Claude Code, OpenAI Codex, Google Antigravity, xAI Grok, Meta Muse, Moonshot Kimi, Alibaba Qwen, Z.ai GLM ZCode, MiniMax, Cursor, Perplexity, DeepSeek and 30+ others. Updated daily. | JavaScript | 2027-01-01 |
+| [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) | The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model. | Python | 2027-01-01 |
 
 ## Riset & Akademik
 
@@ -56,6 +56,11 @@ Total: **310** repositories · Latest star: **2027-01-01** (UTC) · Ordered from
 
 | Repository | Description | Language | Starred (UTC) |
 | --- | --- | --- | --- |
+| [MarcelinoBudiman/make-disney-animation](https://github.com/MarcelinoBudiman/make-disney-animation) | AI agent skill for cinematic procedural 3D/2D animation (Disney 12 Principles, GLSL VFX, 7-stem stereo sound) in Remotion & Three.js | HTML | 2027-01-02 |
+| [openindo/openindo.com](https://github.com/openindo/openindo.com) | Free developer domains (.indo.dev), Anycast DNS, Custom NS, RDAP/WHOIS, MCP for AI agents & 259+ free tiers. Powered by indo.domains. | JavaScript | 2027-01-01 |
+| [PurpleDoubleD/locally-uncensored](https://github.com/PurpleDoubleD/locally-uncensored) | The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required. | TypeScript | 2027-01-01 |
+| [asgeirtj/system_prompts_leaks](https://github.com/asgeirtj/system_prompts_leaks) | Leaked system prompts of ChatGPT, Claude, Gemini and more. The hidden system prompt of every popular chatbot, in full, every version since May 2025. Also Anthropic Claude Code, OpenAI Codex, Google Antigravity, xAI Grok, Meta Muse, Moonshot Kimi, Alibaba Qwen, Z.ai GLM ZCode, MiniMax, Cursor, Perplexity, DeepSeek and 30+ others. Updated daily. | JavaScript | 2027-01-01 |
+| [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) | The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model. | Python | 2027-01-01 |
 | [sagara-ds/ui-skill](https://github.com/sagara-ds/ui-skill) | AI agent skill that eliminates generic 'AI-generated' UI using 6 core UX principles: hierarchy, spacing, type scale, semantic color, thumb zone, and micro-interactions. | — | 2026-12-31 |
 | [oktin-labs/oktin](https://github.com/oktin-labs/oktin) | Ultra-lightweight pure-Rust headless AI inference engine with native GPU kernels — direct SafeTensors, zero-conversion, private by default. | Rust | 2026-12-31 |
 | [pbakaus/impeccable](https://github.com/pbakaus/impeccable) | The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships. | Rust | 2026-12-31 |
@@ -71,7 +76,7 @@ Total: **310** repositories · Latest star: **2027-01-01** (UTC) · Ordered from
 | [minhdevtry/agy-byom](https://github.com/minhdevtry/agy-byom) | Independent open-source plugin for Google Antigravity backed by a local gateway: bring your own API keys, ChatGPT/Kiro subscriptions, or local runtimes into the model picker, Orchestrator/Executor, and /swarm. One-command install, no app patching. | Go | 2026-12-30 |
 | [github/copilot-cli](https://github.com/github/copilot-cli) | GitHub Copilot CLI brings the power of Copilot coding agent directly to your terminal. | Python | 2026-12-29 |
 | [monid-ai/monid](https://github.com/monid-ai/monid) | Monid - OpenRouter for agent tools. Join our community at https://discord.gg/rQzztcgJV8 | TypeScript | 2026-12-29 |
-| [EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything) | Fast Anything is an open-source profiler and code optimizer for developers and AI coding agents. | Rust | 2026-12-28 |
+| [EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything) | Know why your code is slow, and whether your fix worked. Performance analysis for developers and AI agents. | Rust | 2026-12-28 |
 | [rustyardorg/rustyard](https://github.com/rustyardorg/rustyard) | Free, open-source app store and package manager for Rust apps. Includes an MCP server for AI agents, a REST API and an open registry. | Rust | 2026-12-28 |
 | [rlaope/oh-my-hermes](https://github.com/rlaope/oh-my-hermes) | ⚚ The coding agent, memory and desktop built for hermes | Python | 2026-12-28 |
 | [obsidianmd/obsidian-skills](https://github.com/obsidianmd/obsidian-skills) | Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas. | Shell | 2026-12-28 |
@@ -83,7 +88,7 @@ Total: **310** repositories · Latest star: **2027-01-01** (UTC) · Ordered from
 | [harry0703/MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo) | 利用 AI 大模型和自动化工作流，根据主题或关键词一键生成高清短视频。Generate HD short videos from a topic or keyword with an automated AI workflow. | Python | 2026-12-22 |
 | [upscayl/upscayl](https://github.com/upscayl/upscayl) | 🆙 Upscayl - #1 Free and Open Source AI Image Upscaler for Linux, MacOS and Windows. | TypeScript | 2026-12-22 |
 | [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio) | VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages. | Python | 2026-12-22 |
-| [ncholis/muse-workspace](https://github.com/ncholis/muse-workspace) | Kelola akun Muse, pantau kuota, dan lanjutkan obrolan dari laptop Windows atau HP. | Rust | 2026-12-20 |
+| [ncholis/muse-workspace](https://github.com/ncholis/muse-workspace) | Kelola akun Muse, pantau kuota, dan lanjutkan obrolan dari laptop Windows atau HP. | Kotlin | 2026-12-20 |
 | [neo56coid-pixel/NEO56---Musemu](https://github.com/neo56coid-pixel/NEO56---Musemu) | — | — | 2026-12-20 |
 | [wangzan101/Mika](https://github.com/wangzan101/Mika) | An on-device AI agent for Android that operates apps and the web to get things done for you. | Kotlin | 2026-12-20 |
 | [Bndrwe/bob](https://github.com/Bndrwe/bob) | A 3D modeling, lighting and rendering engine for AI agents. One small file, no dependencies. | Python | 2026-12-20 |
@@ -93,7 +98,7 @@ Total: **310** repositories · Latest star: **2027-01-01** (UTC) · Ordered from
 | [aicodedecode/awesome-muse-skills](https://github.com/aicodedecode/awesome-muse-skills) | 3,485 agent awesome skills for Muse & other AI agents — 950 originals + 2,535 curated in SKILL.md. Works with Muse, Claude, ChatGPT, Grok, Antigravity. Safety-reviewed & free, by Abhit Tomar · museaicodes.com | Python | 2026-12-16 |
 | [vercel-labs/skills](https://github.com/vercel-labs/skills) | The open agent skills tool - npx skills | TypeScript | 2026-12-16 |
 | [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md) | A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI. | — | 2026-12-15 |
-| [dembrandt/dembrandt](https://github.com/dembrandt/dembrandt) | Extract any website's design system in one command: DESIGN.md, design tokens, shadcn/ui and Tailwind themes. CLI and MCP server. | TypeScript | 2026-12-15 |
+| [dembrandt/dembrandt](https://github.com/dembrandt/dembrandt) | Extract the design system from any website in one command: DESIGN.md, design tokens, shadcn/ui and Tailwind themes. CLI and MCP server. | TypeScript | 2026-12-15 |
 | [me-cafebabe-aosp-mainline/android_agents](https://github.com/me-cafebabe-aosp-mainline/android_agents) | Makes your agent behave like experienced retired LineageOS maintainers. Contributions are welcome. | Python | 2026-12-14 |
 | [andrew-babo/muse4ai](https://github.com/andrew-babo/muse4ai) | Muse4AI — open-source desktop app that gives your Muse accounts lasting AI employees (identity, memory, skills) and lets Claude, ChatGPT, Cursor and other agents brief them over MCP, REST or CLI. Local-first. Windows + experimental Linux. Not affiliated with Meta. | TypeScript | 2026-12-13 |
 | [fallahibagaskara/muse-switcher](https://github.com/fallahibagaskara/muse-switcher) | Muse Switcher — native macOS, Windows, iOS & Android client for Meta Muse (muse.ai): isolated multi-account switching, quota dashboard, group chat | Swift | 2026-12-12 |
@@ -176,6 +181,7 @@ Total: **310** repositories · Latest star: **2027-01-01** (UTC) · Ordered from
 
 | Repository | Description | Language | Starred (UTC) |
 | --- | --- | --- | --- |
+| [Spidermonkey1234/gleam-os](https://github.com/Spidermonkey1234/gleam-os) | GleamOS by Gleam Studios — 350 MB RAM Liquid Glass OS (Debian 13 + Wayland) that revives old PCs and runs Windows .EXE, Android .APK, macOS .DMG & Linux apps. 100% Free & Open Source. | C | 2027-01-01 |
 | [alpersamur3/asoft-ios](https://github.com/alpersamur3/asoft-ios) | ASoftware iOS: Apple's iOS 16 in a window on a Windows PC (QEMU, XNU) | PowerShell | 2026-12-25 |
 | [AfkarH81/ios-riva](https://github.com/AfkarH81/ios-riva) | iOS 16.7.16 userland + XNU on Redmi 5A (riva) | Python | 2026-12-22 |
 | [cheipstudio-cmyk/cheip-os](https://github.com/cheipstudio-cmyk/cheip-os) | Recycle your old phone. An OS in Rust on mainline Linux and postmarketOS for phones and tablets that stopped getting updates. | Rust | 2026-12-21 |
@@ -236,6 +242,7 @@ Total: **310** repositories · Latest star: **2027-01-01** (UTC) · Ordered from
 
 | Repository | Description | Language | Starred (UTC) |
 | --- | --- | --- | --- |
+| [cloudflare/computer](https://github.com/cloudflare/computer) | Give your agent a computer 👾 | TypeScript | 2027-01-01 |
 | [Silent-Protocol-Inc/SilentFiles](https://github.com/Silent-Protocol-Inc/SilentFiles) | A self-hosted file manager with a retro CRT interface. Browse, edit, and share files from your own machine. | JavaScript | 2026-12-31 |
 | [masadjie/djie-shell](https://github.com/masadjie/djie-shell) | SSH client native untuk macOS & Windows | Rust | 2026-12-30 |
 | [zenhosta/9drive](https://github.com/zenhosta/9drive) | 9Drive is a storage gateway web app for connecting multiple Google Drive accounts into one virtual storage dashboard. Users can connect Google Drive accounts, track quota, upload files, organize files with virtual folders, preview files, and let the backend route uploads to the Drive account with enough free space. | TypeScript | 2026-12-30 |
@@ -289,7 +296,7 @@ Total: **310** repositories · Latest star: **2027-01-01** (UTC) · Ordered from
 | [rudrakshchatterjee3-creator/Jadoo-DSP](https://github.com/rudrakshchatterjee3-creator/Jadoo-DSP) | JadOO DSP — Android audio processing app with parametric EQ, Analog Bass, HDR Dynamics, Surround+, and more | Kotlin | 2026-11-26 |
 | [anefzaoui/misterdownloadmanager](https://github.com/anefzaoui/misterdownloadmanager) | misterdownloadmanager: The ultimate open-source, clean-room download manager written from scratch in pure Rust for Windows, Mac, and Linux | Rust | 2026-11-12 |
 | [TeamBitChord/BitChord](https://github.com/TeamBitChord/BitChord) | BitChord - A modern YouTube music client with clean aesthetics inspired from Apple Music | Kotlin | 2026-11-07 |
-| [FortoGraphy/prism-download-manager](https://github.com/FortoGraphy/prism-download-manager) | Free, open-source IDM alternative for Windows, macOS and Linux — up to 32 connections, browser integration, video & MP3 downloads, torrents, crash-safe resume. | Rust | 2026-10-29 |
+| [FortoGraphy/prism-download-manager](https://github.com/FortoGraphy/prism-download-manager) | Free, open-source IDM alternative for Windows, macOS and Linux, now also for Android and iPhone (beta) — up to 32 connections, browser integration, video & MP3 downloads, torrents, crash-safe resume. | Rust | 2026-10-29 |
 | [DEVIROYrus/gatefold-foobar2000](https://github.com/DEVIROYrus/gatefold-foobar2000) | Turns foobar2000 into a modern, full-featured music player. | — | 2026-10-23 |
 | [storytold/photocraft](https://github.com/storytold/photocraft) | PhotoCraft: An open-source photo editor written from scratch in pure Rust | Rust | 2026-10-10 |
 | [mornyeapp/Mornye](https://github.com/mornyeapp/Mornye) | Mobile music utility built with Flutter and Rust. High-quality audio management for your personal library. open source, no ads, no subscription. | Dart | 2026-07-20 |
@@ -301,6 +308,9 @@ Total: **310** repositories · Latest star: **2027-01-01** (UTC) · Ordered from
 
 | Repository | Description | Language | Starred (UTC) |
 | --- | --- | --- | --- |
+| [fajarghifar/md-preview](https://github.com/fajarghifar/md-preview) | A lightweight, distraction-free Markdown editor, live preview, and sharing app built with Laravel, Tailwind CSS v4, and Alpine.js. | Blade | 2027-01-01 |
+| [adetxt/bloodmark](https://github.com/adetxt/bloodmark) | A notes app for the Mac that weighs less than a song. 6.7 MB, native, works on plain Markdown files and opens Obsidian vaults as they are. | JavaScript | 2027-01-01 |
+| [T8RIN/ImageToolbox](https://github.com/T8RIN/ImageToolbox) | 🖼️ Image Toolbox is a powerful app for advanced image manipulation. It offers dozens of features, from basic tools like crop and draw to filters, OCR, and a wide range of image processing options | Kotlin | 2027-01-01 |
 | [Rivervisual/mini-os-mobile](https://github.com/Rivervisual/mini-os-mobile) | Mini OS Mobile — native Rust mobile OS, pure-Rust DockDroid Android runtime, and device/SoC porting definitions | Rust | 2026-12-31 |
 | [Alishahryar1/free-claude-code](https://github.com/Alishahryar1/free-claude-code) | Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly) | Python | 2026-12-31 |
 | [ardia-browser/ardia](https://github.com/ardia-browser/ardia) | Free, open-source Chromium browser with a vertical sidebar, uBlock Origin, and a CLI for your own agents. Mac, Windows, Linux, iOS & Android. | Rust | 2026-12-31 |
@@ -313,7 +323,7 @@ Total: **310** repositories · Latest star: **2027-01-01** (UTC) · Ordered from
 | [rizonesoft/Notepad3](https://github.com/rizonesoft/Notepad3) | Notepad like text editor based on the Scintilla source code. Notepad3 based on code from Notepad2 and MiniPath on code from metapath. Download Notepad3: | C++ | 2026-12-26 |
 | [gka/chroma.js](https://github.com/gka/chroma.js) | JavaScript library for all kinds of color manipulations | JavaScript | 2026-12-15 |
 | [shadcn-ui/ui](https://github.com/shadcn-ui/ui) | Composable, accessible components with thoughtful defaults. Build your own component library with code you can customize, extend, and make your own. | TypeScript | 2026-12-15 |
-| [ArtefactApp/Artefact](https://github.com/ArtefactApp/Artefact) | Free open-source PDF editor and reader for Android. Edit PDF, Word, Excel and PowerPoint (docx, xlsx, pptx) offline. Sign, annotate, scan and take notes in a fluid liquid-glass UI. No ads, no account, no internet. Formerly ClearPDF. | Rust | 2026-12-13 |
+| [ArtefactApp/Artefact](https://github.com/ArtefactApp/Artefact) | Free offline PDF editor and office app for Android and desktop: edit PDF, Word and Excel, view PowerPoint, sign, scan and take notes. Liquid-glass UI, built in Rust. No ads, no account, no internet. Formerly ClearPDF. | Rust | 2026-12-13 |
 | [anomalyco/rune](https://github.com/anomalyco/rune) | Rune: Native UI framework | Rust | 2026-12-01 |
 | [verssache/qris-dinamis](https://github.com/verssache/qris-dinamis) | Convert static QRIS to dynamic — parse, validate, and generate QR codes for the Indonesian payment system. | TypeScript | 2026-11-30 |
 | [likelikeslike/ViPERFX_RE](https://github.com/likelikeslike/ViPERFX_RE) | Reverse Engineering of ViPER4Android FX | C | 2026-11-27 |
@@ -329,7 +339,10 @@ Total: **310** repositories · Latest star: **2027-01-01** (UTC) · Ordered from
 
 | Repository | Description | Language | Starred (UTC) |
 | --- | --- | --- | --- |
-| [s-kris/transfuse](https://github.com/s-kris/transfuse) | A 1.9 MB API client for Mac, Windows and Linux. Imports Postman and Bruno collections. No account. Written in Blood. | Python | 2026-12-31 |
+| [Khizarshah01/cloche](https://github.com/Khizarshah01/cloche) | Your whole menu bar, under glass. A free Mac app. | Swift | 2027-01-01 |
+| [crafter-station/Muelle](https://github.com/crafter-station/Muelle) | A lightweight, macOS-style dock for Windows 11, with glass visuals, smooth magnification, and Genie effect. | Rust | 2027-01-01 |
+| [inui-ai/filedeck-inui](https://github.com/inui-ai/filedeck-inui) | FileDeck is a Windows desktop file manager, Google Drive sync dashboard and organize local files automatically. | TypeScript | 2027-01-01 |
+| [s-kris/transfuse](https://github.com/s-kris/transfuse) | A 2.36 MB API client for Mac, Windows and Linux. Imports Postman and Bruno collections. No account. Written in Blood. | C | 2026-12-31 |
 | [anomalyco/switchblade](https://github.com/anomalyco/switchblade) | A native keyboard launcher for macOS, Windows, and Linux, written in Blood. | C | 2026-12-31 |
 | [mosyahi/mydevice](https://github.com/mosyahi/mydevice) | Lightweight open-source Windows desktop suite for real-time system monitoring, safe storage cleaning, and local security auditing — built with Rust & Tauri v2 | TypeScript | 2026-12-31 |
 | [guillaumemeyer/watermarks-remover](https://github.com/guillaumemeyer/watermarks-remover) | A privacy-first app that strips AI watermarks from content you own. | Python | 2026-12-31 |
@@ -348,7 +361,7 @@ Total: **310** repositories · Latest star: **2027-01-01** (UTC) · Ordered from
 | [VRonGitHub/RustCord](https://github.com/VRonGitHub/RustCord) | Lightweight native Discord client for Windows, Linux and macOS, written in Rust. No Electron, no browser engine. | Rust | 2026-12-28 |
 | [danieldaeschle/rusty-teams](https://github.com/danieldaeschle/rusty-teams) | A fast, native Microsoft Teams chat client. | Rust | 2026-12-28 |
 | [nimbra-mail/desktop](https://github.com/nimbra-mail/desktop) | A calm, fast email client for macOS, Windows and Linux. Native, keyboard-first and private by default. Works with Gmail, Microsoft, IMAP and JMAP. Built in Rust. | Rust | 2026-12-28 |
-| [erikz86/telegram-drive](https://github.com/erikz86/telegram-drive) | — | JavaScript | 2026-12-28 |
+| [ricoreanz/telegram-drive](https://github.com/ricoreanz/telegram-drive) | — | JavaScript | 2026-12-28 |
 | [obsidianmd/obsidian-releases](https://github.com/obsidianmd/obsidian-releases) | Community plugins list, theme list, and releases of Obsidian. | — | 2026-12-28 |
 | [Compass-Browser/Compass](https://github.com/Compass-Browser/Compass) | An open-source Arc alternative built on Chromium | C++ | 2026-12-28 |
 | [storytold/craft-launcher](https://github.com/storytold/craft-launcher) | The Craft App Launcher | Rust | 2026-12-28 |
@@ -372,7 +385,7 @@ Total: **310** repositories · Latest star: **2027-01-01** (UTC) · Ordered from
 | [gelenmedya/rustyfiles](https://github.com/gelenmedya/rustyfiles) | A fast file manager for Windows and macOS that never freezes: tabs, dual panes, archives as folders, Quick Look-style previews. A File Explorer and Finder alternative written in Rust. | Rust | 2026-12-01 |
 | [magnetite-browser/magnetite](https://github.com/magnetite-browser/magnetite) | Open-source browser built in Rust on CEF. Sidebar, spaces, split view, end-to-end encrypted sync, no telemetry, no account. EUPL-1.2. | Rust | 2026-11-30 |
 | [mehedieh/paperink](https://github.com/mehedieh/paperink) | I built PAPER: a calm, paper-like reader for PDF & EPUB 📖  • Proper Bangla typography (যুক্তাক্ষর done right) • Highlights, notes, search, focus mode • Offline. No ads. No account. | JavaScript | 2026-11-30 |
-| [thtbee/nectarlink](https://github.com/thtbee/nectarlink) | Your Android phone and your PC, working as one. Windows, Mac and Linux. Local-first, end-to-end encrypted, no account. | Rust | 2026-11-02 |
+| [offhive/nectarlink](https://github.com/offhive/nectarlink) | Your Android phone and your PC, working as one. Windows, Mac and Linux. Local-first, end-to-end encrypted, no account. | Rust | 2026-11-02 |
 | [ntdevlabs/tiny11builder](https://github.com/ntdevlabs/tiny11builder) | WinUI app for building smaller, customized Windows 11 images. | C# | 2026-10-12 |
 | [maeldotdev/palwyn](https://github.com/maeldotdev/palwyn) | Your Android phone on your Windows PC. Local-first: no cloud, no account. Calls, messages, notifications, photos, files, clipboard and more. | C# | 2026-10-01 |
 | [vianziro/Whatsapp-Dekstop](https://github.com/vianziro/Whatsapp-Dekstop) | WhatsApp Desk is a fast, ultra-lightweight, privacy-respecting desktop client for WhatsApp Web. Built with native operating system web engines — WebKit on macOS, WebView2 on Windows, and WebKitGTK on Linux. Zero Electron bloat • Zero telemetry • Zero message relay servers • Complete local privacy. | Go | 2026-09-28 |
@@ -385,9 +398,14 @@ Total: **310** repositories · Latest star: **2027-01-01** (UTC) · Ordered from
 
 | Repository | Description | Language | Starred (UTC) |
 | --- | --- | --- | --- |
+| [mhtfqq/winverdict](https://github.com/mhtfqq/winverdict) | Find out why Windows 11 is slow, with proof. Offline, read-only performance auditor in pure Rust, with instant file search and a duplicate finder. | Rust | 2027-01-01 |
+| [kotlalipopus/Expressive-Keyboard](https://github.com/kotlalipopus/Expressive-Keyboard) | Material 3 Expressive keyboard for Android: glide typing, themes, and JavaScript plugins | Kotlin | 2027-01-01 |
+| [simply-aksan/NSFWAIGEN-PC-Release](https://github.com/simply-aksan/NSFWAIGEN-PC-Release) | AI-powered image generator for creating adult-oriented digital artwork. Customize prompts, explore artistic styles, and bring creative ideas to life. | — | 2027-01-01 |
+| [IridiumIO/CompactGUI](https://github.com/IridiumIO/CompactGUI) | Reduce the space taken up by games and programs on disk by using native Windows APIs | Visual Basic .NET | 2027-01-01 |
+| [shinyobjectz/raea](https://github.com/shinyobjectz/raea) | Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows. | TypeScript | 2027-01-01 |
 | [PandhuWibowo/asia-3d-assets](https://github.com/PandhuWibowo/asia-3d-assets) | Free 3D assets of everyday Indonesia: ojol riders, motorbikes, market stalls, and more. Game-ready GLB for Godot, Unity, Unreal, and Blender. | Python | 2027-01-01 |
 | [chalidade/character-3d](https://github.com/chalidade/character-3d) | — | Python | 2026-12-31 |
-| [mmuhammadmaulana/pawpal](https://github.com/mmuhammadmaulana/pawpal) | A tiny animated pet that follows your cursor anywhere on Windows. 10 cute pets, toys, snacks and sounds. Free, lightweight and offline. Built with Rust. | Rust | 2026-12-31 |
+| [maulanaelsewhere/pawpal](https://github.com/maulanaelsewhere/pawpal) | A tiny animated pet that follows your cursor anywhere on Windows. 10 cute pets, toys, snacks and sounds. Free, lightweight and offline. Built with Rust. | Rust | 2026-12-31 |
 | [emilkowalski/skills](https://github.com/emilkowalski/skills) | Skills for Designers and Engineers. | Markdown | 2026-12-31 |
 | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | An AI skill that provides design intelligence for building professional UI/UX across multiple platforms. | Python | 2026-12-31 |
 | [BxiiDN/iDroMac](https://github.com/BxiiDN/iDroMac) | — | Rust | 2026-12-31 |
