@@ -1,9 +1,99 @@
 {
   "metadata": {
-    "total_repositories": 328,
-    "last_updated": "2027-01-02T05:10:33.484339Z"
+    "total_repositories": 338,
+    "last_updated": "2027-01-02T09:55:51.782201Z"
   },
   "repositories": [
+    {
+      "full_name": "tanmayxverma/skylocker",
+      "url": "https://github.com/tanmayxverma/skylocker",
+      "description": "Open-source web drive powered by Telegram. Upload, preview, and organize files straight from your browser to Saved Messages with optional AES-256-GCM Vault encryption self-hostable Cloud mode with share links under development.",
+      "language": "TypeScript",
+      "category": "Aplikasi & Utilitas",
+      "starred_at": "2027-01-02T09:02:30Z",
+      "stars": 231
+    },
+    {
+      "full_name": "RyanYuuki/AnymeX",
+      "url": "https://github.com/RyanYuuki/AnymeX",
+      "description": "An Open Source app for Tracking Multi Service (AL, MAL, SIMKL)",
+      "language": "Dart",
+      "category": "Aplikasi & Utilitas",
+      "starred_at": "2027-01-02T08:52:16Z",
+      "stars": 1380
+    },
+    {
+      "full_name": "nishant713/woa-pipa-v2",
+      "url": "https://github.com/nishant713/woa-pipa-v2",
+      "description": "Windows 11 bring up for pipa (Xiaomi Pad 6) - v2 continuation",
+      "language": "C",
+      "category": "Lainnya",
+      "starred_at": "2027-01-02T06:25:04Z",
+      "stars": 19
+    },
+    {
+      "full_name": "chayanforyou/OpenScanner",
+      "url": "https://github.com/chayanforyou/OpenScanner",
+      "description": "A free, open source alternative to paid scanner apps. Scan, clean up, edit and share documents on Android and iOS, fully offline. No account, no ads.",
+      "language": "Kotlin",
+      "category": "Aplikasi & Utilitas",
+      "starred_at": "2027-01-02T05:23:53Z",
+      "stars": 927
+    },
+    {
+      "full_name": "opendatalab/MinerU",
+      "url": "https://github.com/opendatalab/MinerU",
+      "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+      "language": "Python",
+      "category": "AI, Agent & Skill",
+      "starred_at": "2027-01-02T05:23:08Z",
+      "stars": 91128
+    },
+    {
+      "full_name": "yetone/alma",
+      "url": "https://github.com/yetone/alma",
+      "description": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
+      "language": "Go",
+      "category": "AI, Agent & Skill",
+      "starred_at": "2027-01-02T05:23:06Z",
+      "stars": 8667
+    },
+    {
+      "full_name": "infiniflow/ragflow",
+      "url": "https://github.com/infiniflow/ragflow",
+      "description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
+      "language": "Go",
+      "category": "AI, Agent & Skill",
+      "starred_at": "2027-01-02T05:21:53Z",
+      "stars": 97556
+    },
+    {
+      "full_name": "openai/codex",
+      "url": "https://github.com/openai/codex",
+      "description": "Coding agent that runs in your terminal",
+      "language": "Rust",
+      "category": "AI, Agent & Skill",
+      "starred_at": "2027-01-02T05:21:49Z",
+      "stars": 141055
+    },
+    {
+      "full_name": "browser-use/browser-use",
+      "url": "https://github.com/browser-use/browser-use",
+      "description": "Stealth browser infrastructure for AI agents.",
+      "language": "Python",
+      "category": "AI, Agent & Skill",
+      "starred_at": "2027-01-02T05:21:18Z",
+      "stars": 124878
+    },
+    {
+      "full_name": "microsoft/markitdown",
+      "url": "https://github.com/microsoft/markitdown",
+      "description": "Python tool for converting files and office documents to Markdown.",
+      "language": "Python",
+      "category": "Dev Tool, Library & Desain",
+      "starred_at": "2027-01-02T05:21:06Z",
+      "stars": 206098
+    },
     {
       "full_name": "MarcelinoBudiman/make-disney-animation",
       "url": "https://github.com/MarcelinoBudiman/make-disney-animation",
@@ -11,7 +101,7 @@
       "language": "HTML",
       "category": "AI, Agent & Skill",
       "starred_at": "2027-01-02T00:40:14Z",
-      "stars": 119
+      "stars": 129
     },
     {
       "full_name": "Khizarshah01/cloche",
@@ -20,7 +110,7 @@
       "language": "Swift",
       "category": "Aplikasi & Utilitas",
       "starred_at": "2027-01-01T23:57:48Z",
-      "stars": 221
+      "stars": 392
     },
     {
       "full_name": "crafter-station/Muelle",
@@ -29,7 +119,7 @@
       "language": "Rust",
       "category": "Aplikasi & Utilitas",
       "starred_at": "2027-01-01T23:31:14Z",
-      "stars": 2225
+      "stars": 2252
     },
     {
       "full_name": "openindo/openindo.com",
@@ -38,7 +128,7 @@
       "language": "JavaScript",
       "category": "AI, Agent & Skill",
       "starred_at": "2027-01-01T23:04:31Z",
-      "stars": 930
+      "stars": 1218
     },
     {
       "full_name": "mhtfqq/winverdict",
@@ -56,7 +146,7 @@
       "language": "Kotlin",
       "category": "Lainnya",
       "starred_at": "2027-01-01T16:50:40Z",
-      "stars": 425
+      "stars": 427
     },
     {
       "full_name": "fajarghifar/md-preview",
@@ -74,7 +164,7 @@
       "language": "TypeScript",
       "category": "Jaringan, Server & Keamanan",
       "starred_at": "2027-01-01T16:24:56Z",
-      "stars": 11229
+      "stars": 11453
     },
     {
       "full_name": "Spidermonkey1234/gleam-os",
@@ -83,7 +173,7 @@
       "language": "C",
       "category": "OS, Hackintosh & Emulasi",
       "starred_at": "2027-01-01T15:56:57Z",
-      "stars": 1015
+      "stars": 1021
     },
     {
       "full_name": "inui-ai/filedeck-inui",
@@ -92,7 +182,7 @@
       "language": "TypeScript",
       "category": "Aplikasi & Utilitas",
       "starred_at": "2027-01-01T14:08:28Z",
-      "stars": 16
+      "stars": 17
     },
     {
       "full_name": "simply-aksan/NSFWAIGEN-PC-Release",
@@ -110,14 +200,14 @@
       "language": "TypeScript",
       "category": "AI, Agent & Skill",
       "starred_at": "2027-01-01T13:44:19Z",
-      "stars": 10844
+      "stars": 10872
     },
     {
       "full_name": "adetxt/bloodmark",
       "url": "https://github.com/adetxt/bloodmark",
-      "description": "A notes app for the Mac that weighs less than a song. 6.7 MB, native, works on plain Markdown files and opens Obsidian vaults as they are.",
+      "description": "A small, fast native notes app for the Mac. It weighs less than a song (6.7 MB) and works on plain Markdown files, with links, search, a graph, canvases and maps. Already use Obsidian? Open your vault as it is.",
       "language": "JavaScript",
-      "category": "Dev Tool, Library & Desain",
+      "category": "Aplikasi & Utilitas",
       "starred_at": "2027-01-01T13:39:05Z",
       "stars": 44
     },
@@ -128,7 +218,7 @@
       "language": "JavaScript",
       "category": "AI, Agent & Skill",
       "starred_at": "2027-01-01T13:27:59Z",
-      "stars": 75825
+      "stars": 75830
     },
     {
       "full_name": "walidboulanouar/freefall",
@@ -137,7 +227,7 @@
       "language": "Python",
       "category": "AI, Agent & Skill",
       "starred_at": "2027-01-01T12:05:10Z",
-      "stars": 48833
+      "stars": 48960
     },
     {
       "full_name": "T8RIN/ImageToolbox",
@@ -146,7 +236,7 @@
       "language": "Kotlin",
       "category": "Dev Tool, Library & Desain",
       "starred_at": "2027-01-01T10:08:30Z",
-      "stars": 16420
+      "stars": 16422
     },
     {
       "full_name": "IridiumIO/CompactGUI",
@@ -155,7 +245,7 @@
       "language": "Visual Basic .NET",
       "category": "Lainnya",
       "starred_at": "2027-01-01T07:18:21Z",
-      "stars": 9831
+      "stars": 9832
     },
     {
       "full_name": "shinyobjectz/raea",
@@ -164,7 +254,7 @@
       "language": "TypeScript",
       "category": "Lainnya",
       "starred_at": "2027-01-01T05:49:49Z",
-      "stars": 10379
+      "stars": 10452
     },
     {
       "full_name": "PandhuWibowo/asia-3d-assets",
@@ -173,7 +263,7 @@
       "language": "Python",
       "category": "Lainnya",
       "starred_at": "2027-01-01T05:42:11Z",
-      "stars": 182
+      "stars": 187
     },
     {
       "full_name": "Silent-Protocol-Inc/SilentFiles",
@@ -191,7 +281,7 @@
       "language": "Python",
       "category": "Lainnya",
       "starred_at": "2026-12-31T23:12:30Z",
-      "stars": 105
+      "stars": 109
     },
     {
       "full_name": "maulanaelsewhere/pawpal",
@@ -227,7 +317,7 @@
       "language": "Markdown",
       "category": "Lainnya",
       "starred_at": "2026-12-31T22:51:41Z",
-      "stars": 69973
+      "stars": 70025
     },
     {
       "full_name": "pbakaus/impeccable",
@@ -236,7 +326,7 @@
       "language": "Rust",
       "category": "AI, Agent & Skill",
       "starred_at": "2026-12-31T22:51:38Z",
-      "stars": 135184
+      "stars": 135259
     },
     {
       "full_name": "Leonxlnx/taste-skill",
@@ -245,7 +335,7 @@
       "language": "JavaScript",
       "category": "AI, Agent & Skill",
       "starred_at": "2026-12-31T22:51:35Z",
-      "stars": 136350
+      "stars": 136415
     },
     {
       "full_name": "nextlevelbuilder/ui-ux-pro-max-skill",
@@ -254,7 +344,7 @@
       "language": "Python",
       "category": "Lainnya",
       "starred_at": "2026-12-31T22:51:29Z",
-      "stars": 178080
+      "stars": 178219
     },
     {
       "full_name": "Rivervisual/mini-os-mobile",
@@ -263,7 +353,7 @@
       "language": "Rust",
       "category": "Dev Tool, Library & Desain",
       "starred_at": "2026-12-31T18:25:49Z",
-      "stars": 58
+      "stars": 61
     },
     {
       "full_name": "MorpheApp/morphe-patcher",
@@ -272,7 +362,7 @@
       "language": "Kotlin",
       "category": "Android Root & Mod",
       "starred_at": "2026-12-31T10:16:31Z",
-      "stars": 312
+      "stars": 313
     },
     {
       "full_name": "MorpheApp/morphe-desktop",
@@ -290,7 +380,7 @@
       "language": "Kotlin",
       "category": "Android Root & Mod",
       "starred_at": "2026-12-31T10:16:15Z",
-      "stars": 12331
+      "stars": 12339
     },
     {
       "full_name": "MorpheApp/morphe-patches",
@@ -299,7 +389,7 @@
       "language": "Java",
       "category": "Android Root & Mod",
       "starred_at": "2026-12-31T10:16:07Z",
-      "stars": 6029
+      "stars": 6036
     },
     {
       "full_name": "MorpheApp/morphe-microg",
@@ -308,7 +398,7 @@
       "language": "Java",
       "category": "Android Root & Mod",
       "starred_at": "2026-12-31T10:15:59Z",
-      "stars": 7827
+      "stars": 7833
     },
     {
       "full_name": "BxiiDN/iDroMac",
@@ -317,7 +407,7 @@
       "language": "Rust",
       "category": "Lainnya",
       "starred_at": "2026-12-31T09:29:54Z",
-      "stars": 4
+      "stars": 5
     },
     {
       "full_name": "HeyPuter/everything",
@@ -326,7 +416,7 @@
       "language": "JavaScript",
       "category": "Lainnya",
       "starred_at": "2026-12-31T07:43:46Z",
-      "stars": 19673
+      "stars": 19721
     },
     {
       "full_name": "s-kris/transfuse",
@@ -335,7 +425,7 @@
       "language": "C",
       "category": "Aplikasi & Utilitas",
       "starred_at": "2026-12-31T07:01:21Z",
-      "stars": 843
+      "stars": 853
     },
     {
       "full_name": "togg53192-cmd/jailbreaks",
@@ -344,7 +434,7 @@
       "language": "",
       "category": "Lainnya",
       "starred_at": "2026-12-31T05:53:34Z",
-      "stars": 33873
+      "stars": 33935
     },
     {
       "full_name": "blader/humanizer",
@@ -353,7 +443,7 @@
       "language": "",
       "category": "Riset & Akademik",
       "starred_at": "2026-12-31T05:53:05Z",
-      "stars": 86585
+      "stars": 86641
     },
     {
       "full_name": "mattpocock/skills",
@@ -362,7 +452,7 @@
       "language": "Shell",
       "category": "Lainnya",
       "starred_at": "2026-12-31T05:52:46Z",
-      "stars": 365098
+      "stars": 365415
     },
     {
       "full_name": "Alishahryar1/free-claude-code",
@@ -371,7 +461,7 @@
       "language": "Python",
       "category": "Dev Tool, Library & Desain",
       "starred_at": "2026-12-31T05:50:28Z",
-      "stars": 83315
+      "stars": 83343
     },
     {
       "full_name": "anomalyco/switchblade",
@@ -380,7 +470,7 @@
       "language": "C",
       "category": "Aplikasi & Utilitas",
       "starred_at": "2026-12-31T05:46:13Z",
-      "stars": 1453
+      "stars": 1494
     },
     {
       "full_name": "hajir-dev/voicerust",
@@ -398,7 +488,7 @@
       "language": "TypeScript",
       "category": "Aplikasi & Utilitas",
       "starred_at": "2026-12-31T05:43:31Z",
-      "stars": 139
+      "stars": 140
     },
     {
       "full_name": "guillaumemeyer/watermarks-remover",
@@ -407,7 +497,7 @@
       "language": "Python",
       "category": "Aplikasi & Utilitas",
       "starred_at": "2026-12-31T05:21:13Z",
-      "stars": 31628
+      "stars": 31633
     },
     {
       "full_name": "hardikpandya/stop-slop",
@@ -416,7 +506,7 @@
       "language": "",
       "category": "Lainnya",
       "starred_at": "2026-12-31T05:20:42Z",
-      "stars": 19929
+      "stars": 19932
     },
     {
       "full_name": "HKUSTDial/Supervisor-Skills",
@@ -425,7 +515,7 @@
       "language": "Python",
       "category": "Lainnya",
       "starred_at": "2026-12-31T04:14:17Z",
-      "stars": 15816
+      "stars": 15826
     },
     {
       "full_name": "obra/superpowers",
@@ -434,7 +524,7 @@
       "language": "Shell",
       "category": "AI, Agent & Skill",
       "starred_at": "2026-12-31T03:42:05Z",
-      "stars": 347066
+      "stars": 347147
     },
     {
       "full_name": "zen-browser/desktop",
@@ -443,7 +533,7 @@
       "language": "C++",
       "category": "Aplikasi & Utilitas",
       "starred_at": "2026-12-31T03:38:38Z",
-      "stars": 46712
+      "stars": 46719
     },
     {
       "full_name": "ardia-browser/ardia",
@@ -452,7 +542,7 @@
       "language": "Rust",
       "category": "Dev Tool, Library & Desain",
       "starred_at": "2026-12-31T03:34:38Z",
-      "stars": 6478
+      "stars": 6489
     },
     {
       "full_name": "crabrowser/cra",
@@ -461,7 +551,7 @@
       "language": "Swift",
       "category": "Aplikasi & Utilitas",
       "starred_at": "2026-12-31T03:33:25Z",
-      "stars": 2138
+      "stars": 2148
     },
     {
       "full_name": "BetonBertulang/Template-Tesis-Magister",
@@ -479,7 +569,7 @@
       "language": "",
       "category": "AI, Agent & Skill",
       "starred_at": "2026-12-31T02:45:30Z",
-      "stars": 500
+      "stars": 510
     },
     {
       "full_name": "WindySha/WinDroid",
@@ -488,7 +578,7 @@
       "language": "C++",
       "category": "Aplikasi & Utilitas",
       "starred_at": "2026-12-31T02:40:37Z",
-      "stars": 1499
+      "stars": 1531
     },
     {
       "full_name": "anthropics/skills",
@@ -497,7 +587,7 @@
       "language": "Python",
       "category": "AI, Agent & Skill",
       "starred_at": "2026-12-30T23:48:24Z",
-      "stars": 214335
+      "stars": 214391
     },
     {
       "full_name": "K-Dense-AI/scientific-agent-skills",
@@ -506,7 +596,7 @@
       "language": "Python",
       "category": "AI, Agent & Skill",
       "starred_at": "2026-12-30T23:10:48Z",
-      "stars": 62392
+      "stars": 62413
     },
     {
       "full_name": "KodekaTeam/superior-skills",
@@ -542,7 +632,7 @@
       "language": "Rust",
       "category": "Ricing & Desktop UI",
       "starred_at": "2026-12-30T08:28:20Z",
-      "stars": 3375
+      "stars": 3404
     },
     {
       "full_name": "oentoro/autoclipper",
@@ -569,7 +659,7 @@
       "language": "Rust",
       "category": "AI, Agent & Skill",
       "starred_at": "2026-12-30T04:49:46Z",
-      "stars": 36
+      "stars": 37
     },
     {
       "full_name": "lbjlaq/Antigravity-Manager",
@@ -578,7 +668,7 @@
       "language": "Rust",
       "category": "Aplikasi & Utilitas",
       "starred_at": "2026-12-30T04:48:30Z",
-      "stars": 35979
+      "stars": 35989
     },
     {
       "full_name": "masadjie/djie-shell",
@@ -605,7 +695,7 @@
       "language": "TypeScript",
       "category": "AI, Agent & Skill",
       "starred_at": "2026-12-30T04:46:53Z",
-      "stars": 96844
+      "stars": 96854
     },
     {
       "full_name": "pdfarranger/pdfarranger",
@@ -623,7 +713,7 @@
       "language": "TypeScript",
       "category": "Dev Tool, Library & Desain",
       "starred_at": "2026-12-30T04:44:36Z",
-      "stars": 14597
+      "stars": 14599
     },
     {
       "full_name": "ONLYOFFICE/DesktopEditors",
@@ -632,7 +722,7 @@
       "language": "",
       "category": "Aplikasi & Utilitas",
       "starred_at": "2026-12-30T04:44:21Z",
-      "stars": 6109
+      "stars": 6114
     },
     {
       "full_name": "Arcie94/PodClip-Releases",
@@ -650,7 +740,7 @@
       "language": "Python",
       "category": "Lainnya",
       "starred_at": "2026-12-30T04:39:13Z",
-      "stars": 154327
+      "stars": 154359
     },
     {
       "full_name": "resemble-ai/chatterbox",
@@ -659,7 +749,7 @@
       "language": "Python",
       "category": "Lainnya",
       "starred_at": "2026-12-30T04:38:33Z",
-      "stars": 29496
+      "stars": 29505
     },
     {
       "full_name": "Anjok07/ultimatevocalremovergui",
@@ -668,7 +758,7 @@
       "language": "Python",
       "category": "Media, Audio & Streaming",
       "starred_at": "2026-12-30T04:38:14Z",
-      "stars": 28481
+      "stars": 28486
     },
     {
       "full_name": "chidiwilliams/buzz",
@@ -677,7 +767,7 @@
       "language": "Python",
       "category": "Media, Audio & Streaming",
       "starred_at": "2026-12-30T04:37:55Z",
-      "stars": 23768
+      "stars": 23774
     },
     {
       "full_name": "janhq/jan",
@@ -686,7 +776,7 @@
       "language": "Rust",
       "category": "AI, Agent & Skill",
       "starred_at": "2026-12-30T04:37:25Z",
-      "stars": 47020
+      "stars": 47027
     },
     {
       "full_name": "umarsandifajar/rapihin",
@@ -704,7 +794,7 @@
       "language": "Go",
       "category": "AI, Agent & Skill",
       "starred_at": "2026-12-30T04:02:35Z",
-      "stars": 506
+      "stars": 511
     },
     {
       "full_name": "tatv-dev/MoonAGY",
@@ -722,7 +812,7 @@
       "language": "Kotlin",
       "category": "Lainnya",
       "starred_at": "2026-12-29T23:48:48Z",
-      "stars": 7759
+      "stars": 7760
     },
     {
       "full_name": "NeoApplications/Neo-Backup",
@@ -740,7 +830,7 @@
       "language": "Python",
       "category": "AI, Agent & Skill",
       "starred_at": "2026-12-29T22:39:08Z",
-      "stars": 11626
+      "stars": 11625
     },
     {
       "full_name": "rokartur/rscode",
@@ -749,7 +839,7 @@
       "language": "Rust",
       "category": "Dev Tool, Library & Desain",
       "starred_at": "2026-12-29T22:37:35Z",
-      "stars": 17426
+      "stars": 17458
     },
     {
       "full_name": "Kurohiko-id/Kurodock",
@@ -776,7 +866,7 @@
       "language": "Rust",
       "category": "Android Root & Mod",
       "starred_at": "2026-12-29T09:31:32Z",
-      "stars": 5584
+      "stars": 5792
     },
     {
       "full_name": "cameleonnbss/dolphy-enhanced",
@@ -785,7 +875,7 @@
       "language": "Kotlin",
       "category": "Media, Audio & Streaming",
       "starred_at": "2026-12-29T08:14:58Z",
-      "stars": 661
+      "stars": 662
     },
     {
       "full_name": "monid-ai/monid",
@@ -794,7 +884,7 @@
       "language": "TypeScript",
       "category": "AI, Agent & Skill",
       "starred_at": "2026-12-29T06:50:09Z",
-      "stars": 5690
+      "stars": 5693
     },
     {
       "full_name": "ilryz/rfquickshare",
@@ -812,7 +902,7 @@
       "language": "Rust",
       "category": "Media, Audio & Streaming",
       "starred_at": "2026-12-29T01:38:23Z",
-      "stars": 863
+      "stars": 895
     },
     {
       "full_name": "etherka01/platine",
@@ -839,7 +929,7 @@
       "language": "Rust",
       "category": "AI, Agent & Skill",
       "starred_at": "2026-12-28T15:37:34Z",
-      "stars": 8843
+      "stars": 8861
     },
     {
       "full_name": "Sujalx77/Rustyrar",
@@ -848,7 +938,7 @@
       "language": "Rust",
       "category": "Aplikasi & Utilitas",
       "starred_at": "2026-12-28T15:36:33Z",
-      "stars": 1333
+      "stars": 1339
     },
     {
       "full_name": "crmne/zapfast",
@@ -857,7 +947,7 @@
       "language": "Rust",
       "category": "Aplikasi & Utilitas",
       "starred_at": "2026-12-28T15:36:30Z",
-      "stars": 7073
+      "stars": 7082
     },
     {
       "full_name": "erkamyaman/rust-anything",
@@ -866,7 +956,7 @@
       "language": "Rust",
       "category": "Dev Tool, Library & Desain",
       "starred_at": "2026-12-28T15:36:28Z",
-      "stars": 19147
+      "stars": 19172
     },
     {
       "full_name": "VRonGitHub/RustCord",
@@ -875,7 +965,7 @@
       "language": "Rust",
       "category": "Aplikasi & Utilitas",
       "starred_at": "2026-12-28T15:16:04Z",
-      "stars": 1640
+      "stars": 1644
     },
     {
       "full_name": "rustyardorg/rustyard",
@@ -884,7 +974,7 @@
       "language": "Rust",
       "category": "AI, Agent & Skill",
       "starred_at": "2026-12-28T15:13:47Z",
-      "stars": 2261
+      "stars": 2276
     },
     {
       "full_name": "danieldaeschle/rusty-teams",
@@ -893,7 +983,7 @@
       "language": "Rust",
       "category": "Aplikasi & Utilitas",
       "starred_at": "2026-12-28T15:13:41Z",
-      "stars": 4225
+      "stars": 4227
     },
     {
       "full_name": "nimbra-mail/desktop",
@@ -902,7 +992,7 @@
       "language": "Rust",
       "category": "Aplikasi & Utilitas",
       "starred_at": "2026-12-28T15:13:37Z",
-      "stars": 1804
+      "stars": 1811
     },
     {
       "full_name": "beautifulrem/tdl-next",
@@ -920,7 +1010,7 @@
       "language": "Shell",
       "category": "Android Root & Mod",
       "starred_at": "2026-12-28T14:06:44Z",
-      "stars": 922
+      "stars": 935
     },
     {
       "full_name": "ricoreanz/telegram-drive",
@@ -938,7 +1028,7 @@
       "language": "Rust",
       "category": "Ricing & Desktop UI",
       "starred_at": "2026-12-28T07:00:17Z",
-      "stars": 2977
+      "stars": 2993
     },
     {
       "full_name": "qoisyahm/wallpaper-studio",
@@ -956,7 +1046,7 @@
       "language": "Python",
       "category": "AI, Agent & Skill",
       "starred_at": "2026-12-28T06:47:24Z",
-      "stars": 7005
+      "stars": 7015
     },
     {
       "full_name": "obsidianmd/obsidian-skills",
@@ -965,7 +1055,7 @@
       "language": "Shell",
       "category": "AI, Agent & Skill",
       "starred_at": "2026-12-28T06:19:05Z",
-      "stars": 60432
+      "stars": 60445
     },
     {
       "full_name": "obsidianmd/obsidian-releases",
@@ -974,7 +1064,7 @@
       "language": "",
       "category": "Aplikasi & Utilitas",
       "starred_at": "2026-12-28T06:18:55Z",
-      "stars": 24530
+      "stars": 24532
     },
     {
       "full_name": "toeverything/AFFiNE",
@@ -983,7 +1073,7 @@
       "language": "TypeScript",
       "category": "Dev Tool, Library & Desain",
       "starred_at": "2026-12-28T06:17:58Z",
-      "stars": 83537
+      "stars": 83538
     },
     {
       "full_name": "Compass-Browser/Compass",
@@ -1001,7 +1091,7 @@
       "language": "Rust",
       "category": "Aplikasi & Utilitas",
       "starred_at": "2026-12-28T01:40:40Z",
-      "stars": 6804
+      "stars": 6831
     },
     {
       "full_name": "storytold/artcraft",
@@ -1010,7 +1100,7 @@
       "language": "Rust",
       "category": "Dev Tool, Library & Desain",
       "starred_at": "2026-12-28T01:40:08Z",
-      "stars": 44814
+      "stars": 44827
     },
     {
       "full_name": "bayurifkialghifari/cameratranslate",
@@ -1046,7 +1136,7 @@
       "language": "",
       "category": "Ricing & Desktop UI",
       "starred_at": "2026-12-27T04:55:23Z",
-      "stars": 48
+      "stars": 49
     },
     {
       "full_name": "fursonek/smooth",
@@ -1055,7 +1145,7 @@
       "language": "Rust",
       "category": "Lainnya",
       "starred_at": "2026-12-26T22:55:38Z",
-      "stars": 15693
+      "stars": 15968
     },
     {
       "full_name": "PabloSoage/Rustify",
@@ -1064,7 +1154,7 @@
       "language": "Kotlin",
       "category": "Jaringan, Server & Keamanan",
       "starred_at": "2026-12-26T13:11:09Z",
-      "stars": 86
+      "stars": 87
     },
     {
       "full_name": "Alnyz/dynamic-island",
@@ -1082,7 +1172,7 @@
       "language": "JavaScript",
       "category": "AI, Agent & Skill",
       "starred_at": "2026-12-26T07:48:39Z",
-      "stars": 230
+      "stars": 236
     },
     {
       "full_name": "rizonesoft/Notepad3",
@@ -1100,7 +1190,7 @@
       "language": "Python",
       "category": "AI, Agent & Skill",
       "starred_at": "2026-12-25T11:11:16Z",
-      "stars": 168205
+      "stars": 168323
     },
     {
       "full_name": "alpersamur3/asoft-ios",
@@ -1127,7 +1217,7 @@
       "language": "Python",
       "category": "AI, Agent & Skill",
       "starred_at": "2026-12-25T04:10:25Z",
-      "stars": 57632
+      "stars": 57635
     },
     {
       "full_name": "Fission-AI/OpenSpec",
@@ -1136,7 +1226,7 @@
       "language": "TypeScript",
       "category": "AI, Agent & Skill",
       "starred_at": "2026-12-25T04:10:10Z",
-      "stars": 78189
+      "stars": 78193
     },
     {
       "full_name": "qarmin/czkawka",
@@ -1145,7 +1235,7 @@
       "language": "Rust",
       "category": "Media, Audio & Streaming",
       "starred_at": "2026-12-25T03:01:20Z",
-      "stars": 37003
+      "stars": 37010
     },
     {
       "full_name": "harbroi/Memories",
@@ -1154,7 +1244,7 @@
       "language": "Kotlin",
       "category": "Aplikasi & Utilitas",
       "starred_at": "2026-12-25T01:37:34Z",
-      "stars": 9
+      "stars": 10
     },
     {
       "full_name": "BhargavPalan/DisableFlagSecureZygisk",
@@ -1199,7 +1289,7 @@
       "language": "Rust",
       "category": "Lainnya",
       "starred_at": "2026-12-23T01:07:35Z",
-      "stars": 94
+      "stars": 95
     },
     {
       "full_name": "UnnamedPeople-Chin/zeph",
@@ -1217,7 +1307,7 @@
       "language": "Python",
       "category": "AI, Agent & Skill",
       "starred_at": "2026-12-22T23:06:14Z",
-      "stars": 151762
+      "stars": 151792
     },
     {
       "full_name": "AppFlowy-IO/AppFlowy",
@@ -1226,7 +1316,7 @@
       "language": "Dart",
       "category": "Aplikasi & Utilitas",
       "starred_at": "2026-12-22T23:06:11Z",
-      "stars": 81171
+      "stars": 81174
     },
     {
       "full_name": "upscayl/upscayl",
@@ -1235,7 +1325,7 @@
       "language": "TypeScript",
       "category": "AI, Agent & Skill",
       "starred_at": "2026-12-22T23:06:08Z",
-      "stars": 55445
+      "stars": 55454
     },
     {
       "full_name": "webadderallorg/Recordly",
@@ -1244,7 +1334,7 @@
       "language": "TypeScript",
       "category": "Media, Audio & Streaming",
       "starred_at": "2026-12-22T23:06:05Z",
-      "stars": 39133
+      "stars": 39147
     },
     {
       "full_name": "Stirling-Tools/Stirling-PDF",
@@ -1253,7 +1343,7 @@
       "language": "TypeScript",
       "category": "Jaringan, Server & Keamanan",
       "starred_at": "2026-12-22T22:01:33Z",
-      "stars": 100499
+      "stars": 100515
     },
     {
       "full_name": "adileo/squirreldisk",
@@ -1262,7 +1352,7 @@
       "language": "Rust",
       "category": "Jaringan, Server & Keamanan",
       "starred_at": "2026-12-22T22:01:14Z",
-      "stars": 2920
+      "stars": 2922
     },
     {
       "full_name": "debpalash/VoiceStudio",
@@ -1271,7 +1361,7 @@
       "language": "Python",
       "category": "AI, Agent & Skill",
       "starred_at": "2026-12-22T22:00:40Z",
-      "stars": 139428
+      "stars": 139514
     },
     {
       "full_name": "rustdesk/rustdesk",
@@ -1280,7 +1370,7 @@
       "language": "Rust",
       "category": "Ricing & Desktop UI",
       "starred_at": "2026-12-22T21:59:59Z",
-      "stars": 139138
+      "stars": 139172
     },
     {
       "full_name": "AfkarH81/ios-riva",
@@ -1298,7 +1388,7 @@
       "language": "",
       "category": "Aplikasi & Utilitas",
       "starred_at": "2026-12-21T22:22:26Z",
-      "stars": 952
+      "stars": 959
     },
     {
       "full_name": "Ray-lea/Argus",
@@ -1307,7 +1397,7 @@
       "language": "Rust",
       "category": "Aplikasi & Utilitas",
       "starred_at": "2026-12-21T14:27:04Z",
-      "stars": 47729
+      "stars": 47944
     },
     {
       "full_name": "wongsxs/hp-bekas-jadi-cloud",
@@ -1334,7 +1424,7 @@
       "language": "Rust",
       "category": "OS, Hackintosh & Emulasi",
       "starred_at": "2026-12-21T11:35:24Z",
-      "stars": 1706
+      "stars": 1715
     },
     {
       "full_name": "Immortal-Protocols/VioletOS",
@@ -1370,7 +1460,7 @@
       "language": "Python",
       "category": "Jaringan, Server & Keamanan",
       "starred_at": "2026-12-20T14:37:13Z",
-      "stars": 125001
+      "stars": 125033
     },
     {
       "full_name": "imribiy/XOS",
@@ -1379,7 +1469,7 @@
       "language": "Rust",
       "category": "Android Root & Mod",
       "starred_at": "2026-12-20T14:29:26Z",
-      "stars": 163
+      "stars": 164
     },
     {
       "full_name": "bayurifkialghifari/cameratransfer",
@@ -1415,7 +1505,7 @@
       "language": "TypeScript",
       "category": "Android Root & Mod",
       "starred_at": "2026-12-20T02:26:16Z",
-      "stars": 1433
+      "stars": 1434
     },
     {
       "full_name": "Synergy-Tweaks/SynergyOS",
@@ -1433,7 +1523,7 @@
       "language": "Kotlin",
       "category": "AI, Agent & Skill",
       "starred_at": "2026-12-20T01:13:47Z",
-      "stars": 12430
+      "stars": 12436
     },
     {
       "full_name": "Bndrwe/bob",
@@ -1442,7 +1532,7 @@
       "language": "Python",
       "category": "AI, Agent & Skill",
       "starred_at": "2026-12-20T00:28:48Z",
-      "stars": 5756
+      "stars": 5827
     },
     {
       "full_name": "fandiplay/Makalah-Builder",
@@ -1469,7 +1559,7 @@
       "language": "C",
       "category": "Jaringan, Server & Keamanan",
       "starred_at": "2026-12-19T07:43:20Z",
-      "stars": 15483
+      "stars": 15496
     },
     {
       "full_name": "homieyangg/muse-auto-approve",
@@ -1496,7 +1586,7 @@
       "language": "C++",
       "category": "OS, Hackintosh & Emulasi",
       "starred_at": "2026-12-18T16:35:55Z",
-      "stars": 622
+      "stars": 624
     },
     {
       "full_name": "Waenhancer-Dev/WaEnhancer",
@@ -1559,7 +1649,7 @@
       "language": "C++",
       "category": "OS, Hackintosh & Emulasi",
       "starred_at": "2026-12-16T22:36:09Z",
-      "stars": 551
+      "stars": 550
     },
     {
       "full_name": "PopostAI/popost",
@@ -1568,7 +1658,7 @@
       "language": "TypeScript",
       "category": "AI, Agent & Skill",
       "starred_at": "2026-12-16T22:06:11Z",
-      "stars": 14384
+      "stars": 14451
     },
     {
       "full_name": "linx-systems/clamui",
@@ -1586,7 +1676,7 @@
       "language": "",
       "category": "AI, Agent & Skill",
       "starred_at": "2026-12-16T13:07:03Z",
-      "stars": 938
+      "stars": 945
     },
     {
       "full_name": "aicodedecode/awesome-muse-skills",
@@ -1595,7 +1685,7 @@
       "language": "Python",
       "category": "AI, Agent & Skill",
       "starred_at": "2026-12-16T13:06:43Z",
-      "stars": 1389
+      "stars": 1402
     },
     {
       "full_name": "vercel-labs/skills",
@@ -1604,7 +1694,7 @@
       "language": "TypeScript",
       "category": "AI, Agent & Skill",
       "starred_at": "2026-12-16T13:04:00Z",
-      "stars": 46117
+      "stars": 46142
     },
     {
       "full_name": "dreamhunter2333/cloudflare_temp_email",
@@ -1613,7 +1703,7 @@
       "language": "TypeScript",
       "category": "Jaringan, Server & Keamanan",
       "starred_at": "2026-12-16T10:40:08Z",
-      "stars": 12342
+      "stars": 12343
     },
     {
       "full_name": "tiann/iDroid",
@@ -1622,7 +1712,7 @@
       "language": "C++",
       "category": "OS, Hackintosh & Emulasi",
       "starred_at": "2026-12-16T01:49:40Z",
-      "stars": 25701
+      "stars": 25843
     },
     {
       "full_name": "gka/chroma.js",
@@ -1640,7 +1730,7 @@
       "language": "TypeScript",
       "category": "Dev Tool, Library & Desain",
       "starred_at": "2026-12-15T22:03:09Z",
-      "stars": 132268
+      "stars": 132289
     },
     {
       "full_name": "VoltAgent/awesome-design-md",
@@ -1649,7 +1739,7 @@
       "language": "",
       "category": "AI, Agent & Skill",
       "starred_at": "2026-12-15T22:02:59Z",
-      "stars": 150436
+      "stars": 150546
     },
     {
       "full_name": "dembrandt/dembrandt",
@@ -1658,7 +1748,7 @@
       "language": "TypeScript",
       "category": "AI, Agent & Skill",
       "starred_at": "2026-12-15T22:02:50Z",
-      "stars": 4406
+      "stars": 4409
     },
     {
       "full_name": "Mahmud0808/PixelLauncherEnhanced",
@@ -1667,7 +1757,7 @@
       "language": "Kotlin",
       "category": "Android Root & Mod",
       "starred_at": "2026-12-15T17:02:22Z",
-      "stars": 672
+      "stars": 674
     },
     {
       "full_name": "CATCHINGL/O.status",
@@ -1685,7 +1775,7 @@
       "language": "JavaScript",
       "category": "Aplikasi & Utilitas",
       "starred_at": "2026-12-15T02:44:42Z",
-      "stars": 1024
+      "stars": 1031
     },
     {
       "full_name": "Pancau021/Trebuchet-Mod",
@@ -1739,7 +1829,7 @@
       "language": "Rust",
       "category": "Dev Tool, Library & Desain",
       "starred_at": "2026-12-13T20:46:08Z",
-      "stars": 1328
+      "stars": 1345
     },
     {
       "full_name": "andrew-babo/muse4ai",
@@ -1748,7 +1838,7 @@
       "language": "TypeScript",
       "category": "AI, Agent & Skill",
       "starred_at": "2026-12-13T01:02:26Z",
-      "stars": 2995
+      "stars": 2998
     },
     {
       "full_name": "omacom/omarchy",
@@ -1757,7 +1847,7 @@
       "language": "Shell",
       "category": "OS, Hackintosh & Emulasi",
       "starred_at": "2026-12-12T14:36:13Z",
-      "stars": 49326
+      "stars": 49332
     },
     {
       "full_name": "southstar21dev/southstar21-patches",
@@ -1766,7 +1856,7 @@
       "language": "Java",
       "category": "Android Root & Mod",
       "starred_at": "2026-12-12T13:51:49Z",
-      "stars": 130
+      "stars": 133
     },
     {
       "full_name": "Mahmud0808/TeleDrive",
@@ -1775,7 +1865,7 @@
       "language": "Kotlin",
       "category": "Media, Audio & Streaming",
       "starred_at": "2026-12-12T10:41:50Z",
-      "stars": 1500
+      "stars": 1505
     },
     {
       "full_name": "glzr-io/glazewm",
@@ -1793,7 +1883,7 @@
       "language": "Python",
       "category": "Ricing & Desktop UI",
       "starred_at": "2026-12-12T08:22:19Z",
-      "stars": 6010
+      "stars": 6012
     },
     {
       "full_name": "SleepyCatHey/Ultimate-Win11-Setup",
@@ -1811,7 +1901,7 @@
       "language": "QML",
       "category": "Ricing & Desktop UI",
       "starred_at": "2026-12-12T07:27:41Z",
-      "stars": 13973
+      "stars": 13976
     },
     {
       "full_name": "pctrade/end4-pC",
@@ -1820,7 +1910,7 @@
       "language": "QML",
       "category": "Ricing & Desktop UI",
       "starred_at": "2026-12-12T07:11:56Z",
-      "stars": 4117
+      "stars": 4118
     },
     {
       "full_name": "fallahibagaskara/muse-switcher",
@@ -1838,7 +1928,7 @@
       "language": "TypeScript",
       "category": "AI, Agent & Skill",
       "starred_at": "2026-12-12T06:20:39Z",
-      "stars": 379
+      "stars": 382
     },
     {
       "full_name": "ENDFI3LD/RevivalSide",
@@ -1856,7 +1946,7 @@
       "language": "Rust",
       "category": "AI, Agent & Skill",
       "starred_at": "2026-12-12T01:03:44Z",
-      "stars": 47736
+      "stars": 47812
     },
     {
       "full_name": "LiberNT/LiberNT",
@@ -1865,7 +1955,7 @@
       "language": "C",
       "category": "OS, Hackintosh & Emulasi",
       "starred_at": "2026-12-11T22:03:12Z",
-      "stars": 3645
+      "stars": 3651
     },
     {
       "full_name": "AsInsideOut/miunlocktool",
@@ -1883,7 +1973,7 @@
       "language": "Kotlin",
       "category": "Media, Audio & Streaming",
       "starred_at": "2026-12-10T23:33:51Z",
-      "stars": 17044
+      "stars": 17056
     },
     {
       "full_name": "libre-tube/LibreTube",
@@ -1892,7 +1982,7 @@
       "language": "Kotlin",
       "category": "Lainnya",
       "starred_at": "2026-12-10T23:32:07Z",
-      "stars": 13274
+      "stars": 13276
     },
     {
       "full_name": "InfinityLoop1308/PipePipe",
@@ -1901,7 +1991,7 @@
       "language": "Shell",
       "category": "Media, Audio & Streaming",
       "starred_at": "2026-12-10T23:31:32Z",
-      "stars": 7637
+      "stars": 7638
     },
     {
       "full_name": "AdAway/AdAway",
@@ -1910,7 +2000,7 @@
       "language": "C",
       "category": "Jaringan, Server & Keamanan",
       "starred_at": "2026-12-10T23:20:03Z",
-      "stars": 9809
+      "stars": 9810
     },
     {
       "full_name": "VR-25/acc",
@@ -1919,7 +2009,7 @@
       "language": "Shell",
       "category": "Android Root & Mod",
       "starred_at": "2026-12-10T22:53:27Z",
-      "stars": 2516
+      "stars": 2517
     },
     {
       "full_name": "kinginu/PixelMask",
@@ -1937,7 +2027,7 @@
       "language": "Kotlin",
       "category": "Android Root & Mod",
       "starred_at": "2026-12-10T22:11:43Z",
-      "stars": 8175
+      "stars": 8187
     },
     {
       "full_name": "REAndroid/APKEditor",
@@ -1946,7 +2036,7 @@
       "language": "Java",
       "category": "Android Root & Mod",
       "starred_at": "2026-12-10T22:09:23Z",
-      "stars": 2509
+      "stars": 2510
     },
     {
       "full_name": "fnatyx/musenatix",
@@ -1973,7 +2063,7 @@
       "language": "Rust",
       "category": "Media, Audio & Streaming",
       "starred_at": "2026-12-10T06:44:03Z",
-      "stars": 7365
+      "stars": 7379
     },
     {
       "full_name": "alpersamur3/asoft-ios-android",
@@ -1982,7 +2072,7 @@
       "language": "Java",
       "category": "OS, Hackintosh & Emulasi",
       "starred_at": "2026-12-10T03:05:12Z",
-      "stars": 1284
+      "stars": 1285
     },
     {
       "full_name": "25Dark25/Tinycorder",
@@ -1991,7 +2081,7 @@
       "language": "Rust",
       "category": "Ricing & Desktop UI",
       "starred_at": "2026-12-09T21:53:11Z",
-      "stars": 1009
+      "stars": 1014
     },
     {
       "full_name": "a-ghorbani/pocketpal-ai",
@@ -2000,7 +2090,7 @@
       "language": "TypeScript",
       "category": "AI, Agent & Skill",
       "starred_at": "2026-12-09T04:02:13Z",
-      "stars": 10971
+      "stars": 10975
     },
     {
       "full_name": "Kutuyyy/Gemini-Pro",
@@ -2018,7 +2108,7 @@
       "language": "C++",
       "category": "OS, Hackintosh & Emulasi",
       "starred_at": "2026-12-08T21:43:09Z",
-      "stars": 9142
+      "stars": 9168
     },
     {
       "full_name": "peraja/fast-explorer",
@@ -2063,7 +2153,7 @@
       "language": "Swift",
       "category": "OS, Hackintosh & Emulasi",
       "starred_at": "2026-12-07T07:12:13Z",
-      "stars": 2845
+      "stars": 2851
     },
     {
       "full_name": "sudiptacmd/homedroid",
@@ -2072,7 +2162,7 @@
       "language": "Kotlin",
       "category": "Jaringan, Server & Keamanan",
       "starred_at": "2026-12-07T02:51:00Z",
-      "stars": 5718
+      "stars": 5733
     },
     {
       "full_name": "agnogad/ohmyrust",
@@ -2090,7 +2180,7 @@
       "language": "Kotlin",
       "category": "Android Root & Mod",
       "starred_at": "2026-12-06T21:55:38Z",
-      "stars": 5200
+      "stars": 5207
     },
     {
       "full_name": "ravindu644/Droidspaces-OSS",
@@ -2099,7 +2189,7 @@
       "language": "Kotlin",
       "category": "Android Root & Mod",
       "starred_at": "2026-12-05T23:08:49Z",
-      "stars": 3916
+      "stars": 3922
     },
     {
       "full_name": "Jakeschincariol/replica-skill",
@@ -2108,7 +2198,7 @@
       "language": "Python",
       "category": "AI, Agent & Skill",
       "starred_at": "2026-12-05T06:03:18Z",
-      "stars": 13482
+      "stars": 13493
     },
     {
       "full_name": "wesmar/wsa-next",
@@ -2117,7 +2207,7 @@
       "language": "C++",
       "category": "Android Root & Mod",
       "starred_at": "2026-12-04T22:46:02Z",
-      "stars": 2795
+      "stars": 2800
     },
     {
       "full_name": "hafizhlf/lintas-vpn",
@@ -2135,7 +2225,7 @@
       "language": "Rust",
       "category": "AI, Agent & Skill",
       "starred_at": "2026-12-04T12:49:31Z",
-      "stars": 2698
+      "stars": 2717
     },
     {
       "full_name": "aksell1800/LocalServers",
@@ -2153,7 +2243,7 @@
       "language": "HTML",
       "category": "AI, Agent & Skill",
       "starred_at": "2026-12-03T09:04:39Z",
-      "stars": 5080
+      "stars": 5142
     },
     {
       "full_name": "WargaSlowy/slowy-env",
@@ -2171,7 +2261,7 @@
       "language": "Kotlin",
       "category": "Media, Audio & Streaming",
       "starred_at": "2026-12-03T02:23:04Z",
-      "stars": 12950
+      "stars": 13003
     },
     {
       "full_name": "AKARandy/oh-my-monev",
@@ -2198,7 +2288,7 @@
       "language": "Rust",
       "category": "Aplikasi & Utilitas",
       "starred_at": "2026-12-03T01:14:31Z",
-      "stars": 564
+      "stars": 566
     },
     {
       "full_name": "AFK-surf/xnulinux",
@@ -2207,7 +2297,7 @@
       "language": "C",
       "category": "OS, Hackintosh & Emulasi",
       "starred_at": "2026-12-02T23:54:55Z",
-      "stars": 7073
+      "stars": 7075
     },
     {
       "full_name": "Inhishonor/awesome-linux-desktop",
@@ -2225,7 +2315,7 @@
       "language": "Rust",
       "category": "Dev Tool, Library & Desain",
       "starred_at": "2026-12-01T07:22:33Z",
-      "stars": 15744
+      "stars": 15752
     },
     {
       "full_name": "Koimsurai/Arke",
@@ -2234,7 +2324,7 @@
       "language": "Rust",
       "category": "Aplikasi & Utilitas",
       "starred_at": "2026-12-01T06:58:30Z",
-      "stars": 34697
+      "stars": 34890
     },
     {
       "full_name": "gelenmedya/rustyfiles",
@@ -2243,7 +2333,7 @@
       "language": "Rust",
       "category": "Aplikasi & Utilitas",
       "starred_at": "2026-12-01T06:58:26Z",
-      "stars": 29136
+      "stars": 29270
     },
     {
       "full_name": "rushiranpise/Shizuku-Next",
@@ -2252,7 +2342,7 @@
       "language": "Kotlin",
       "category": "Android Root & Mod",
       "starred_at": "2026-12-01T02:58:01Z",
-      "stars": 4711
+      "stars": 4733
     },
     {
       "full_name": "staryone/motlab",
@@ -2297,7 +2387,7 @@
       "language": "TypeScript",
       "category": "Dev Tool, Library & Desain",
       "starred_at": "2026-11-30T01:40:02Z",
-      "stars": 659
+      "stars": 661
     },
     {
       "full_name": "mehedieh/paperink",
@@ -2315,7 +2405,7 @@
       "language": "Kotlin",
       "category": "Lainnya",
       "starred_at": "2026-11-29T22:18:54Z",
-      "stars": 859
+      "stars": 860
     },
     {
       "full_name": "likelikeslike/ViPERFX_RE",
@@ -2351,7 +2441,7 @@
       "language": "Python",
       "category": "AI, Agent & Skill",
       "starred_at": "2026-11-27T08:36:44Z",
-      "stars": 1375
+      "stars": 1374
     },
     {
       "full_name": "kuloryan1/dell-7210-hackintosh",
@@ -2369,7 +2459,7 @@
       "language": "Rust",
       "category": "Ricing & Desktop UI",
       "starred_at": "2026-11-26T22:19:43Z",
-      "stars": 22477
+      "stars": 22599
     },
     {
       "full_name": "alesha-pro/llm.asm",
@@ -2378,7 +2468,7 @@
       "language": "Assembly",
       "category": "AI, Agent & Skill",
       "starred_at": "2026-11-26T15:38:33Z",
-      "stars": 10033
+      "stars": 10037
     },
     {
       "full_name": "finktheartist/sakuga-vfx",
@@ -2387,11 +2477,11 @@
       "language": "JavaScript",
       "category": "Dev Tool, Library & Desain",
       "starred_at": "2026-11-26T15:32:38Z",
-      "stars": 1784
+      "stars": 1786
     },
     {
-      "full_name": "7wp81x/NRSuite",
-      "url": "https://github.com/7wp81x/NRSuite",
+      "full_name": "NRSuite/termux-cli",
+      "url": "https://github.com/NRSuite/termux-cli",
       "description": "NRSuite a wireless security testing toolkit for Android with no root required. Uses a $3 ESP32 over USB to add Wi-Fi packet capture, WPA2/PMKID handshake grabbing, BLE HID keyboard injection, USB mass storage, and BadUSB payloads to any Android phone through Termux.",
       "language": "C++",
       "category": "Jaringan, Server & Keamanan",
@@ -2495,7 +2585,7 @@
       "language": "Rust",
       "category": "Dev Tool, Library & Desain",
       "starred_at": "2026-11-24T11:47:25Z",
-      "stars": 58663
+      "stars": 58749
     },
     {
       "full_name": "KhanhNguyen9872/GLTools_mod_Xposed",
@@ -2558,7 +2648,7 @@
       "language": "C",
       "category": "Android Root & Mod",
       "starred_at": "2026-11-21T05:58:02Z",
-      "stars": 11979
+      "stars": 11981
     },
     {
       "full_name": "Zackriya-Solutions/meetily",
@@ -2567,7 +2657,7 @@
       "language": "Rust",
       "category": "AI, Agent & Skill",
       "starred_at": "2026-11-20T02:22:32Z",
-      "stars": 33918
+      "stars": 33956
     },
     {
       "full_name": "WaEnhancerX/WaEnhancer",
@@ -2594,7 +2684,7 @@
       "language": "JavaScript",
       "category": "OS, Hackintosh & Emulasi",
       "starred_at": "2026-11-17T19:11:16Z",
-      "stars": 14267
+      "stars": 14275
     },
     {
       "full_name": "anefzaoui/misterdownloadmanager",
@@ -2603,7 +2693,7 @@
       "language": "Rust",
       "category": "Media, Audio & Streaming",
       "starred_at": "2026-11-12T01:56:34Z",
-      "stars": 29096
+      "stars": 29179
     },
     {
       "full_name": "morluto/rea",
@@ -2612,7 +2702,7 @@
       "language": "TypeScript",
       "category": "Dev Tool, Library & Desain",
       "starred_at": "2026-11-10T07:56:29Z",
-      "stars": 519734
+      "stars": 520012
     },
     {
       "full_name": "FRCHN-GSTN/MenulisCep4t",
@@ -2630,7 +2720,7 @@
       "language": "Python",
       "category": "Riset & Akademik",
       "starred_at": "2026-11-10T07:50:54Z",
-      "stars": 62378
+      "stars": 62394
     },
     {
       "full_name": "apissaj/humanizer-id",
@@ -2666,7 +2756,7 @@
       "language": "Kotlin",
       "category": "Media, Audio & Streaming",
       "starred_at": "2026-11-07T02:55:43Z",
-      "stars": 9609
+      "stars": 9614
     },
     {
       "full_name": "lzhoang2801/OpCore-Simplify",
@@ -2684,7 +2774,7 @@
       "language": "Rust",
       "category": "Aplikasi & Utilitas",
       "starred_at": "2026-11-02T10:11:46Z",
-      "stars": 11717
+      "stars": 11744
     },
     {
       "full_name": "sp00nznet/recomp-launcher",
@@ -2720,7 +2810,7 @@
       "language": "Rust",
       "category": "Media, Audio & Streaming",
       "starred_at": "2026-10-29T23:35:29Z",
-      "stars": 8877
+      "stars": 8923
     },
     {
       "full_name": "net-merge/net-merge",
@@ -2729,7 +2819,7 @@
       "language": "Go",
       "category": "Jaringan, Server & Keamanan",
       "starred_at": "2026-10-27T06:29:52Z",
-      "stars": 5503
+      "stars": 5542
     },
     {
       "full_name": "DEVIROYrus/gatefold-foobar2000",
@@ -2738,7 +2828,7 @@
       "language": "",
       "category": "Media, Audio & Streaming",
       "starred_at": "2026-10-23T03:06:49Z",
-      "stars": 216
+      "stars": 217
     },
     {
       "full_name": "megabitsenmzq/OSWarp",
@@ -2765,7 +2855,7 @@
       "language": "C#",
       "category": "Aplikasi & Utilitas",
       "starred_at": "2026-10-12T00:26:17Z",
-      "stars": 23372
+      "stars": 23376
     },
     {
       "full_name": "storytold/photocraft",
@@ -2774,7 +2864,7 @@
       "language": "Rust",
       "category": "Media, Audio & Streaming",
       "starred_at": "2026-10-10T01:47:16Z",
-      "stars": 87365
+      "stars": 87402
     },
     {
       "full_name": "zeroa234/ryza-ai-revive",
@@ -2828,7 +2918,7 @@
       "language": "C++",
       "category": "Android Root & Mod",
       "starred_at": "2026-10-05T10:36:43Z",
-      "stars": 3726
+      "stars": 3729
     },
     {
       "full_name": "awesome-android-root/awesome-android-root",
@@ -2837,7 +2927,7 @@
       "language": "TypeScript",
       "category": "Android Root & Mod",
       "starred_at": "2026-10-05T10:29:34Z",
-      "stars": 7134
+      "stars": 7136
     },
     {
       "full_name": "Rev4N1/GPhotosUnlimited",
@@ -2882,7 +2972,7 @@
       "language": "Kotlin",
       "category": "Aplikasi & Utilitas",
       "starred_at": "2026-09-28T03:59:11Z",
-      "stars": 1205
+      "stars": 1206
     },
     {
       "full_name": "miqdadbadjuber/anti-slop",
@@ -2891,7 +2981,7 @@
       "language": "Python",
       "category": "AI, Agent & Skill",
       "starred_at": "2026-09-28T02:31:07Z",
-      "stars": 12198
+      "stars": 12229
     },
     {
       "full_name": "Adytm404/whatsapp-web.view",
@@ -2918,7 +3008,7 @@
       "language": "JavaScript",
       "category": "Dev Tool, Library & Desain",
       "starred_at": "2026-09-06T00:51:44Z",
-      "stars": 71083
+      "stars": 71114
     },
     {
       "full_name": "Universal-Debloater-Alliance/universal-android-debloater-next-generation",
@@ -2927,7 +3017,7 @@
       "language": "Rust",
       "category": "Android Root & Mod",
       "starred_at": "2026-08-04T06:30:54Z",
-      "stars": 11044
+      "stars": 11049
     },
     {
       "full_name": "Automattic/harper",
@@ -2936,7 +3026,7 @@
       "language": "Rust",
       "category": "Dev Tool, Library & Desain",
       "starred_at": "2026-07-23T22:21:28Z",
-      "stars": 18764
+      "stars": 18765
     },
     {
       "full_name": "mornyeapp/Mornye",
@@ -2945,7 +3035,7 @@
       "language": "Dart",
       "category": "Media, Audio & Streaming",
       "starred_at": "2026-07-20T04:18:34Z",
-      "stars": 9204
+      "stars": 9210
     },
     {
       "full_name": "Kurohiko-id/Kurohiko-Stream-kit-AIO",

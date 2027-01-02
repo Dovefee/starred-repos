@@ -1,42 +1,42 @@
 # Starred repositories
 
 Automatically synced from [@Dovefee's public GitHub stars](https://github.com/Dovefee?tab=stars).
-Total: **328** repositories · Latest star: **2027-01-02** (UTC) · Ordered from newest star to oldest.
+Total: **338** repositories · Latest star: **2027-01-02** (UTC) · Ordered from newest star to oldest.
 
 ## Ringkasan kategori
 
 | Kategori | Jumlah |
 | --- | ---: |
 | [Riset & Akademik](#riset-akademik) | 7 |
-| [AI, Agent & Skill](#ai-agent-skill) | 63 |
+| [AI, Agent & Skill](#ai-agent-skill) | 68 |
 | [Android Root & Mod](#android-root-mod) | 48 |
 | [OS, Hackintosh & Emulasi](#os-hackintosh-emulasi) | 24 |
 | [Ricing & Desktop UI](#ricing-desktop-ui) | 23 |
 | [Jaringan, Server & Keamanan](#jaringan-server-keamanan) | 22 |
 | [Media, Audio & Streaming](#media-audio-streaming) | 30 |
 | [Dev Tool, Library & Desain](#dev-tool-library-desain) | 24 |
-| [Aplikasi & Utilitas](#aplikasi-utilitas) | 52 |
-| [Lainnya](#lainnya) | 35 |
+| [Aplikasi & Utilitas](#aplikasi-utilitas) | 56 |
+| [Lainnya](#lainnya) | 36 |
 
 ## Baru Di-star (15 Terbaru)
 
 | Repository | Description | Language | Starred (UTC) |
 | --- | --- | --- | --- |
+| [tanmayxverma/skylocker](https://github.com/tanmayxverma/skylocker) | Open-source web drive powered by Telegram. Upload, preview, and organize files straight from your browser to Saved Messages with optional AES-256-GCM Vault encryption self-hostable Cloud mode with share links under development. | TypeScript | 2027-01-02 |
+| [RyanYuuki/AnymeX](https://github.com/RyanYuuki/AnymeX) | An Open Source app for Tracking Multi Service (AL, MAL, SIMKL) | Dart | 2027-01-02 |
+| [nishant713/woa-pipa-v2](https://github.com/nishant713/woa-pipa-v2) | Windows 11 bring up for pipa (Xiaomi Pad 6) - v2 continuation | C | 2027-01-02 |
+| [chayanforyou/OpenScanner](https://github.com/chayanforyou/OpenScanner) | A free, open source alternative to paid scanner apps. Scan, clean up, edit and share documents on Android and iOS, fully offline. No account, no ads. | Kotlin | 2027-01-02 |
+| [opendatalab/MinerU](https://github.com/opendatalab/MinerU) | Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows. | Python | 2027-01-02 |
+| [yetone/alma](https://github.com/yetone/alma) | AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android | Go | 2027-01-02 |
+| [infiniflow/ragflow](https://github.com/infiniflow/ragflow) | RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure. | Go | 2027-01-02 |
+| [openai/codex](https://github.com/openai/codex) | Coding agent that runs in your terminal | Rust | 2027-01-02 |
+| [browser-use/browser-use](https://github.com/browser-use/browser-use) | Stealth browser infrastructure for AI agents. | Python | 2027-01-02 |
+| [microsoft/markitdown](https://github.com/microsoft/markitdown) | Python tool for converting files and office documents to Markdown. | Python | 2027-01-02 |
 | [MarcelinoBudiman/make-disney-animation](https://github.com/MarcelinoBudiman/make-disney-animation) | AI agent skill for cinematic procedural 3D/2D animation (Disney 12 Principles, GLSL VFX, 7-stem stereo sound) in Remotion & Three.js | HTML | 2027-01-02 |
 | [Khizarshah01/cloche](https://github.com/Khizarshah01/cloche) | Your whole menu bar, under glass. A free Mac app. | Swift | 2027-01-01 |
 | [crafter-station/Muelle](https://github.com/crafter-station/Muelle) | A lightweight, macOS-style dock for Windows 11, with glass visuals, smooth magnification, and Genie effect. | Rust | 2027-01-01 |
 | [openindo/openindo.com](https://github.com/openindo/openindo.com) | Free developer domains (.indo.dev), Anycast DNS, Custom NS, RDAP/WHOIS, MCP for AI agents & 259+ free tiers. Powered by indo.domains. | JavaScript | 2027-01-01 |
 | [mhtfqq/winverdict](https://github.com/mhtfqq/winverdict) | Find out why Windows 11 is slow, with proof. Offline, read-only performance auditor in pure Rust, with instant file search and a duplicate finder. | Rust | 2027-01-01 |
-| [kotlalipopus/Expressive-Keyboard](https://github.com/kotlalipopus/Expressive-Keyboard) | Material 3 Expressive keyboard for Android: glide typing, themes, and JavaScript plugins | Kotlin | 2027-01-01 |
-| [fajarghifar/md-preview](https://github.com/fajarghifar/md-preview) | A lightweight, distraction-free Markdown editor, live preview, and sharing app built with Laravel, Tailwind CSS v4, and Alpine.js. | Blade | 2027-01-01 |
-| [cloudflare/computer](https://github.com/cloudflare/computer) | Give your agent a computer 👾 | TypeScript | 2027-01-01 |
-| [Spidermonkey1234/gleam-os](https://github.com/Spidermonkey1234/gleam-os) | GleamOS by Gleam Studios — 350 MB RAM Liquid Glass OS (Debian 13 + Wayland) that revives old PCs and runs Windows .EXE, Android .APK, macOS .DMG & Linux apps. 100% Free & Open Source. | C | 2027-01-01 |
-| [inui-ai/filedeck-inui](https://github.com/inui-ai/filedeck-inui) | FileDeck is a Windows desktop file manager, Google Drive sync dashboard and organize local files automatically. | TypeScript | 2027-01-01 |
-| [simply-aksan/NSFWAIGEN-PC-Release](https://github.com/simply-aksan/NSFWAIGEN-PC-Release) | AI-powered image generator for creating adult-oriented digital artwork. Customize prompts, explore artistic styles, and bring creative ideas to life. | — | 2027-01-01 |
-| [PurpleDoubleD/locally-uncensored](https://github.com/PurpleDoubleD/locally-uncensored) | The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required. | TypeScript | 2027-01-01 |
-| [adetxt/bloodmark](https://github.com/adetxt/bloodmark) | A notes app for the Mac that weighs less than a song. 6.7 MB, native, works on plain Markdown files and opens Obsidian vaults as they are. | JavaScript | 2027-01-01 |
-| [asgeirtj/system_prompts_leaks](https://github.com/asgeirtj/system_prompts_leaks) | Leaked system prompts of ChatGPT, Claude, Gemini and more. The hidden system prompt of every popular chatbot, in full, every version since May 2025. Also Anthropic Claude Code, OpenAI Codex, Google Antigravity, xAI Grok, Meta Muse, Moonshot Kimi, Alibaba Qwen, Z.ai GLM ZCode, MiniMax, Cursor, Perplexity, DeepSeek and 30+ others. Updated daily. | JavaScript | 2027-01-01 |
-| [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) | The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model. | Python | 2027-01-01 |
 
 ## Riset & Akademik
 
@@ -56,6 +56,11 @@ Total: **328** repositories · Latest star: **2027-01-02** (UTC) · Ordered from
 
 | Repository | Description | Language | Starred (UTC) |
 | --- | --- | --- | --- |
+| [opendatalab/MinerU](https://github.com/opendatalab/MinerU) | Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows. | Python | 2027-01-02 |
+| [yetone/alma](https://github.com/yetone/alma) | AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android | Go | 2027-01-02 |
+| [infiniflow/ragflow](https://github.com/infiniflow/ragflow) | RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure. | Go | 2027-01-02 |
+| [openai/codex](https://github.com/openai/codex) | Coding agent that runs in your terminal | Rust | 2027-01-02 |
+| [browser-use/browser-use](https://github.com/browser-use/browser-use) | Stealth browser infrastructure for AI agents. | Python | 2027-01-02 |
 | [MarcelinoBudiman/make-disney-animation](https://github.com/MarcelinoBudiman/make-disney-animation) | AI agent skill for cinematic procedural 3D/2D animation (Disney 12 Principles, GLSL VFX, 7-stem stereo sound) in Remotion & Three.js | HTML | 2027-01-02 |
 | [openindo/openindo.com](https://github.com/openindo/openindo.com) | Free developer domains (.indo.dev), Anycast DNS, Custom NS, RDAP/WHOIS, MCP for AI agents & 259+ free tiers. Powered by indo.domains. | JavaScript | 2027-01-01 |
 | [PurpleDoubleD/locally-uncensored](https://github.com/PurpleDoubleD/locally-uncensored) | The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required. | TypeScript | 2027-01-01 |
@@ -259,7 +264,7 @@ Total: **328** repositories · Latest star: **2027-01-02** (UTC) · Ordered from
 | [sudiptacmd/homedroid](https://github.com/sudiptacmd/homedroid) | Turn an old Android phone into a home server: SSH, web hosting, Jellyfin with hardware transcoding, Immich, qBittorrent, Home Assistant and a web dashboard. No root. | Kotlin | 2026-12-07 |
 | [hafizhlf/lintas-vpn](https://github.com/hafizhlf/lintas-vpn) | — | Kotlin | 2026-12-04 |
 | [aksell1800/LocalServers](https://github.com/aksell1800/LocalServers) | — | HTML | 2026-12-04 |
-| [7wp81x/NRSuite](https://github.com/7wp81x/NRSuite) | NRSuite a wireless security testing toolkit for Android with no root required. Uses a $3 ESP32 over USB to add Wi-Fi packet capture, WPA2/PMKID handshake grabbing, BLE HID keyboard injection, USB mass storage, and BadUSB payloads to any Android phone through Termux. | C++ | 2026-11-26 |
+| [NRSuite/termux-cli](https://github.com/NRSuite/termux-cli) | NRSuite a wireless security testing toolkit for Android with no root required. Uses a $3 ESP32 over USB to add Wi-Fi packet capture, WPA2/PMKID handshake grabbing, BLE HID keyboard injection, USB mass storage, and BadUSB payloads to any Android phone through Termux. | C++ | 2026-11-26 |
 | [craxid/gooshe-kun](https://github.com/craxid/gooshe-kun) | Google Shell VPS Lifetime | Shell | 2026-11-26 |
 | [net-merge/net-merge](https://github.com/net-merge/net-merge) | Use all your internet connections at once on Windows, macOS, Linux and Android: per-connection load balancing over Wi-Fi, Ethernet, mobile data and phone tethers | Go | 2026-10-27 |
 | [mrk9091/SmartBypass](https://github.com/mrk9091/SmartBypass) | — | Shell | 2026-10-06 |
@@ -308,8 +313,8 @@ Total: **328** repositories · Latest star: **2027-01-02** (UTC) · Ordered from
 
 | Repository | Description | Language | Starred (UTC) |
 | --- | --- | --- | --- |
+| [microsoft/markitdown](https://github.com/microsoft/markitdown) | Python tool for converting files and office documents to Markdown. | Python | 2027-01-02 |
 | [fajarghifar/md-preview](https://github.com/fajarghifar/md-preview) | A lightweight, distraction-free Markdown editor, live preview, and sharing app built with Laravel, Tailwind CSS v4, and Alpine.js. | Blade | 2027-01-01 |
-| [adetxt/bloodmark](https://github.com/adetxt/bloodmark) | A notes app for the Mac that weighs less than a song. 6.7 MB, native, works on plain Markdown files and opens Obsidian vaults as they are. | JavaScript | 2027-01-01 |
 | [T8RIN/ImageToolbox](https://github.com/T8RIN/ImageToolbox) | 🖼️ Image Toolbox is a powerful app for advanced image manipulation. It offers dozens of features, from basic tools like crop and draw to filters, OCR, and a wide range of image processing options | Kotlin | 2027-01-01 |
 | [Rivervisual/mini-os-mobile](https://github.com/Rivervisual/mini-os-mobile) | Mini OS Mobile — native Rust mobile OS, pure-Rust DockDroid Android runtime, and device/SoC porting definitions | Rust | 2026-12-31 |
 | [Alishahryar1/free-claude-code](https://github.com/Alishahryar1/free-claude-code) | Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly) | Python | 2026-12-31 |
@@ -339,9 +344,13 @@ Total: **328** repositories · Latest star: **2027-01-02** (UTC) · Ordered from
 
 | Repository | Description | Language | Starred (UTC) |
 | --- | --- | --- | --- |
+| [tanmayxverma/skylocker](https://github.com/tanmayxverma/skylocker) | Open-source web drive powered by Telegram. Upload, preview, and organize files straight from your browser to Saved Messages with optional AES-256-GCM Vault encryption self-hostable Cloud mode with share links under development. | TypeScript | 2027-01-02 |
+| [RyanYuuki/AnymeX](https://github.com/RyanYuuki/AnymeX) | An Open Source app for Tracking Multi Service (AL, MAL, SIMKL) | Dart | 2027-01-02 |
+| [chayanforyou/OpenScanner](https://github.com/chayanforyou/OpenScanner) | A free, open source alternative to paid scanner apps. Scan, clean up, edit and share documents on Android and iOS, fully offline. No account, no ads. | Kotlin | 2027-01-02 |
 | [Khizarshah01/cloche](https://github.com/Khizarshah01/cloche) | Your whole menu bar, under glass. A free Mac app. | Swift | 2027-01-01 |
 | [crafter-station/Muelle](https://github.com/crafter-station/Muelle) | A lightweight, macOS-style dock for Windows 11, with glass visuals, smooth magnification, and Genie effect. | Rust | 2027-01-01 |
 | [inui-ai/filedeck-inui](https://github.com/inui-ai/filedeck-inui) | FileDeck is a Windows desktop file manager, Google Drive sync dashboard and organize local files automatically. | TypeScript | 2027-01-01 |
+| [adetxt/bloodmark](https://github.com/adetxt/bloodmark) | A small, fast native notes app for the Mac. It weighs less than a song (6.7 MB) and works on plain Markdown files, with links, search, a graph, canvases and maps. Already use Obsidian? Open your vault as it is. | JavaScript | 2027-01-01 |
 | [s-kris/transfuse](https://github.com/s-kris/transfuse) | A 2.36 MB API client for Mac, Windows and Linux. Imports Postman and Bruno collections. No account. Written in Blood. | C | 2026-12-31 |
 | [anomalyco/switchblade](https://github.com/anomalyco/switchblade) | A native keyboard launcher for macOS, Windows, and Linux, written in Blood. | C | 2026-12-31 |
 | [mosyahi/mydevice](https://github.com/mosyahi/mydevice) | Lightweight open-source Windows desktop suite for real-time system monitoring, safe storage cleaning, and local security auditing — built with Rust & Tauri v2 | TypeScript | 2026-12-31 |
@@ -398,6 +407,7 @@ Total: **328** repositories · Latest star: **2027-01-02** (UTC) · Ordered from
 
 | Repository | Description | Language | Starred (UTC) |
 | --- | --- | --- | --- |
+| [nishant713/woa-pipa-v2](https://github.com/nishant713/woa-pipa-v2) | Windows 11 bring up for pipa (Xiaomi Pad 6) - v2 continuation | C | 2027-01-02 |
 | [mhtfqq/winverdict](https://github.com/mhtfqq/winverdict) | Find out why Windows 11 is slow, with proof. Offline, read-only performance auditor in pure Rust, with instant file search and a duplicate finder. | Rust | 2027-01-01 |
 | [kotlalipopus/Expressive-Keyboard](https://github.com/kotlalipopus/Expressive-Keyboard) | Material 3 Expressive keyboard for Android: glide typing, themes, and JavaScript plugins | Kotlin | 2027-01-01 |
 | [simply-aksan/NSFWAIGEN-PC-Release](https://github.com/simply-aksan/NSFWAIGEN-PC-Release) | AI-powered image generator for creating adult-oriented digital artwork. Customize prompts, explore artistic styles, and bring creative ideas to life. | — | 2027-01-01 |
